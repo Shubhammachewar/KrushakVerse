@@ -1,0 +1,110 @@
+[
+  {
+    "character_id": "CHR-SAGAR",
+    "file": "sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 709870,
+    "note": ""
+  },
+  {
+    "character_id": "CHR-RAJU",
+    "file": "raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 562866,
+    "note": ""
+  },
+  {
+    "character_id": "CHR-GANYA",
+    "file": "ganya.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 631172,
+    "note": ""
+  },
+  {
+    "character_id": "CHR-PANDU",
+    "file": "pandu.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 671100,
+    "note": ""
+  },
+  {
+    "character_id": "CHR-MOHAN",
+    "file": "mohan.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "mani_hi_conversational",
+    "status": "OK",
+    "bytes": 886364,
+    "note": ""
+  },
+  {
+    "character_id": "CHR-KISHAN",
+    "file": "kishan.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rahul_hi_conversational",
+    "status": "OK",
+    "bytes": 634574,
+    "note": ""
+  },
+  {
+    "character_id": "CHR-BALU",
+    "file": "balu.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "kabir_hi_conversational",
+    "status": "OK",
+    "bytes": 538670,
+    "note": ""
+  },
+  {
+    "character_id": "CHR-SHANKAR",
+    "file": "shankar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sumit_hi_conversational",
+    "status": "OK",
+    "bytes": 610012,
+    "note": ""
+  },
+  {
+    "character_id": "CHR-SARPANCH",
+    "file": "sarpanch.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ratan_hi_documentary",
+    "status": "OK",
+    "bytes": 749764,
+    "note": ""
+  },
+  {
+    "character_id": "CHR-DR-SHARMA",
+    "file": "dr-sharma.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "manan_hi_conversational",
+    "status": "OK",
+    "bytes": 942214,
+    "note": ""
+  },
+  {
+    "character_id": "CHR-MASTER-JI",
+    "file": "master-ji.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "aditya_hi_conversational",
+    "status": "OK",
+    "bytes": 677560,
+    "note": ""
+  },
+  {
+    "character_id": "CHR-CHACHA-JI",
+    "file": "chacha-ji.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ashutosh_hi_conversational",
+    "status": "OK",
+    "bytes": 666432,
+    "note": ""
+  }
+]
