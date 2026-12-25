@@ -1,8 +1,21 @@
 # Week 1 Image Prompts — Nano Banana / Gemini (`KV-D001` → `KV-D007`)
 
-> **Mandatory Workflow:** Always attach approved **character master reference images** (`CHARACTER-LIBRARY/{NAME}/master-ref.png`) and **environment master plates** (`ENVIRONMENT-LIBRARY/{LOC}/`) before generating scene keyframes.  
-> **Global Style Suffix (append to every prompt):**  
-> `Style: cinematic polished 3D animated Indian village feature film aesthetic, warm golden natural lighting, expressive believable human proportions, rich tactile fabric and foliage textures, shallow depth of field, vibrant yet realistic rural Indian color palette, vertical 9:16 composition, family-friendly tone, NO text, NO letters, NO logos, NO watermarks, NO speech bubbles.`
+> **Mandatory Workflow:** Always attach approved **`R3D` character master reference images** (`CHARACTER-LIBRARY/{NAME}/master-ref.jpg` or `CHARACTER-LIBRARY/SUPPORTING-CAST/{name}-master-ref.jpg`) and saved **environment master plates** (`ENVIRONMENT-LIBRARY/{LOC}/...`) before generating scene keyframes. Max 2–3 characters per frame when possible to avoid face bleed!  
+> **Approved `R3D` Global Style Suffix (from [WORLD-BIBLE/visual-style.md](../../WORLD-BIBLE/visual-style.md)):**  
+> `Style: realistic cinematic 3D animated Indian village drama film aesthetic (mature high-craft CG / Unreal Engine 5 quality — NOT big-eyed cartoon, NOT raw photograph), true adult ~7-head human proportions, natural-sized expressive eyes, subtle skin texture and hair strands, warm golden natural lighting, rich tactile woven fabric and foliage textures, shallow depth of field, vibrant yet authentic rural Indian color palette, vertical 9:16 composition, family-friendly dignified tone, NO text, NO letters, NO logos, NO watermarks, NO speech bubbles.`
+
+## Quick Reference — Approved Cast & Environment Plates Used in Week 1
+
+| Cast ID | Approved `R3D` Portrait | Location ID | Saved Master Plate | Lighting Note for Week 1 |
+|---|---|---|---|---|
+| `CHR-SAGAR` | `CHARACTER-LIBRARY/SAGAR/master-ref.jpg` | `LOC-VILLAGE-SQUARE` | `ENVIRONMENT-LIBRARY/VILLAGE-SQUARE/master-morning.jpg` | Morning (`KV-D001-M`) · Golden relight (`KV-D007-E`) |
+| `CHR-RAJU` | `CHARACTER-LIBRARY/RAJU/master-ref.jpg` | `LOC-TEA-STALL` | `ENVIRONMENT-LIBRARY/TEA-STALL/master-morning.jpg` | Morning (`KV-D001-M`, `D005-M`, `D007-M`) · Dusk relight (`KV-D005-E`) |
+| `CHR-GANYA` | `CHARACTER-LIBRARY/GANYA/master-ref.jpg` | `LOC-SARPANCH-OFFICE` | `ENVIRONMENT-LIBRARY/SARPANCH-OFFICE/master-morning.jpg` | Morning (`KV-D001-M`, `D006-M`) · Golden relight (`KV-D006-E`) |
+| `CHR-PANDU` | `CHARACTER-LIBRARY/PANDU/master-ref.jpg` | `LOC-MARKET` | `ENVIRONMENT-LIBRARY/MARKET/master-morning.jpg` | Morning (`KV-D003-M`) |
+| `CHR-CHACHA-JI` | `CHARACTER-LIBRARY/SUPPORTING-CAST/chacha-ji-master-ref.jpg` | `LOC-SAGAR-PADDY` | `ENVIRONMENT-LIBRARY/CROP-FIELDS/SAGAR-PADDY-FIELD/master-morning.jpg` | Morning (`KV-D001-M`) · Golden relight (`KV-D001-E`, `D006-E`) |
+| `CHR-SARPANCH` | `CHARACTER-LIBRARY/SUPPORTING-CAST/sarpanch-ji-master-ref.jpg` | `LOC-RAJU-MAIZE` | `ENVIRONMENT-LIBRARY/CROP-FIELDS/RAJU-MAIZE-FIELD/master-morning.jpg` | *Neem clean-trunk fix queued* · Morning (`D002-M`) · Golden relight (`D002-E`) |
+| — | — | `LOC-GANYA-VEG` | `ENVIRONMENT-LIBRARY/CROP-FIELDS/GANYA-VEGETABLE-FARM/master-morning.jpg` | Golden/Sunset relight (`KV-D003-E`) |
+| — | — | `LOC-PANDU-WATERMELON` | `ENVIRONMENT-LIBRARY/CROP-FIELDS/PANDU-WATERMELON-FIELD/master-evening.jpg` | Morning relight (`KV-D004-M`) · Golden (`KV-D004-E`); NW reverse view: `cam-c-reverse-nw-evening.jpg` |
 
 ---
 

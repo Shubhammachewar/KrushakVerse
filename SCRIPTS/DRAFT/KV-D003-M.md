@@ -100,4 +100,4 @@ CONTINUITY NOTES:
 - First proper showing of `LOC-MARKET` and Ganya's terracotta kurta + white shoulder towel.
 - Reinforces Pandu's cool businessman dynamic with Ganya (sets up Week 11 Day 72 payback!).
 
-REVIEW STATUS: DRAFT
+REVIEW STATUS: READY FOR APPROVAL

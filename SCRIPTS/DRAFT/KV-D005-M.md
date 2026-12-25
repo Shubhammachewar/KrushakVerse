@@ -24,7 +24,7 @@ SCENE 1
 
 SCENE 2
 - Duration: 11–24s (13s)
-- Location: `LOC-TEA-STALL` (Cam B over-the-kettle angle)
+- Location: `LOC-TEA-STALL` (Cam C over-the-kettle angle)
 - Characters: `CHR-GANYA`, `CHR-RAJU`, `CHR-CHACHA-JI`
 - Visual action: Ganya grins in awe; Raju pulls out his plain phone grinning mischievously.
 - Camera: 50mm brisk alternating framing.
@@ -102,4 +102,4 @@ CONTINUITY NOTES:
 - Introduces Chacha Ji's signature cream turban, maroon shawl, wooden stick, and *"अनुभव"* humour.
 - Bridges directly to `KV-D005-E` (traditional + modern farming balance).
 
-REVIEW STATUS: DRAFT
+REVIEW STATUS: READY FOR APPROVAL

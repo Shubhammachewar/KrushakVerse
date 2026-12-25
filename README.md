@@ -63,7 +63,7 @@ Audiences return to:
 - **Cast (`CHARACTER-LIBRARY/`):** All 12 `R3D` master portraits (8 core + 4 supporting) **`APPROVED`** + Sarvam AI `bulbul:v4-flash` Hindi voices locked; 18 Week 1 turnaround/full-body/expression sheets queued
 - **Environments (`ENVIRONMENT-LIBRARY/`):** **12/12 master plates saved** (`READY FOR APPROVAL`), including `LOC-AERIAL-OVERVIEW` (`16:9`) + eye-level SE `LOC-PANDU-WATERMELON` (`+` NW reverse plate); `LOC-RAJU-MAIZE` clean-trunk neem fix queued after image quota resets
 - **90-Day Trackable Backlog:** Ready (180 Reel slots across 90 days)
-- **Week 1 Scripts (Days 1–7, 14 Episodes):** All 7 evening educational scripts **fact-checked against ICAR/Soil Health Card/IIMR/NHB sources (`READY FOR APPROVAL`)**; 7 morning story scripts in `SCRIPTS/DRAFT/` with prompt packs in [PROMPTS/](PROMPTS/) — **awaiting owner sign-off**
+- **Week 1 Scripts (Days 1–7, 14 Episodes):** **14/14 scripts `READY FOR APPROVAL`** (7 evening educational scripts fact-checked against ICAR/Soil Health Card/IIMR/NHB sources + 7 morning story scripts verified for DoD, camera IDs & R3D refs), synced `R3D` prompt packs in [PROMPTS/](PROMPTS/), 82-line [week-01-lines.json](PROMPTS/VOICE/week-01-lines.json), reusable [generate_episode.py](PRODUCTION/VOICEOVERS/generate_episode.py), and 14 draft Devanagari `.srt` files — **awaiting owner sign-off**
 
 ---
 

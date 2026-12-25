@@ -40,7 +40,7 @@ SCENE 3
 - Visual action: Raju takes one dramatic proud step backward, taps his own foot on the slack twine, sets off the tin can *clatter-clatter*, and lands safely upright on a low wooden crate holding a maize cob awkwardly.
 - Camera: 35mm steady comedic frame (keep hands/face clean and clear!).
 - Dialogue: राजू (sheepish grin): "…तो टेस्टिंग अभी चल रही है!"
-- Sound: Rattle of tin can, cartoon-light soft *thump*, Sagar holding back laughter.
+- Sound: Rattle of tin can, light soft *thump*, Sagar holding back laughter.
 
 SCENE 4
 - Duration: 34–42s (8s)
@@ -100,4 +100,4 @@ CONTINUITY NOTES:
 - Establishes his running joke: *"experimental corner patch"* with bamboo stakes inside `LOC-RAJU-MAIZE`.
 - Direct handoff to `KV-D002-E`.
 
-REVIEW STATUS: DRAFT
+REVIEW STATUS: READY FOR APPROVAL

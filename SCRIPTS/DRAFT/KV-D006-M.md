@@ -18,13 +18,13 @@ SCENE 1
 - Location: `LOC-SARPANCH-OFFICE` (Morning sunlight, Cam A veranda wide)
 - Characters: `CHR-SARPANCH` standing calmly beside wooden table; `CHR-SAGAR`, `CHR-RAJU`, `CHR-GANYA`, `CHR-PANDU` in courtyard below
 - Visual action: Sarpanch Ji rings his small brass bell firmly trying to calm the lively chatter below the steps.
-- Camera: 35mm slight low angle showing Panchayat arches + smiling ensemble.
+- Camera: 35mm slight low angle showing Panchayat dark-teak flat-lintel pillared veranda + smiling ensemble.
 - Dialogue: सरपंच जी: "शांति… शांति! अरे एक साथ चार लोग बोलोगे तो फ़ैसला कैसे होगा?! आज गांव के लिए एक बहुत ज़रूरी ऐलान है!"
 - Sound: Crisp brass bell *ting-ting!*, overlapping playful murmur.
 
 SCENE 2
 - Duration: 10–25s (15s)
-- Location: `LOC-SARPANCH-OFFICE` (Cam C reverse from porch onto excited farmers)
+- Location: `LOC-SARPANCH-OFFICE` (Cam D reverse from porch onto excited farmers)
 - Characters: `CHR-RAJU`, `CHR-PANDU`, `CHR-GANYA`
 - Visual action: Each jumps up eagerly raising one hand like excited schoolkids!
 - Camera: 50mm snappy horizontal pan across three expressive faces.
@@ -104,4 +104,4 @@ CONTINUITY NOTES:
 - Plants early canon mention of **Dr. Sharma** (arriving Week 4, Day 27!).
 - Direct cliffhanger into `KV-D006-E`.
 
-REVIEW STATUS: DRAFT
+REVIEW STATUS: READY FOR APPROVAL

@@ -26,9 +26,9 @@
 
 ## 3. Master Reference Assets Checklist
 - [x] [master-ref.jpg](master-ref.jpg) — **Approved Realistic Cinematic 3D master portrait** (3:4, warm neutral studio backdrop)
-- [ ] `turnaround-front-side-3q.png` — Front, side, and 3/4 views
-- [ ] `expression-sheet.png` — Confident smirk, sharp bargaining stare, shocked at low price, proud businessman grin, thoughtful calculation
-- [ ] `full-body-ref.png` — Full body with belt, watch & sandals
+- [ ] `turnaround-front-side-3q.jpg` — Front, side, and 3/4 views
+- [ ] `expression-sheet.jpg` — Confident smirk, sharp bargaining stare, shocked at low price, proud businessman grin, thoughtful calculation
+- [ ] `full-body-ref.jpg` — Full body with belt, watch & sandals
 
 ## 4. Hindi Voice Profile (`PROPOSED`)
 - **Sarvam AI Voice (`APPROVED`):** `bulbul:v4-flash` → `shubh_hi_customer` | `bulbul:v3` fallback → `shubh` (Confident & Bold (top hi-IN male), Tier 2 (CER 0.30%))
@@ -49,5 +49,5 @@
 
 ## 6. Reference Sheet Image Prompt (Nano Banana / Gemini)
 ```text
-Character turnaround reference sheet of Pandu, a confident business-minded Indian watermelon farmer in his mid 30s, sturdy build, neat side-parted black hair, well-groomed mustache, shrewd friendly eyes and wry smile. Wearing a crisp crimson-maroon half-sleeve collared cotton shirt, neat khaki-beige trousers with a simple brown leather belt, a classic silver analog wristwatch, and clean tan leather sandals. Showing front view, side profile, and three-quarter view in consistent lighting on a clean neutral warm-grey background. Style: cinematic polished 3D animated Indian village feature film aesthetic, believable human proportions (~6.8 heads tall), tactile woven cotton fabric texture, NO text, NO letters, NO labels, NO watermarks.
+Character turnaround reference sheet of Pandu, a confident business-minded Indian watermelon farmer in his mid 30s, sturdy build, neat side-parted black hair, well-groomed mustache, shrewd friendly eyes and wry smile. Wearing a crisp crimson-maroon half-sleeve collared cotton shirt, neat khaki-beige trousers with a simple brown leather belt, a classic silver analog wristwatch, and clean tan leather sandals. Showing front view, side profile, and three-quarter view in consistent lighting on a clean neutral warm-grey background. Style: realistic cinematic 3D animated Indian village drama film aesthetic (mature high-craft CG / Unreal Engine 5 quality — NOT big-eyed cartoon, NOT raw photograph), true adult human proportions (~6.8 heads tall), tactile woven cotton fabric texture, NO text, NO letters, NO labels, NO watermarks.
 ```

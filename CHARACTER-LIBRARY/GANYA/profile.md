@@ -26,9 +26,9 @@
 
 ## 3. Master Reference Assets Checklist
 - [x] [master-ref.jpg](master-ref.jpg) — **Approved Realistic Cinematic 3D master portrait** (3:4, warm neutral studio backdrop)
-- [ ] `turnaround-front-side-3q.png` — Front, side, and 3/4 views
-- [ ] `expression-sheet.png` — Out-of-breath rush, wide-eyed worry, beaming pride, silly laugh, curious squint
-- [ ] `full-body-ref.png` — Full body carrying bamboo basket
+- [ ] `turnaround-front-side-3q.jpg` — Front, side, and 3/4 views
+- [ ] `expression-sheet.jpg` — Out-of-breath rush, wide-eyed worry, beaming pride, silly laugh, curious squint
+- [ ] `full-body-ref.jpg` — Full body carrying bamboo basket
 
 ## 4. Hindi Voice Profile (`PROPOSED`)
 - **Sarvam AI Voice (`APPROVED`):** `bulbul:v4-flash` → `sunny_hi_reels` | `bulbul:v3` fallback → `sunny` (Cheerful & Upbeat, Tier 2 (CER 0.33%))
@@ -49,5 +49,5 @@
 
 ## 6. Reference Sheet Image Prompt (Nano Banana / Gemini)
 ```text
-Character turnaround reference sheet of Ganya, an energetic cheerful Indian vegetable farmer in his late 20s, compact nimble build, short cropped black hair, neat light beard, expressive eyebrows and lively smile. Wearing a warm terracotta-orange short cotton kurta with rolled sleeves, olive-brown utility farm trousers cuffed at the ankle, a simple white cotton towel draped over his right shoulder, and sturdy dark-brown sandals. Showing front view, side profile, and three-quarter view in consistent lighting on a clean neutral warm-grey background. Style: cinematic polished 3D animated Indian village feature film aesthetic, believable human proportions (~6.5 heads tall), tactile woven cotton fabric texture, NO text, NO letters, NO labels, NO watermarks.
+Character turnaround reference sheet of Ganya, an energetic cheerful Indian vegetable farmer in his late 20s, compact nimble build, short cropped black hair, neat light beard, expressive eyebrows and lively smile. Wearing a warm terracotta-orange short cotton kurta with rolled sleeves, olive-brown utility farm trousers cuffed at the ankle, a simple white cotton towel draped over his right shoulder, and sturdy dark-brown sandals. Showing front view, side profile, and three-quarter view in consistent lighting on a clean neutral warm-grey background. Style: realistic cinematic 3D animated Indian village drama film aesthetic (mature high-craft CG / Unreal Engine 5 quality — NOT big-eyed cartoon, NOT raw photograph), true adult human proportions (~6.5 heads tall), tactile woven cotton fabric texture, NO text, NO letters, NO labels, NO watermarks.
 ```

@@ -54,8 +54,8 @@
 ## Mandatory Reference Checklist Per Approved Character
 
 Every character folder (`CHARACTER-LIBRARY/{NAME}/`) must eventually contain:
-- [ ] `master-ref.png` — Primary approved look
-- [ ] `turnaround-front-side-3q.png` — Front, side, and three-quarter views
-- [ ] `full-body-ref.png` — Full-body silhouette with footwear & accessories
-- [ ] `expression-sheet.png` — Neutral, smile, laugh, surprised, worried, thinking
+- [ ] `master-ref.jpg` — Primary approved look
+- [ ] `turnaround-front-side-3q.jpg` — Front, side, and three-quarter views
+- [ ] `full-body-ref.jpg` — Full-body silhouette with footwear & accessories
+- [ ] `expression-sheet.jpg` — Neutral, smile, laugh, surprised, worried, thinking
 - [ ] `profile.md` — Locked description, clothing colors, Hindi voice profile, relationships, continuity notes

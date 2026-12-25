@@ -26,9 +26,9 @@
 
 ## 3. Master Reference Assets Checklist
 - [x] [master-ref.jpg](master-ref.jpg) — **Approved Realistic Cinematic 3D master portrait** (3:4, warm neutral studio backdrop)
-- [ ] `turnaround-front-side-3q.png` — Front, side, and 3/4 views
-- [ ] `expression-sheet.png` — Dignified calm, strict raised eyebrow, reflective regret, warm chuckle, encouraging nod
-- [ ] `full-body-ref.png` — Full body with vest & footwear
+- [ ] `turnaround-front-side-3q.jpg` — Front, side, and 3/4 views
+- [ ] `expression-sheet.jpg` — Dignified calm, strict raised eyebrow, reflective regret, warm chuckle, encouraging nod
+- [ ] `full-body-ref.jpg` — Full body with vest & footwear
 
 ## 4. Hindi Voice Profile (`PROPOSED`)
 - **Sarvam AI Voice (`APPROVED`):** `bulbul:v4-flash` → `rahul_hi_conversational` | `bulbul:v3` fallback → `rahul` (Deep & Authoritative, Tier 2 (CER 0.40%))
@@ -47,5 +47,5 @@
 
 ## 6. Reference Sheet Image Prompt (Nano Banana / Gemini)
 ```text
-Character turnaround reference sheet of Kishan, a disciplined experienced Indian wheat farmer in his mid 40s, upright lean-sturdy build, short dark hair with subtle silver temples, classic neat mustache, calm weathered eyes and dignified gentle smile. Wearing a warm cream off-white cotton kurta under a dark umber sleeveless cotton vest, dark charcoal-navy relaxed trousers, and clean dark brown leather sandals. Showing front view, side profile, and three-quarter view in consistent lighting on a clean neutral warm-grey background. Style: cinematic polished 3D animated Indian village feature film aesthetic, believable human proportions (~6.8 heads tall), tactile woven cotton fabric texture, NO text, NO letters, NO labels, NO watermarks.
+Character turnaround reference sheet of Kishan, a disciplined experienced Indian wheat farmer in his mid 40s, upright lean-sturdy build, short dark hair with subtle silver temples, classic neat mustache, calm weathered eyes and dignified gentle smile. Wearing a warm cream off-white cotton kurta under a dark umber sleeveless cotton vest, dark charcoal-navy relaxed trousers, and clean dark brown leather sandals. Showing front view, side profile, and three-quarter view in consistent lighting on a clean neutral warm-grey background. Style: realistic cinematic 3D animated Indian village drama film aesthetic (mature high-craft CG / Unreal Engine 5 quality — NOT big-eyed cartoon, NOT raw photograph), true adult human proportions (~6.8 heads tall), tactile woven cotton fabric texture, NO text, NO letters, NO labels, NO watermarks.
 ```

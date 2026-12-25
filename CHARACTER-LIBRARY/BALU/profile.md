@@ -26,9 +26,9 @@
 
 ## 3. Master Reference Assets Checklist
 - [x] [master-ref.jpg](master-ref.jpg) — **Approved Realistic Cinematic 3D master portrait** (3:4, warm neutral studio backdrop)
-- [ ] `turnaround-front-side-3q.png` — Front, side, and 3/4 views
-- [ ] `expression-sheet.png` — Competitive smirk, determined frown, surprised shock, heartfelt smile, laughing hard
-- [ ] `full-body-ref.png` — Full body with teal trousers & scarf
+- [ ] `turnaround-front-side-3q.jpg` — Front, side, and 3/4 views
+- [ ] `expression-sheet.jpg` — Competitive smirk, determined frown, surprised shock, heartfelt smile, laughing hard
+- [ ] `full-body-ref.jpg` — Full body with teal trousers & scarf
 
 ## 4. Hindi Voice Profile (`PROPOSED`)
 - **Sarvam AI Voice (`APPROVED`):** `bulbul:v4-flash` → `kabir_hi_conversational` | `bulbul:v3` fallback → `kabir` (Rich & Cinematic, Unlisted CER — audition)
@@ -47,5 +47,5 @@
 
 ## 6. Reference Sheet Image Prompt (Nano Banana / Gemini)
 ```text
-Character turnaround reference sheet of Balu, a confident competitive Indian cotton farmer in his early 30s, athletic broad-shouldered build, thick dark hair swept back, well-defined mustache, lively dark eyes and confident friendly smirk. Wearing a crisp ivory-white half-sleeve cotton shirt with subtle dark collar trim, deep teal-navy cotton trousers, a rust-saffron cloth gamcha neatly folded over one shoulder, and sturdy tan leather sandals. Showing front view, side profile, and three-quarter view in consistent lighting on a clean neutral warm-grey background. Style: cinematic polished 3D animated Indian village feature film aesthetic, believable human proportions (~6.9 heads tall), tactile woven cotton fabric texture, NO text, NO letters, NO labels, NO watermarks.
+Character turnaround reference sheet of Balu, a confident competitive Indian cotton farmer in his early 30s, athletic broad-shouldered build, thick dark hair swept back, well-defined mustache, lively dark eyes and confident friendly smirk. Wearing a crisp ivory-white half-sleeve cotton shirt with subtle dark collar trim, deep teal-navy cotton trousers, a rust-saffron cloth gamcha neatly folded over one shoulder, and sturdy tan leather sandals. Showing front view, side profile, and three-quarter view in consistent lighting on a clean neutral warm-grey background. Style: realistic cinematic 3D animated Indian village drama film aesthetic (mature high-craft CG / Unreal Engine 5 quality — NOT big-eyed cartoon, NOT raw photograph), true adult human proportions (~6.9 heads tall), tactile woven cotton fabric texture, NO text, NO letters, NO labels, NO watermarks.
 ```

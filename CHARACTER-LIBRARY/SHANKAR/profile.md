@@ -26,9 +26,9 @@
 
 ## 3. Master Reference Assets Checklist
 - [x] [master-ref.jpg](master-ref.jpg) — **Approved Realistic Cinematic 3D master portrait** (3:4, warm neutral studio backdrop)
-- [ ] `turnaround-front-side-3q.png` — Front, side, and 3/4 views
-- [ ] `expression-sheet.png` — Big hearty laugh, calm peacemaker smile, thoughtful nod, gentle surprise, proud arms-crossed stance
-- [ ] `full-body-ref.png` — Full body height comparison next to core cast
+- [ ] `turnaround-front-side-3q.jpg` — Front, side, and 3/4 views
+- [ ] `expression-sheet.jpg` — Big hearty laugh, calm peacemaker smile, thoughtful nod, gentle surprise, proud arms-crossed stance
+- [ ] `full-body-ref.jpg` — Full body height comparison next to core cast
 
 ## 4. Hindi Voice Profile (`PROPOSED`)
 - **Sarvam AI Voice (`APPROVED`):** `bulbul:v4-flash` → `sumit_hi_conversational` | `bulbul:v3` fallback → `sumit` (Deep & Authoritative (warmed via lower pace/pitch), Unlisted CER — audition)
@@ -47,5 +47,5 @@
 
 ## 6. Reference Sheet Image Prompt (Nano Banana / Gemini)
 ```text
-Character turnaround reference sheet of Shankar, a friendly strong dependable Indian sugarcane farmer in his late 30s, tall broad-chested gentle-giant build, short black hair, full neat mustache, warm laughing eyes and big comforting smile. Wearing a deep forest-jade cotton half-sleeve shirt, relaxed warm charcoal-grey trousers, a beige-yellow cotton towel over his left shoulder, and sturdy dark brown sandals. Showing front view, side profile, and three-quarter view in consistent lighting on a clean neutral warm-grey background. Style: cinematic polished 3D animated Indian village feature film aesthetic, believable human proportions (~7.0 heads tall), tactile woven cotton fabric texture, NO text, NO letters, NO labels, NO watermarks.
+Character turnaround reference sheet of Shankar, a friendly strong dependable Indian sugarcane farmer in his late 30s, tall broad-chested gentle-giant build, short black hair, full neat mustache, warm laughing eyes and big comforting smile. Wearing a deep forest-jade cotton half-sleeve shirt, relaxed warm charcoal-grey trousers, a beige-yellow cotton towel over his left shoulder, and sturdy dark brown sandals. Showing front view, side profile, and three-quarter view in consistent lighting on a clean neutral warm-grey background. Style: realistic cinematic 3D animated Indian village drama film aesthetic (mature high-craft CG / Unreal Engine 5 quality — NOT big-eyed cartoon, NOT raw photograph), true adult human proportions (~7.0 heads tall), tactile woven cotton fabric texture, NO text, NO letters, NO labels, NO watermarks.
 ```

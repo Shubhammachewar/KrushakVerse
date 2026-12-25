@@ -39,7 +39,7 @@ SCENE 3
 - Location: `LOC-SARPANCH-OFFICE` (Cam A low veranda view)
 - Characters: `CHR-SARPANCH` standing calmly on veranda steps
 - Visual action: Sarpanch Ji raises one hand smiling warmly as villagers wave up from the sunny square edge.
-- Camera: 50mm slight tilt-up, warm sunlit arches behind.
+- Camera: 50mm slight tilt-up, warm sunlit dark-teak flat-lintel pillared veranda behind.
 - Dialogue: सरपंच जी: "शांति… शांति! सबकी कहानी यहीं मिलेगी—हंसी भी, झगड़ा भी, और काम की खेती भी!"
 - Sound: Soft brass handbell chime, warm rural murmur.
 
@@ -114,4 +114,4 @@ CONTINUITY NOTES:
 - Marks first pilot appearance of 6 launch characters (update `continuity-log.md` to `CANON` after approval).
 - Verify pilot character turnaround sheets match before animating!
 
-REVIEW STATUS: DRAFT
+REVIEW STATUS: READY FOR APPROVAL

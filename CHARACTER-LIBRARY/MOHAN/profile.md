@@ -26,9 +26,9 @@
 
 ## 3. Master Reference Assets Checklist
 - [x] [master-ref.jpg](master-ref.jpg) — **Approved Realistic Cinematic 3D master portrait** (3:4, warm neutral studio backdrop)
-- [ ] `turnaround-front-side-3q.png` — Front, side, and 3/4 views
-- [ ] `expression-sheet.png` — Earnest focus, quiet smile, puzzled calculation, tired sigh, proud nod
-- [ ] `full-body-ref.png` — Full body with farm shoes & towel
+- [ ] `turnaround-front-side-3q.jpg` — Front, side, and 3/4 views
+- [ ] `expression-sheet.jpg` — Earnest focus, quiet smile, puzzled calculation, tired sigh, proud nod
+- [ ] `full-body-ref.jpg` — Full body with farm shoes & towel
 
 ## 4. Hindi Voice Profile (`PROPOSED`)
 - **Sarvam AI Voice (`APPROVED`):** `bulbul:v4-flash` → `mani_hi_conversational` | `bulbul:v3` fallback → `mani` (Calm & Composed, Tier 1 (CER 0.00%))
@@ -47,5 +47,5 @@
 
 ## 6. Reference Sheet Image Prompt (Nano Banana / Gemini)
 ```text
-Character turnaround reference sheet of Mohan, a practical hardworking Indian soybean farmer in his early 30s, solid medium build, short neat black hair, tidy mustache, honest steady brown eyes and warm understated smile. Wearing a steel-blue cotton shirt with rolled sleeves, earthy brown cotton trousers, a plain ochre-tan cotton towel draped lightly over one shoulder, and sturdy dark farm shoes. Showing front view, side profile, and three-quarter view in consistent lighting on a clean neutral warm-grey background. Style: cinematic polished 3D animated Indian village feature film aesthetic, believable human proportions (~6.8 heads tall), tactile woven cotton fabric texture, NO text, NO letters, NO labels, NO watermarks.
+Character turnaround reference sheet of Mohan, a practical hardworking Indian soybean farmer in his early 30s, solid medium build, short neat black hair, tidy mustache, honest steady brown eyes and warm understated smile. Wearing a steel-blue cotton shirt with rolled sleeves, earthy brown cotton trousers, a plain ochre-tan cotton towel draped lightly over one shoulder, and sturdy dark farm shoes. Showing front view, side profile, and three-quarter view in consistent lighting on a clean neutral warm-grey background. Style: realistic cinematic 3D animated Indian village drama film aesthetic (mature high-craft CG / Unreal Engine 5 quality — NOT big-eyed cartoon, NOT raw photograph), true adult human proportions (~6.8 heads tall), tactile woven cotton fabric texture, NO text, NO letters, NO labels, NO watermarks.
 ```

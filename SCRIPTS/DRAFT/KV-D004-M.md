@@ -15,7 +15,7 @@ Pandu passionately sketches out his dream of turning his watermelon harvest into
 
 SCENE 1
 - Duration: 0–10s (10s)
-- Location: `LOC-PANDU-WATERMELON` (Morning East light, Cam B sorting canopy)
+- Location: `LOC-PANDU-WATERMELON` (Morning East relight from `master-evening.jpg`, Cam B sorting canopy)
 - Characters: `CHR-PANDU`
 - Visual action: Pandu taps his pocket ledger confidently beside two gleaming sorted piles of striped watermelons on clean golden straw.
 - Camera: 35mm slightly low heroic angle framing striped melons & proud Pandu.
@@ -46,7 +46,7 @@ SCENE 3
 
 SCENE 4
 - Duration: 34–44s (10s)
-- Location: `LOC-PANDU-WATERMELON` (Cam A golden wide pull-back)
+- Location: `LOC-PANDU-WATERMELON` (Cam A morning wide pull-back, relit from `master-evening.jpg`)
 - Characters: `CHR-PANDU`, `CHR-RAJU` laughing together
 - Visual action: Both burst into friendly laughter as Pandu tosses a small harmless straw stem playfully at Raju.
 - Camera: 50mm warm sunlit camaraderie frame.
@@ -101,4 +101,4 @@ CONTINUITY NOTES:
 - Introduces Pandu's crimson-maroon shirt, khaki trousers, silver watch, and pocket ledger.
 - Locks Pandu's "calculator brain" running joke with Raju's free-sample appetite.
 
-REVIEW STATUS: DRAFT
+REVIEW STATUS: READY FOR APPROVAL
