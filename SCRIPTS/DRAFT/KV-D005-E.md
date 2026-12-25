@@ -71,7 +71,7 @@ VIDEO PROMPTS:
 Saved in [../../PROMPTS/VIDEO/week-01-video-prompts.md](../../PROMPTS/VIDEO/week-01-video-prompts.md) (`KV-D005-E`).
 
 AGRICULTURAL FACT-CHECK:
-- **Status:** `NEEDS FACT-CHECK` *(editorial framing check only)*
+- **Status:** `VERIFIED (2026-12-25)` — Editorial check passed (experience + soil testing/weather/records; zero unverified remedy claims); logged in [../../CROP-KNOWLEDGE/other-crops/notes.md](../../CROP-KNOWLEDGE/other-crops/notes.md).
 - **Claims checked:** Promotes combining observant traditional experience with verified modern tools (soil testing, weather forecasts, farm records). Does NOT endorse unverified traditional remedies as substitutes for science.
 
 ENDING / CTA:
@@ -103,4 +103,4 @@ CONTINUITY NOTES:
 - Establishes evening lantern lighting for `LOC-TEA-STALL` (Cam C).
 - Direct cliffhanger into Day 6 Morning (`Sarpanch Ji calls a village meeting`).
 
-REVIEW STATUS: NEEDS FACT-CHECK
+REVIEW STATUS: READY FOR APPROVAL

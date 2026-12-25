@@ -47,7 +47,7 @@ Always check this table before prompting a shot so the **same landmarks** appear
 
 | Standing At | Looking North | Looking East | Looking South | Looking West |
 |---|---|---|---|---|
-| **Village Square** | Sarpanch Office arched veranda + distant canal trees | Tea Stall awning & East lane to Farm School | Main Village Road & mango curve to Pandu/Highway | Residential terracotta roofs & lane to Ganya |
+| **Village Square** | Sarpanch Office dark-teak pillared veranda + distant canal trees | Tea Stall awning & East lane to Farm School | Main Village Road & mango curve to Pandu/Highway | Residential terracotta roofs & lane to Ganya |
 | **Tea Stall** | Across Square edge toward Panchayat steps | Open lane toward Farm School roof & Raju's maize tops | Low hedge & cart lane turning toward Pandu | Grand Banyan tree, *chabutra* & Chacha Ji's lane |
 | **Sarpanch Office** | Low rear wall, lush paddy canal treeline & ridge | Lane to Farm School & distant maize tops | Full view of Banyan Square & Main Road | Courtyard residential homes |
 | **Farm School** | Raju's tall maize stalks & lone neem corner | Reserved outer fields (Mohan / Balu future) | Flat road curving toward Pandu's melon field | Tea Stall corrugated roof & grand Banyan canopy |

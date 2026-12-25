@@ -69,7 +69,7 @@ VIDEO PROMPTS:
 Saved in [../../PROMPTS/VIDEO/week-01-video-prompts.md](../../PROMPTS/VIDEO/week-01-video-prompts.md) (`KV-D006-E`).
 
 AGRICULTURAL FACT-CHECK:
-- **Status:** `NEEDS FACT-CHECK`
+- **Status:** `VERIFIED (2026-12-25)` — Aligns with Govt. of India Soil Health Card (12 parameters) & ICAR STCR balanced fertilization (`https://icar.org.in/en/node/3156`, `https://soilhealth.dac.gov.in/files/Manual/140723DraftTeacherManual_PDF.pdf`); tracked in [../../CROP-KNOWLEDGE/paddy/notes.md](../../CROP-KNOWLEDGE/paddy/notes.md).
 - **Claims checked:** General principle of Soil Testing (identifies nutrient status & soil pH/health, reduces blind guesswork, recommends official soil-testing labs / KVK / Soil Health Card framework for sample collection and reading reports).
 - **Safety check:** Zero invented fertilizer doses, zero guaranteed yield/cost-savings percentages, zero brand promotions.
 - **Source tracker:** Link Govt. of India Soil Health Card guidelines / local KVK testing procedure in [../../CROP-KNOWLEDGE/paddy/notes.md](../../CROP-KNOWLEDGE/paddy/notes.md).
@@ -107,4 +107,4 @@ CONTINUITY NOTES:
 - Reinforces `LOC-SARPANCH-OFFICE` & foreshadows **Dr. Sharma's** Week 4 scientific episodes and Week 6 Soil pH arc (`KV-D036`).
 - Tees up Day 7 Sunday gathering at the Tea Stall.
 
-REVIEW STATUS: NEEDS FACT-CHECK
+REVIEW STATUS: READY FOR APPROVAL

@@ -1,7 +1,7 @@
 # Environment Reference — Sagar's Paddy Field (सागर का धान का खेत)
 
 - **Location ID:** `LOC-SAGAR-PADDY`
-- **Status:** `DRAFT` — Pending master reference image approval
+- **Status:** `MASTER PLATE SAVED — READY FOR APPROVAL` (`master-morning.jpg`)
 - **Map Position:** Northwest lowland near irrigation canal
 - **Primary Story Uses:** Paddy cultivation, water management, careful field observation, Sagar's quiet anchor scenes
 

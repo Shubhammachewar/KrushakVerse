@@ -1,7 +1,7 @@
 # Environment Reference — Krushak Farm School (कृषक फार्म स्कूल)
 
 - **Location ID:** `LOC-FARM-SCHOOL`
-- **Status:** `DRAFT` — Pending master reference image approval
+- **Status:** `MASTER PLATE SAVED — READY FOR APPROVAL` (`master-morning.jpg`)
 - **Map Position:** East edge between Village Square and Raju's maize / outer fields
 - **Primary Story Uses:** Dr. Sharma's science explanations, Master Ji's agri-tech demos, quizzes, field-record lessons
 

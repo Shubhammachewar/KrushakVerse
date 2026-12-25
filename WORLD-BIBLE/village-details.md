@@ -13,7 +13,7 @@
 ## Recurring Locations (Permanent Canon — 9 Locations)
 
 1. **`LOC-VILLAGE-SQUARE` — Village Square (चौपाल / गांव का चौक):** Central gathering hub around a wide shade tree, raised stone platform (*chabutra*), bulletin board *(add text only in edit!)*, benches, and dirt/cobble pathways radiating toward farms.
-2. **`LOC-SARPANCH-OFFICE` — Sarpanch Office (सरपंच कार्यालय / पंचायत भवन):** Neat lime-washed single-story Panchayat building facing the square with arched veranda, wooden table, chairs, stacked registers, and shade porch.
+2. **`LOC-SARPANCH-OFFICE` — Sarpanch Office (सरपंच कार्यालय / पंचायत भवन):** Neat lime-washed single-story Panchayat building facing the square with dark-teak flat-lintel pillared veranda, wooden railing slats, wooden table, chairs, stacked registers, and shade porch.
 3. **`LOC-SAGAR-PADDY` — Sagar's Paddy Field (सागर का धान का खेत):** Bunded lush green paddy plots with shallow shimmering water channels, raised dirt walkways, distant treeline, and small pump shed.
 4. **`LOC-RAJU-MAIZE` — Raju's Maize Field (राजू का मक्का का खेत):** Neat rows of tall green maize stalks, experimental corner patch with hand-tied stakes, mud pathway, and tool bucket.
 5. **`LOC-GANYA-VEG` — Ganya's Vegetable Farm (गण्या की सब्ज़ी की बारी):** Diverse raised vegetable beds with trellises, watering cans, drip lines (introduced/explained properly in later episodes), shade corner, and bamboo basket stack.

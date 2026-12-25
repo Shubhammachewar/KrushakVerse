@@ -1,7 +1,7 @@
 # Environment Reference — Ganya's Vegetable Farm (गण्या की सब्ज़ी की बारी)
 
 - **Location ID:** `LOC-GANYA-VEG`
-- **Status:** `DRAFT` — Pending master reference image approval
+- **Status:** `MASTER PLATE SAVED — READY FOR APPROVAL` (`master-morning.jpg`)
 - **Map Position:** West of Village Square near village wells
 - **Primary Story Uses:** Everyday vegetable care, leaf spots, pest scouting, harvest rush, drip-irrigation upgrades
 

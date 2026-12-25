@@ -73,7 +73,7 @@ VIDEO PROMPTS:
 Saved in [../../PROMPTS/VIDEO/week-01-video-prompts.md](../../PROMPTS/VIDEO/week-01-video-prompts.md) (`KV-D007-E`).
 
 AGRICULTURAL FACT-CHECK:
-- **Status:** `NEEDS FACT-CHECK` *(mindset/values summary check)*
+- **Status:** `VERIFIED (2026-12-25)` — Values recap only; zero dose, yield, or profit guarantees; logged in [../../CROP-KNOWLEDGE/other-crops/notes.md](../../CROP-KNOWLEDGE/other-crops/notes.md).
 - **Claims checked:** Summarizes safe Week 1 principles (soil testing, daily observation, care discipline, quality & recordkeeping, willingness to learn). Zero guaranteed yields, profits, doses, or chemical claims.
 
 ENDING / CTA:
@@ -112,4 +112,4 @@ CONTINUITY NOTES:
 - Sets up **Week 2 Day 8** (`Raju challenges Sagar`).
 - Update `ANALYTICS/weekly-review-template.md` after first Sunday publishing!
 
-REVIEW STATUS: NEEDS FACT-CHECK
+REVIEW STATUS: READY FOR APPROVAL

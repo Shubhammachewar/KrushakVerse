@@ -69,7 +69,7 @@ Ref-linked pack saved in [../../PROMPTS/IMAGE/week-01-image-prompts.md](../../PR
 Summary keyframes:
 1. Chacha Ji smiling warmly on sandstone banyan *chabutra* at golden sunrise (`LOC-VILLAGE-SQUARE`).
 2. Raju gesturing excitedly, Ganya jogging with bamboo veg basket, Pandu glancing at wristwatch (`LOC-TEA-STALL`).
-3. Sarpanch Ji raising calm hand on arched Panchayat veranda (`LOC-SARPANCH-OFFICE`).
+3. Sarpanch Ji raising calm hand on dark-teak pillared Panchayat veranda (`LOC-SARPANCH-OFFICE`).
 4. Sagar standing peacefully on green paddy bund (`LOC-SAGAR-PADDY`).
 *(All prompts explicitly specify NO rendered text/logos.)*
 

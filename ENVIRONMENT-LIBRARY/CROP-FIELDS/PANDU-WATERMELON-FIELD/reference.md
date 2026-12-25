@@ -1,7 +1,7 @@
 # Environment Reference — Pandu's Watermelon Field (पांडू का तरबूज का खेत)
 
 - **Location ID:** `LOC-PANDU-WATERMELON`
-- **Status:** `DRAFT` — Pending master reference image approval
+- **Status:** `MASTER PLATE SAVED — READY FOR APPROVAL` (`master-evening.jpg` eye-level SE + `cam-c-reverse-nw-evening.jpg` reverse NW)
 - **Map Position:** South edge along sandy-loam cart road
 - **Primary Story Uses:** Quality sorting, harvesting, market negotiation prep, water efficiency, profit vs. waste stories
 

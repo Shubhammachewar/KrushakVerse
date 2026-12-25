@@ -66,7 +66,7 @@ VIDEO PROMPTS:
 Saved in [../../PROMPTS/VIDEO/week-01-video-prompts.md](../../PROMPTS/VIDEO/week-01-video-prompts.md) (`KV-D004-E`).
 
 AGRICULTURAL FACT-CHECK:
-- **Status:** `NEEDS FACT-CHECK` *(post-harvest handling & grading principle)*
+- **Status:** `VERIFIED (2026-12-25)` — Aligns with NHB quality guidance (bruise-free mature produce, careful picking/grading/packing: `https://nhb.gov.in/documents/cs2.pdf`); tracked in [../../CROP-KNOWLEDGE/other-crops/notes.md](../../CROP-KNOWLEDGE/other-crops/notes.md).
 - **Claims checked:** Careful handling on soft cushioning/straw to minimize mechanical bruising, basic size/quality sorting (grading), and keeping expense/sales records.
 - **Safety check:** Explicitly states *no guaranteed profit/price* ("गारंटी कोई नहीं देता भाई"). Zero chemical/yield claims.
 - **Source tracker:** [../../CROP-KNOWLEDGE/other-crops/notes.md](../../CROP-KNOWLEDGE/other-crops/notes.md).
@@ -103,4 +103,4 @@ CONTINUITY NOTES:
 - Locks Pandu's signature catchphrase: *"भाव से पहले क्वालिटी बोलती है!"*
 - Tees up Day 5 Chacha Ji's Tea Stall episode (`KV-D005-M`).
 
-REVIEW STATUS: NEEDS FACT-CHECK
+REVIEW STATUS: READY FOR APPROVAL

@@ -1,7 +1,7 @@
 # Environment Reference — Village Market (गांव की मंडी / बाज़ार)
 
 - **Location ID:** `LOC-MARKET`
-- **Status:** `DRAFT` — Pending master reference image approval
+- **Status:** `MASTER PLATE SAVED — READY FOR APPROVAL` (`master-morning.jpg`)
 - **Map Position:** Southwest edge near Ganya's veg farm & main rural highway
 - **Primary Story Uses:** Pandu's negotiations, Ganya's vegetable sales, grading/packing stories, revenue vs. profit episodes
 

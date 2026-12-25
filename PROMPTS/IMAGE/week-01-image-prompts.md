@@ -9,7 +9,7 @@
 ## `KV-D001-M` — Welcome to Krushak Village
 - **S1 (`LOC-VILLAGE-SQUARE`, `CHR-CHACHA-JI`):** Medium vertical 9:16 shot of Chacha Ji (`CHR-CHACHA-JI`) seated gracefully on the sandstone *chabutra* under the giant sunlit banyan tree at sunrise, cream turban, maroon shawl, wooden stick resting beside him, warm mischievous smile toward camera, glowing dappled East light.
 - **S2 (`LOC-TEA-STALL`, `CHR-RAJU`, `CHR-GANYA`, `CHR-PANDU`):** Eye-level vertical 9:16 group shot beside the steaming tea stall counter; Raju (mustard shirt, checkered gamcha) gesturing excitedly with cutting chai cup, Ganya (terracotta kurta, towel) arriving holding woven bamboo vegetable basket, Pandu (maroon shirt, khaki pants, silver watch) smiling dryly tapping wristwatch.
-- **S3 (`LOC-SARPANCH-OFFICE`, `CHR-SARPANCH`):** Slight low-angle vertical 9:16 shot of Sarpanch Ji (cream kurta, navy Nehru jacket) standing warmly on arched lime-washed Panchayat veranda steps raising one welcoming hand, blank green notice board completely empty behind.
+- **S3 (`LOC-SARPANCH-OFFICE`, `CHR-SARPANCH`):** Slight low-angle vertical 9:16 shot of Sarpanch Ji (cream kurta, navy Nehru jacket) standing warmly on dark-teak pillared lime-washed Panchayat veranda steps raising one welcoming hand, blank green notice board completely empty behind.
 - **S4 (`LOC-SAGAR-PADDY`, `CHR-SAGAR`):** Vertical 9:16 warm portrait of Sagar (light olive shirt, green-border cream gamcha, cuffed slate trousers) standing calmly on earthen bund amidst glistening emerald young paddy plots, gentle morning sun rim-light, soft smile toward camera.
 
 ## `KV-D001-E` — Meet Sagar, the Rice Farmer

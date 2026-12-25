@@ -72,7 +72,7 @@ VIDEO PROMPTS:
 Saved in [../../PROMPTS/VIDEO/week-01-video-prompts.md](../../PROMPTS/VIDEO/week-01-video-prompts.md) (`KV-D001-E`).
 
 AGRICULTURAL FACT-CHECK:
-- **Status:** `NEEDS FACT-CHECK` *(low-risk general Good Agricultural Practice framing)*
+- **Status:** `VERIFIED (2026-12-25)` — Aligns with ICAR/NCIPM weekly rice pest scouting/surveillance practice (`https://icar.org.in/en/node/2950`); tracked in [../../CROP-KNOWLEDGE/paddy/notes.md](../../CROP-KNOWLEDGE/paddy/notes.md).
 - **Claims checked:** Promotes regular field observation (bund integrity, water level, leaf color, weeds/pests) instead of blind guessing or "magic sprays."
 - **Safety check:** Zero invented fertilizer doses, zero pesticide rates, zero yield promises.
 - **Note for reviewer:** Pan-India scope is `LOCKED` — keep Week 1 and Week 2 paddy episodes focused on universal good practices and always direct region-specific doses/dates to the viewer's local KVK / State Agricultural University (tracked in [../../CROP-KNOWLEDGE/paddy/notes.md](../../CROP-KNOWLEDGE/paddy/notes.md)).
@@ -108,4 +108,4 @@ CONTINUITY NOTES:
 - Sets up Day 2 (`KV-D002-M`) directly inside Raju's Maize Field.
 - Keep Sagar's light olive shirt + green-border cream gamcha identical to `KV-D001-M`.
 
-REVIEW STATUS: NEEDS FACT-CHECK
+REVIEW STATUS: READY FOR APPROVAL

@@ -1,7 +1,7 @@
 # Environment Reference — Raju's Maize Field (राजू का मक्का का खेत)
 
 - **Location ID:** `LOC-RAJU-MAIZE`
-- **Status:** `DRAFT` — Pending master reference image approval
+- **Status:** `MASTER PLATE SAVED — READY FOR APPROVAL (NEEM TREE FIX QUEUED)` (`master-morning.jpg`)
 - **Map Position:** Northeast slightly elevated plot
 - **Primary Story Uses:** Raju's experiments, comedy mishaps, yellow-leaf / scouting stories, friendly challenges with Sagar
 

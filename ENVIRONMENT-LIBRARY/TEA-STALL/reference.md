@@ -1,7 +1,7 @@
 # Environment Reference — Village Tea Stall (चाय की टपरी)
 
 - **Location ID:** `LOC-TEA-STALL`
-- **Status:** `DRAFT` — Pending master reference image approval
+- **Status:** `MASTER PLATE SAVED — READY FOR APPROVAL` (`master-morning.jpg`)
 - **Map Position:** Southeast corner of Village Square
 - **Primary Story Uses:** Humour, tea-stall debates, gossip, running jokes, Sunday meetups, character bonding
 

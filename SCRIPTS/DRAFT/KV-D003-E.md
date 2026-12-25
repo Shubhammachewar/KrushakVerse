@@ -66,7 +66,7 @@ VIDEO PROMPTS:
 Saved in [../../PROMPTS/VIDEO/week-01-video-prompts.md](../../PROMPTS/VIDEO/week-01-video-prompts.md) (`KV-D003-E`).
 
 AGRICULTURAL FACT-CHECK:
-- **Status:** `NEEDS FACT-CHECK` *(general GAP / post-harvest freshness)*
+- **Status:** `VERIFIED (2026-12-25)` — Aligns with NHB postharvest handling manual (early-morning harvest, shade handling, avoiding bruising: `https://nhb.gov.in/documents/storage-manual.pdf`); tracked in [../../CROP-KNOWLEDGE/other-crops/notes.md](../../CROP-KNOWLEDGE/other-crops/notes.md).
 - **Claims checked:** Early visual scouting (including underside of leaves), clean beds, gentle harvesting, and shade handling reduce avoidable damage/freshness loss.
 - **Safety check:** Zero invented chemical sprays, doses, or storage guarantees.
 - **Source tracker:** [../../CROP-KNOWLEDGE/other-crops/notes.md](../../CROP-KNOWLEDGE/other-crops/notes.md).
@@ -103,4 +103,4 @@ CONTINUITY NOTES:
 - Introduces `LOC-GANYA-VEG` permanent geography (raised beds, thatch packing corner, stone well).
 - Teases Pandu's Watermelon Field (`KV-D004-M`).
 
-REVIEW STATUS: NEEDS FACT-CHECK
+REVIEW STATUS: READY FOR APPROVAL

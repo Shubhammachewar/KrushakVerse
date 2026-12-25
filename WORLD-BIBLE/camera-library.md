@@ -48,7 +48,7 @@
 ### 4. `LOC-SARPANCH-OFFICE` — Sarpanch Office
 | Shot | Compass Direction | Lens | Framing & Purpose | Reference Filename |
 |---|---|---|---|---|
-| **A. Establishing Wide** | South → North (low courtyard) | `35mm` | 3-bay arched veranda, terracotta roof, steps, blank green board | `master-morning.jpg` |
+| **A. Establishing Wide** | South → North (low courtyard) | `35mm` | Dark-teak flat-lintel pillared veranda, railing slats, terracotta roof, steps, blank green board | `master-morning.jpg` |
 | **B. Medium** | SW → NE across porch desk | `50mm` | Sarpanch Ji seated/standing at green-cloth desk with bell | `cam-b-medium.jpg` |
 | **C. Close-up** | Eye-level desk/bell/register | `85mm` | Brass bell ring, blank folder/soil sample reveal | `cam-c-closeup.jpg` |
 | **D. Interaction** | Reverse N → S from veranda | `50mm` | Sarpanch addressing farmers gathered in Square below | `cam-d-interaction.jpg` |

@@ -7,7 +7,7 @@
 
 ## Geography, Architecture & Props
 - **Centerpiece:** Huge mature **banyan tree** with aerial roots encircling a raised weathered sandstone *chabutra* (platform).
-- **North Backdrop:** Cream lime-washed Panchayat / Sarpanch Office with arched veranda and terracotta-tiled roof.
+- **North Backdrop:** Cream lime-washed Panchayat / Sarpanch Office with dark-teak flat-lintel pillared veranda and terracotta-tiled roof.
 - **Southeast Corner:** Village Tea Stall corrugated awning peeking cleanly across the lane.
 - **Ground:** Packed warm ochre earth with cobble border near the platform and bicycle resting neatly on the side.
 - **Fixed Props:** Wooden bench under shade, plain unpainted community bulletin board *(add text ONLY in editing)*, clay water matka stand near corner, terracotta flowerpots.

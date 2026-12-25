@@ -69,7 +69,7 @@ VIDEO PROMPTS:
 Saved in [../../PROMPTS/VIDEO/week-01-video-prompts.md](../../PROMPTS/VIDEO/week-01-video-prompts.md) (`KV-D002-E`).
 
 AGRICULTURAL FACT-CHECK:
-- **Status:** `NEEDS FACT-CHECK`
+- **Status:** `VERIFIED (2026-12-25)` — Aligns with ICAR-IIMR Kharif/Rabi maize advisories on drainage, uniform spacing & weeding (`https://www.iimr.res.in/storage/publications/3/42/1795677557_680429.pdf`); tracked in [../../CROP-KNOWLEDGE/maize/notes.md](../../CROP-KNOWLEDGE/maize/notes.md).
 - **Claims checked:** Emphasizes sunlight/airflow via variety-appropriate spacing, weed cleanliness, and drainage check to avoid waterlogging stress.
 - **Safety check:** Intentionally avoids claiming a single universal spacing measurement, seed rate, or fertilizer dose because recommendations differ by hybrid/composite variety, season, and state. Points viewers to local KVK / official guidance.
 - **Source tracker:** [../../CROP-KNOWLEDGE/maize/notes.md](../../CROP-KNOWLEDGE/maize/notes.md) (verify wording with ICAR-IIMR / local KVK).
@@ -107,4 +107,4 @@ CONTINUITY NOTES:
 - Uses Raju's experimental corner patch established in `KV-D002-M`.
 - Directly tees up Ganya's Market Adventure (`KV-D003-M`).
 
-REVIEW STATUS: NEEDS FACT-CHECK
+REVIEW STATUS: READY FOR APPROVAL

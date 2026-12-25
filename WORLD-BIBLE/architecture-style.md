@@ -29,7 +29,7 @@ Every building in Krushak Village must feel like it was built by the **same loca
 
 | Structure | Height / Stories | Footprint | Signature Architectural Details |
 |---|---|---|---|
-| **Sarpanch Office (`LOC-SARPANCH-OFFICE`)** | Single-story (`~4.8 m` ridge) | `22m × 16m` (incl. front porch) | Symmetrical 3-bay arched veranda, carved teak pillars, wide 3-step sandstone plinth, terracotta eaves, blank matte-green wall board, brass bell on desk |
+| **Sarpanch Office (`LOC-SARPANCH-OFFICE`)** | Single-story (`~4.8 m` ridge) | `22m × 16m` (incl. front porch) | Symmetrical dark-teak flat-lintel pillared veranda with wooden railing slats, wide 3-step sandstone plinth, terracotta eaves, blank matte-green wall board, brass bell on desk |
 | **Village Tea Stall (`LOC-TEA-STALL`)** | Single-level open kiosk (`~2.8 m` awning) | `10m × 8m` (incl. bench shade) | Teak posts, corrugated tin roof, muted teal-blue painted counter, steaming brass/aluminum kettle, glass cup rack, two long benches, warm evening hanging bulb |
 | **Krushak Farm School (`LOC-FARM-SCHOOL`)** | Single-story open-sided pavilion (`~4.5 m` ridge) | `18m × 12m` pavilion + `20m × 16m` outdoor **Tech Demo Area** | Low red-brick parapet wall, bamboo+teak pillars, terracotta roof, completely open breezy sides, blank matte-green chalkboard on easel, raised drip-irrigation demo beds outside |
 | **Residential Courtyard Houses (`LOC-RESIDENTIAL-AREA`)** | 1 story (`~4.2–4.8 m` ridge) | `10m–14m` wide plots | Sloping terracotta roofs, small wooden louvered windows, carved double wooden front doors, covered stoop (*otla*), Tulsi planter, flowering pink bougainvillea over wall |
