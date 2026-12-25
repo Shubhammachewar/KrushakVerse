@@ -1,22 +1,30 @@
 # Visual Generation Queue — Realistic Cinematic 3D (`R3D`)
 
-> **Last Updated:** `2026-12-25 02:42 UTC` (`08:12 AM IST`)  
-> **Quota Status:** `gemini-nano-banana-3` quota hit after saving **Village Square (`master-morning.jpg`)**. Retry after **`~3h 33m`** (~`06:15 UTC` / **`11:45 AM IST`** on Dec 25, 2026).
+> **Last Updated:** `2026-12-25 05:06 UTC` (`10:36 AM IST`)  
+> **Quota Status:** Image generation available — all **12/12 environment master plates** generated and saved (`READY FOR APPROVAL`).
 
 ---
 
-## A. Week 1 Environment Master Plates (Vertical `9:16`, Zero People, Zero Text)
+## A. Environment Master Plates (12/12 Saved — Zero People, Zero Text)
 
-| # | Location ID | Target File | Status | Notes |
-|---:|---|---|---|---|
-| 1 | `LOC-VILLAGE-SQUARE` | [ENVIRONMENT-LIBRARY/VILLAGE-SQUARE/master-morning.jpg](../ENVIRONMENT-LIBRARY/VILLAGE-SQUARE/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Sunrise East light, Panchayat behind banyan, QA passed |
-| 2 | `LOC-TEA-STALL` | `ENVIRONMENT-LIBRARY/TEA-STALL/master-morning.jpg` | `QUEUED` | Steaming brass kettle, teal counter, wooden benches |
-| 3 | `LOC-SARPANCH-OFFICE` | `ENVIRONMENT-LIBRARY/SARPANCH-OFFICE/master-morning.jpg` | `QUEUED` | Arched veranda, blank green board, brass bell |
-| 4 | `LOC-MARKET` | `ENVIRONMENT-LIBRARY/MARKET/master-morning.jpg` | `QUEUED` | Sun-faded tarps, bamboo baskets, hanging scale, mini-tempo |
-| 5 | `LOC-SAGAR-PADDY` | `ENVIRONMENT-LIBRARY/CROP-FIELDS/SAGAR-PADDY-FIELD/master-morning.jpg` | `QUEUED` | Bunded emerald paddy plots, shallow water, pump shed |
-| 6 | `LOC-RAJU-MAIZE` | `ENVIRONMENT-LIBRARY/CROP-FIELDS/RAJU-MAIZE-FIELD/master-morning.jpg` | `QUEUED` | Straight maize rows, experimental staked corner, neem tree |
-| 7 | `LOC-GANYA-VEG` | `ENVIRONMENT-LIBRARY/CROP-FIELDS/GANYA-VEGETABLE-FARM/master-morning.jpg` | `QUEUED` | Raised beds, bamboo trellises, watering can, stone well |
-| 8 | `LOC-PANDU-WATERMELON` | `ENVIRONMENT-LIBRARY/CROP-FIELDS/PANDU-WATERMELON-FIELD/master-evening.jpg` | `QUEUED` | Trailing vines, striped melons, sorting canopy, blank slate |
+All plates #1 and #3–#12 are anchored directly to `LOC-AERIAL-OVERVIEW/master-aerial.jpg` (and `LOC-VILLAGE-SQUARE/master-morning.jpg` for central hub shots). Status strictly remains `SAVED — READY FOR APPROVAL` until owner sign-off.
+
+| # | Location ID | Ratio | Target File | Status | Visual QA Notes |
+|---:|---|:---:|---|---|---|
+| 1 | `LOC-AERIAL-OVERVIEW` | `16:9` | [ENVIRONMENT-LIBRARY/AERIAL-OVERVIEW/master-aerial.jpg](../ENVIRONMENT-LIBRARY/AERIAL-OVERVIEW/master-aerial.jpg) | `SAVED — READY FOR APPROVAL` | Full 12-zone layout matches master plan; East morning light; zero people/text |
+| 2 | `LOC-VILLAGE-SQUARE` | `9:16` | [ENVIRONMENT-LIBRARY/VILLAGE-SQUARE/master-morning.jpg](../ENVIRONMENT-LIBRARY/VILLAGE-SQUARE/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Sunrise East light, Panchayat behind banyan (dark-teak flat lintel veranda), QA passed |
+| 3 | `LOC-TEA-STALL` | `9:16` | [ENVIRONMENT-LIBRARY/TEA-STALL/master-morning.jpg](../ENVIRONMENT-LIBRARY/TEA-STALL/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Exact teal counter, tin roof, unlit bulb, brass kettle, Farm School down lane; zero text |
+| 4 | `LOC-SARPANCH-OFFICE` | `9:16` | [ENVIRONMENT-LIBRARY/SARPANCH-OFFICE/master-morning.jpg](../ENVIRONMENT-LIBRARY/SARPANCH-OFFICE/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Matches Square/Aerial flat-lintel teak veranda; blank green board, brass bell; zero text |
+| 5 | `LOC-FARM-SCHOOL` | `9:16` | [ENVIRONMENT-LIBRARY/FARM-SCHOOL/master-morning.jpg](../ENVIRONMENT-LIBRARY/FARM-SCHOOL/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Matches Aerial red-brick pavilion, blank chalkboard, drip beds, weather post; zero text |
+| 6 | `LOC-MARKET` | `9:16` | [ENVIRONMENT-LIBRARY/MARKET/master-morning.jpg](../ENVIRONMENT-LIBRARY/MARKET/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Sun-faded tarps, hanging scale, pond & Banyan behind, blank blue mini-tempo; zero text |
+| 7 | `LOC-VILLAGE-POND` | `9:16` | [ENVIRONMENT-LIBRARY/VILLAGE-POND/master-morning.jpg](../ENVIRONMENT-LIBRARY/VILLAGE-POND/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Stepped sandstone ghat, Pipal tree + bench, lotus patches, residential homes behind |
+| 8 | `LOC-SAGAR-PADDY` | `9:16` | [ENVIRONMENT-LIBRARY/CROP-FIELDS/SAGAR-PADDY-FIELD/master-morning.jpg](../ENVIRONMENT-LIBRARY/CROP-FIELDS/SAGAR-PADDY-FIELD/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Terraced emerald plots, earthen bund, pump shed, bamboo windbreak, stone canal |
+| 9 | `LOC-RAJU-MAIZE` | `9:16` | [ENVIRONMENT-LIBRARY/CROP-FIELDS/RAJU-MAIZE-FIELD/master-morning.jpg](../ENVIRONMENT-LIBRARY/CROP-FIELDS/RAJU-MAIZE-FIELD/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Straight rows, staked corner patch, bucket/twine/crate; **QA Flag:** corner tree rendered with slight banyan aerial roots (verify if neem-only silhouette preferred) |
+| 10 | `LOC-GANYA-VEG` | `9:16` | [ENVIRONMENT-LIBRARY/CROP-FIELDS/GANYA-VEGETABLE-FARM/master-morning.jpg](../ENVIRONMENT-LIBRARY/CROP-FIELDS/GANYA-VEGETABLE-FARM/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Raised beds, marigolds, tomato trellises, thatch shelter, sandstone well, Banyan skyline |
+| 11 | `LOC-PANDU-WATERMELON` | `9:16` | [ENVIRONMENT-LIBRARY/CROP-FIELDS/PANDU-WATERMELON-FIELD/master-evening.jpg](../ENVIRONMENT-LIBRARY/CROP-FIELDS/PANDU-WATERMELON-FIELD/master-evening.jpg) | `SAVED — READY FOR APPROVAL` | Striped melons, straw beds, canopy, blank slate, hand-cart, warm golden light; **QA Flag:** elevated NW-looking reverse angle places Farm School left & maize right (optional eye-level SE plate can be added) |
+| 12 | `LOC-MAIN-ROAD` | `9:16` | [ENVIRONMENT-LIBRARY/MAIN-ROAD/master-morning.jpg](../ENVIRONMENT-LIBRARY/MAIN-ROAD/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Iconic entry avenue: Market/Pond left, watermelon/Tea Stall right, Banyan dead-center |
+
+*(Optional extra location plate if needed: `LOC-RESIDENTIAL-AREA/master-morning.jpg` & `chacha-ji-courtyard.jpg`.)*
 
 ---
 
@@ -33,4 +41,4 @@ Anchor EVERY sheet strictly to each character's **approved `R3D` master portrait
 | **Chacha Ji (`CHR-CHACHA-JI`)** | [chacha-ji-master-ref.jpg](../CHARACTER-LIBRARY/SUPPORTING-CAST/chacha-ji-master-ref.jpg) | `QUEUED` | `QUEUED` | `QUEUED` |
 | **Sarpanch Ji (`CHR-SARPANCH`)** | [sarpanch-ji-master-ref.jpg](../CHARACTER-LIBRARY/SUPPORTING-CAST/sarpanch-ji-master-ref.jpg) | `QUEUED` | `QUEUED` | `QUEUED` |
 
-*Recommended resume order once quota resets: generate plates #2–#8 first (7 images), then Sagar → Raju → Ganya → Pandu → Chacha Ji → Sarpanch Ji.*
+*Next generation step (after owner reviews the 12 environment plates): generate Week 1 launch cast R3D turnaround / full-body / expression sheets in order Sagar → Raju → Ganya → Pandu → Chacha Ji → Sarpanch Ji (18 images).*
