@@ -6,7 +6,7 @@
 > **Subtitles:** [PRODUCTION/VOICEOVERS/KV-D001-M/KV-D001-M.srt](../VOICEOVERS/KV-D001-M/KV-D001-M.srt)  
 > **Lighting Lock:** `LIGHT-MORNING` (`6:30–9:30 AM`, low **East** honey-gold sun `4200–4800K`, long shadows stretching West) · `WX-CLEAR`  
 > **Audio Status:** Pending `SARVAM_API_KEY` (`6` dialogue lines via [generate_episode.py](../VOICEOVERS/generate_episode.py))  
-> **Keyframe Status:** Queued until `gemini-nano-banana-3` quota resets (`~10:02 UTC` / `03:32 PM IST`, Dec 25, 2026)
+> **Keyframe Status:** **`9/9 KEYFRAMES GENERATED — READY FOR APPROVAL`** (saved in `PRODUCTION/STORYBOARDS/KV-D001-M/s1a-keyframe.jpg` → `s4b-keyframe.jpg`)
 
 ---
 

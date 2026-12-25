@@ -1,7 +1,7 @@
 # Visual Generation Queue — Realistic Cinematic 3D (`R3D`)
 
-> **Last Updated:** `2026-12-25 05:13 UTC` (`10:43 AM IST`)  
-> **Quota Status:** `gemini-nano-banana-3` quota hit after saving the fixed eye-level SE **Pandu Watermelon (`master-evening.jpg`)**. Retry after **`~4h 49m`** (~`10:02 UTC` / **`03:32 PM IST`** on Dec 25, 2026).
+> **Last Updated:** `2026-12-25 06:11 UTC` (`11:41 AM IST`)  
+> **Quota Status:** **ACTIVE** — successfully generated all **`9/9` `KV-D001-M` Day 1 Morning storyboard keyframes** (`s1a`–`s4b`, including clean `s1a` single-chabutra v2). Ready to generate `KV-D001-E`, `LOC-RAJU-MAIZE` neem fix, or Week 1 cast turnaround sheets next!
 
 ---
 
