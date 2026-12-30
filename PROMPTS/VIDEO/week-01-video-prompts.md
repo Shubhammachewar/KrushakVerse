@@ -15,7 +15,7 @@
 
 ### `KV-D001-M` (Welcome to Krushak Village)
 - **S1:** Slow smooth push-in toward Chacha Ji smiling, gentle tap of wooden stick, leaves swaying softly, dappled sunlight shimmering.
-- **S2:** Gentle horizontal pan connecting Raju gesturing slightly, Ganya jogging in slowly holding basket, Pandu glancing at watch smiling. *(If 3-person drift occurs, split into 2 cuts!)*
+- **S2:** Gentle horizontal pan connecting Raju gesturing slightly, Ganesh jogging in slowly holding basket, Laxman glancing at watch smiling. *(If 3-person drift occurs, split into 2 cuts!)*
 - **S3:** Subtle tilt-up toward Sarpanch Ji raising calm welcoming hand on sunlit veranda.
 - **S4:** Gentle golden breeze moving emerald paddy shoots & Sagar's gamcha as he folds hands warmly smiling.
 
@@ -37,25 +37,25 @@
 - **S3:** Earnest nod & gentle grip on plain dark phone.
 - **S4:** Warm friendly pat on shoulder from Sagar, subtle golden sunset dust motes.
 
-### `KV-D003-M` (Ganya's Market Adventure)
-- **S1:** Brisk smooth front-tracking walk/jog of Ganya balancing stacked baskets cleanly (watch hand/finger count!).
-- **S2:** Short playful stop-skid + smooth toss-free cut to Pandu catching single purple brinjal cleanly. *(Split catch into quick 2-shot cut if physics warp!)*
-- **S3:** Calm side motion of Pandu neatly arranging vegetables while Ganya leans watching.
+### `KV-D003-M` (Ganesh's Market Adventure)
+- **S1:** Brisk smooth front-tracking walk/jog of Ganesh balancing stacked baskets cleanly (watch hand/finger count!).
+- **S2:** Short playful stop-skid + smooth toss-free cut to Laxman catching single purple brinjal cleanly. *(Split catch into quick 2-shot cut if physics warp!)*
+- **S3:** Calm side motion of Laxman neatly arranging vegetables while Ganesh leans watching.
 - **S4:** Proud smile & thumbs-up exchange in warm sunlit alley.
 
-### `KV-D003-E` (Meet Ganya)
+### `KV-D003-E` (Meet Ganesh)
 - **S1:** Gentle set-down of watering can, cheerful smile wiping forehead briefly.
 - **S2:** Slow delicate turning of a broad green vegetable leaf revealing clean underside.
 - **S3:** Careful slow placement of fresh tomato/brinjal into bamboo basket under cool shade.
 - **S4:** Warm friendly wave and gentle breeze through vegetable trellises.
 
-### `KV-D004-M` (Pandu's Business Dream)
+### `KV-D004-M` (Laxman's Business Dream)
 - **S1:** Subtle confident tap on pocket ledger, light golden canvas canopy flutter.
-- **S2:** Playful hand-rubbing lean from Raju; cool knowing smirk from Pandu.
+- **S2:** Playful hand-rubbing lean from Raju; cool knowing smirk from Laxman.
 - **S3:** Crisp pen click gesture + wide-eyed freeze reaction from Raju.
 - **S4:** Shared hearty laugh and warm golden sunlight pull-back.
 
-### `KV-D004-E` (Meet Pandu)
+### `KV-D004-E` (Meet Laxman)
 - **S1:** Calm hand resting firmly on striped watermelon, slight nod to camera.
 - **S2:** Careful slow placement of striped fruit onto soft golden straw cushion.
 - **S3:** Confident honest smile, slight tap on plain ledger.
@@ -87,13 +87,13 @@
 
 ### `KV-D007-M` (Sunday Tea Stall)
 - **S1:** Lively warm chatter smiles, steam drifting gracefully. *(Keep scene short 4–5s for 5-person consistency!)*
-- **S2:** Snappy 3-person reaction shot—Pandu tapping ledger, Ganya pointing grinning, Raju mock-shocked.
+- **S2:** Snappy 3-person reaction shot—Laxman tapping ledger, Ganesh pointing grinning, Raju mock-shocked.
 - **S3:** Playful eyebrow raise from Raju; calm confident nod from Sagar.
 - **S4:** Joyful glass-raise toast, slow pull-back.
 
 ### `KV-D007-E` (What Makes a Successful Farmer?)
 - **S1:** Gentle sunset breeze moving Banyan aerial roots; serene camera drift toward seated friends.
-- **S2 (4 Separate Clips!):** Keep each single-character 85mm close-up (`Sagar`, `Ganya`, `Pandu`, `Raju`) in its own clip so faces stay 100% locked!
+- **S2 (4 Separate Clips!):** Keep each single-character 85mm close-up (`Sagar`, `Ganesh`, `Laxman`, `Raju`) in its own clip so faces stay 100% locked!
 - **S3:** Warm dignified nod & soft proud smile from Chacha Ji.
 - **S4:** Slow cinematic twilight pull-back leaving bottom subtitle safe zone clear.
 

@@ -3,7 +3,7 @@
 - **Location ID:** `LOC-MAIN-ROAD`
 - **Status:** `MASTER PLATE SAVED — READY FOR APPROVAL` (`master-morning.jpg`)
 - **Geometry:** `5.5 m` wide compacted ochre earth road with grey-tan sandstone edge curbs & gentle drainage swales
-- **Route:** South rural highway → Market (W) & Pandu cart spur (E) → mango curve → Village Square (`0, 0`)
+- **Route:** South rural highway → Market (W) & Laxman cart spur (E) → mango curve → Village Square (`0, 0`)
 - **Primary Story Uses:** Arrivals/departures (Dr. Sharma, Master Ji, visitors), morning bicycle commutes, series cold-open travel shots
 - **Master Prompt:** See `#12` in [../../PROMPTS/IMAGE/krushak-village-master-prompts.md](../../PROMPTS/IMAGE/krushak-village-master-prompts.md)
 - **Camera Setups:** See [../../WORLD-BIBLE/camera-library.md](../../WORLD-BIBLE/camera-library.md)

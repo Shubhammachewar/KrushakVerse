@@ -1,0 +1,12 @@
+AI makes it dangerously easy to generate 100 polished farming videos a week.
+
+The problem? A confident voiceover recommending an unverified pesticide rate or invented fertilizer dose can hurt real livelihoods.
+
+As we set up the production pipeline for Krushak Village, we locked three non-negotiable guardrails before publishing a single episode:
+1. No invented numbers: Zero unverified doses, spray intervals, mixtures, or yield guarantees.
+2. Symptoms ≠ Diagnosis: Visual cues start an inspection—confirmed action belongs with local KVKs, soil tests, and official agricultural university advisories.
+3. Human-in-the-loop QA: Every script carries a [NEEDS FACT-CHECK] gate, and every animated scene is reviewed for visual continuity and safety (including PPE when discussing crop protection).
+
+AI should scale clarity and connection—never guesswork.
+
+#AIinAgriculture #AgriTech #ResponsibleAI #PrecisionAgriculture #KVK #KrushakVillage

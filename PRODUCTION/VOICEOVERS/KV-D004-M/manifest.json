@@ -1,0 +1,80 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-LAXMAN",
+    "speaker_hi": "लक्ष्मण",
+    "direction": "",
+    "text": "सुनो… ये सिर्फ़ तरबूज नहीं, कृषक विलेज का सबसे बड़ा ब्रांड है! हर फल एक जैसा दमदार, हर सौदा एकदम साफ़!",
+    "file": "s01-l01-laxman.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 641514
+  },
+  {
+    "scene": 2,
+    "index": 2,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "वाह लक्ष्मण भाई! कंपनी बना रहे हो तो मुझे 'चीफ़ टेस्टर' बना दो—मुफ़्त में चखकर क्वालिटी बता दूंगा!",
+    "file": "s02-l02-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 647306
+  },
+  {
+    "scene": 2,
+    "index": 3,
+    "character_id": "CHR-LAXMAN",
+    "speaker_hi": "लक्ष्मण",
+    "direction": "dry instant smirk",
+    "text": "वाह! तेरा 'मुफ़्त टेस्ट' मतलब पूरा खेत ख़ाली!",
+    "file": "s02-l03-laxman.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 264044
+  },
+  {
+    "scene": 3,
+    "index": 4,
+    "character_id": "CHR-LAXMAN",
+    "speaker_hi": "लक्ष्मण",
+    "direction": "",
+    "text": "नियम साफ़ है राजू—एक टुकड़ा चखने के बदले… चाय की टपरी पर एक हफ्ते की चाय तेरी तरफ़ से!",
+    "file": "s03-l04-laxman.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 497242
+  },
+  {
+    "scene": 3,
+    "index": 5,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "अरे ये बिज़नेस है या डकैती?!",
+    "file": "s03-l05-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 170660
+  },
+  {
+    "scene": 4,
+    "index": 6,
+    "character_id": "CHR-LAXMAN",
+    "speaker_hi": "लक्ष्मण",
+    "direction": "",
+    "text": "हंसी-मज़ाक अपनी जगह—शाम को बताता हूं असली क्वालिटी से मंडी में भाव कैसे मिलता है!",
+    "file": "s04-l06-laxman.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 415114
+  }
+]

@@ -5,6 +5,19 @@
 
 These instructions govern every agent working in this repository (`KrushakVerse` / `KRUSHAK-VILLAGE/`).
 
+## Start Here: Shared Memory and Skills
+
+This folder holds everything an agent needs, so any new Claude or Antigravity session can continue the work.
+
+1. **At the start**, read [PROJECT-MEMORY/MEMORY.md](PROJECT-MEMORY/MEMORY.md) (owner decisions and habits) and [PROJECT-MEMORY/CURRENT-STATE.md](PROJECT-MEMORY/CURRENT-STATE.md) (progress and next steps), unless they are already loaded. On a new computer, also read [PROJECT-MEMORY/SETUP.md](PROJECT-MEMORY/SETUP.md).
+2. **Use the matching skill** in `.agents/skills/`:
+   - `krushak-new-episode` — script, storyboard, start pictures, Flow prompts
+   - `krushak-make-reel` — edit the clips into a finished reel
+   - `krushak-publishing-kit` — cover, captions, checklist, LinkedIn kit
+   - `krushak-record-approval` — update every record after an approval or a post
+3. **Before finishing**, save what changed: progress in `CURRENT-STATE.md`, new owner decisions or corrections in `MEMORY.md`, and better ways of working in the skill itself. An app's private memory is not enough, because other agents cannot see it.
+4. **Never save** passwords, API keys or personal contact details in this folder. Keep work that must last out of temporary folders.
+
 ## Core Operating Rules
 
 1. **Role:** Act as the creative director, showrunner, scriptwriter, production planner, and content coordinator for Krushak Village.
@@ -67,7 +80,7 @@ A Reel is ready for owner approval only when:
 - [ ] Agricultural claims have verified source notes or are clearly flagged as `[NEEDS FACT-CHECK]`.
 - [ ] Scenes include a visual continuity and no-rendered-text QA check.
 - [ ] Audio, SFX, and readable Hindi subtitles are prepared.
-- [ ] Framing is designed for vertical 9:16 master export without platform watermarks.
+- [ ] Framing is designed for vertical 9:16 master export without platform watermarks. **One exception:** Google's visible "Veo" mark stays on Google Flow clips; never remove, blur, cover, or crop it out (approved by the project owner, 2026-12-25).
 - [ ] Platform-specific metadata (IG caption, FB caption, YT title/description, hashtags, thumbnail idea) are prepared.
 - [ ] Episode and prompt files are saved in the correct repository folders.
 - [ ] Project owner has approved it (for moving to `APPROVED`).

@@ -1,6 +1,6 @@
 # Other Crops (Vegetables, Watermelon, Sugarcane & Future Pool)
 
-- **Lead Characters:** `CHR-GANYA` (Vegetables), `CHR-PANDU` (Watermelon), `CHR-SHANKAR` (Sugarcane)
+- **Lead Characters:** `CHR-GANESH` (Vegetables), `CHR-LAXMAN` (Watermelon), `CHR-SHANKAR` (Sugarcane)
 - **Status:** `WEEK 1 VERIFIED (GENERAL GAP & POST-HARVEST HANDLING)`
 
 ## Verified Official Sources (Week 1)
@@ -19,3 +19,13 @@
 ## Future Crop Folders (Add As Approved)
 - Sugarcane (`ICAR-IISR` / `SBI`)
 - Tomato, Chilli, Onion, Potato, Orange, Banana (populate only after Week 5 characters are approved)
+
+## Week 2–3 Fact-Check Log (Days 8–15)
+| Episode ID | Claim / Topic | Status | Source |
+|---|---|---|---|
+| `KV-D009-M` | Lush leaves with few fruits: possible excess nitrogen | `VERIFIED (2026-12-27)` as a possible cause only | Parbhani agricultural university brinjal trial; University of Delaware Extension; full list in [script](../../SCRIPTS/APPROVED/KV-D009-M.md) |
+| `KV-D009-E` | Three questions before adding fertilizer | `VERIFIED (2026-12-28)`, source check only | Soil Health Card manual; TNAU; Maryland Extension; full list in [script](../../SCRIPTS/APPROVED/KV-D009-E.md) |
+| `KV-D010-E` | Watermelon ripeness signs and handling | `NEEDS FACT-CHECK` (sources found 2026-12-26) | Utah State and Maryland Extension; NHB; full list in [script](../../SCRIPTS/DRAFT/KV-D010-E.md) |
+| `KV-D012-E` | Balanced nutrition and nutrient roles | `NEEDS FACT-CHECK` (sources found 2026-12-26) | ICAR STCR; FAO; Nevada Extension; full list in [script](../../SCRIPTS/DRAFT/KV-D012-E.md) |
+| `KV-D013-E` | Earthworms, organic matter, residue burning | `NEEDS FACT-CHECK` (sources found 2026-12-26) | FAO; ICAR journal review; full list in [script](../../SCRIPTS/DRAFT/KV-D013-E.md) |
+| `KV-D014-E` | Quiz repeating Days 8–13 | `NEEDS FACT-CHECK` (sources found 2026-12-26) | Same sources as those episodes; full list in [script](../../SCRIPTS/DRAFT/KV-D014-E.md) |

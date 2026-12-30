@@ -1,0 +1,93 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "triumphant",
+    "text": "फ़ैसला हो गया सागर! मेरा मक्का तेरे धान से तीन हाथ ऊंचा है—मैं जीत गया!",
+    "file": "s01-l01-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 455618
+  },
+  {
+    "scene": 2,
+    "index": 2,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "calm",
+    "text": "राजू, ये तो ऊंट और बकरी की लंबाई का मुकाबला हुआ!",
+    "file": "s02-l02-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 378322
+  },
+  {
+    "scene": 2,
+    "index": 3,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "hopeful",
+    "text": "तो बकरी ने हार मान ली?",
+    "file": "s02-l03-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 171166
+  },
+  {
+    "scene": 3,
+    "index": 4,
+    "character_id": "CHR-CHACHA-JI",
+    "speaker_hi": "चाचा जी",
+    "direction": "",
+    "text": "अरे, मुकाबला कद का नहीं, देखभाल का करो!",
+    "file": "s03-l04-chacha-ji.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ashutosh_hi_conversational",
+    "status": "OK",
+    "bytes": 419358
+  },
+  {
+    "scene": 3,
+    "index": 5,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "smiling",
+    "text": "तो शर्त ये—सात दिन, रोज़ सुबह दस मिनट अपने खेत का चक्कर। जो एक दिन चूका, वो हारा!",
+    "file": "s03-l05-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 645760
+  },
+  {
+    "scene": 4,
+    "index": 6,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "cocky",
+    "text": "बस दस मिनट? बाएं हाथ का खेल है! कल सुबह पांच बजे देख लेना!",
+    "file": "s04-l06-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 412006
+  },
+  {
+    "scene": 4,
+    "index": 7,
+    "character_id": "CHR-CHACHA-JI",
+    "speaker_hi": "चाचा जी",
+    "direction": "to camera",
+    "text": "ये लड़का आज तक सात बजे से पहले उठा है क्या?",
+    "file": "s04-l07-chacha-ji.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ashutosh_hi_conversational",
+    "status": "OK",
+    "bytes": 400506
+  }
+]

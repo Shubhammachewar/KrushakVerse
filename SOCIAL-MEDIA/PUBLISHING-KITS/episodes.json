@@ -1,0 +1,435 @@
+{
+  "KV-D001-M": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D001-M-veo-draft-v3.mp4",
+    "pillar": "story",
+    "time": "सुबह 8 से 10 बजे (8–10 AM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D001-M/s1b-keyframe.jpg",
+      "hook": [
+        "गांव में",
+        "स्वागत है!"
+      ]
+    },
+    "pinned": "आज शाम का एपिसोड: सागर के धान के खेत में राजू ढूंढेगा \"जादुई दवाई\"! 🌾 तब तक बताइए, आपके गांव की सुबह कहां शुरू होती है: चाय की टपरी पर या खेत में? 👇",
+    "poll": {
+      "question": "गांव में सबसे मज़ेदार कौन?",
+      "options": [
+        "राजू",
+        "गणेश",
+        "लक्ष्मण",
+        "चाचा जी"
+      ]
+    },
+    "alt": "बरगद के नीचे बैठे चाचा जी मुस्कुराते हुए गांव में स्वागत कर रहे हैं। वीडियो में राजू, गणेश, लक्ष्मण, सरपंच जी और सागर भी मिलते हैं।",
+    "warning": "The project owner approved this video on 2026-12-27. Post it on a day when the evening video (KV-D001-E) is also ready. The voice, the end card and the captions all say \"आज शाम\" (this evening).",
+    "whatsapp": "राम राम! 🙏 मिलिए कृषक विलेज के लोगों से: चाचा जी, राजू, गणेश, लक्ष्मण, सरपंच जी और सागर।\nगांव की मज़ेदार कहानियां और काम की खेती, एक छोटे वीडियो में। देखिए और अपने गांव के ग्रुप में भेजिए 🌾"
+  },
+  "KV-D001-E": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D001-E-veo-draft-v2.mp4",
+    "pillar": "education",
+    "time": "शाम 6 से 8 बजे (6–8 PM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D001-E/s2a-keyframe.jpg",
+      "hook": [
+        "कोई जादुई",
+        "दवाई नहीं!"
+      ]
+    },
+    "pinned": "सुबह वाला एपिसोड छूट गया? पूरे गांव से मिलने के लिए हमारी प्रोफ़ाइल पर \"गांव की पहली सुबह\" देखिए। 🌾 और बताइए, आप खेत पर रोज़ कितने बजे पहुंचते हैं? 👇",
+    "poll": {
+      "question": "खेत में सबसे पहले क्या देखते हैं?",
+      "options": [
+        "मेड़",
+        "पानी",
+        "पत्ती का रंग",
+        "खरपतवार या कीड़ा"
+      ]
+    },
+    "alt": "धान के खेत की मेड़ पर सागर राजू को समझा रहा है कि कोई जादुई दवाई नहीं होती। वीडियो में रोज़ देखने की चार चीज़ें हैं: मेड़, पानी, पत्ती का रंग, और खरपतवार या कीड़ा।",
+    "warning": "The project owner approved this video on 2026-12-27. Post it on the same day as the morning video (KV-D001-M), and only when the next morning's video (KV-D002-M) is ready. The voice, the end card and the Instagram caption all say \"कल सुबह\" (tomorrow morning).",
+    "whatsapp": "राजू को लगा सागर के पास कोई जादुई दवाई है 😄 असली राज़ है रोज़ खेत को ध्यान से देखना।\nधान उगाने वाले अपने किसान भाई को यह वीडियो भेजिए 🌾"
+  },
+  "KV-D002-M": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D002-M-veo-draft-v2.mp4",
+    "pillar": "comedy",
+    "time": "सुबह 8 से 10 बजे (8–10 AM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D002-M/s3b-keyframe.jpg",
+      "hook": [
+        "राजू का",
+        "जुगाड़ फेल!"
+      ]
+    },
+    "pinned": "आज शाम का एपिसोड: राजू के खेत में मक्का की 3 सही आदतें। 🌽 तब तक बताइए, आपका सबसे मज़ेदार जुगाड़ कौन-सा था? 👇",
+    "poll": {
+      "question": "राजू का जुगाड़ कैसा लगा?",
+      "options": [
+        "एकदम धांसू",
+        "पूरा फेल",
+        "टेस्टिंग चल रही है"
+      ]
+    },
+    "alt": "मक्का के खेत में राजू लकड़ी के बक्से पर भुट्टा लिए बैठा झेंपकर मुस्कुरा रहा है और पीछे सागर हंसी रोक रहा है। राजू का रस्सी और डिब्बे वाला जुगाड़ उसी पर उलटा पड़ गया।",
+    "warning": "The project owner approved this video on 2026-12-27. Post it the morning after the Day 1 evening video (KV-D001-E), and only when the Day 2 evening video (KV-D002-E) is ready for the same day. The voice, the end card and the YouTube description all promise the maize lesson this evening (\"शाम को\").",
+    "whatsapp": "राजू ने चिड़िया भगाने का नया जुगाड़ लगाया… और खुद ही फंस गया! 😂🌽\nअपने ग्रुप के जुगाड़ू दोस्त को यह वीडियो भेजिए।"
+  },
+  "KV-D002-E": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D002-E-veo-draft-v1.mp4",
+    "pillar": "education",
+    "time": "शाम 6 से 8 बजे (6–8 PM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D002-E/s1a-keyframe.jpg",
+      "hook": [
+        "ज़्यादा पौधे",
+        "= गलती?"
+      ],
+      "focus": "100% 24%",
+      "zoom": 1.7
+    },
+    "pinned": "राजू का जुगाड़ कैसे फेल हुआ, यह सुबह वाले एपिसोड में हमारी प्रोफ़ाइल पर देखिए। 😂 और बताइए, आप इस बार मक्का लगा रहे हैं या कोई और फसल? 👇",
+    "poll": {
+      "question": "मक्का के खेत में सबसे पहले क्या देखते हैं?",
+      "options": [
+        "सही दूरी",
+        "खरपतवार सफाई",
+        "पानी निकासी"
+      ]
+    },
+    "alt": "शाम के मक्का के खेत में राजू सिर खुजा रहा है और सागर उसे समझा रहा है कि पौधे सटाकर लगाना गलती है। वीडियो में मक्का की तीन सीधी आदतें हैं: सही दूरी, खरपतवार सफाई और पानी निकासी।",
+    "warning": "The project owner approved this video on 2026-12-26. Post it on the same day as the morning video (KV-D002-M), and only when the next morning's video (KV-D003-M) is ready. The voice, the end card and the Instagram caption all say \"कल सुबह\" (tomorrow morning).",
+    "whatsapp": "क्या ज़्यादा पौधे लगाने से ज़्यादा भुट्टे मिलते हैं? 🌽 राजू की गलती और मक्का की 3 सीधी आदतें देखिए।\nसही दूरी और बीज दर अपने KVK से पूछकर ही तय करें। मक्का वाले किसान भाई को भेजिए 🙏"
+  },
+  "KV-D003-M": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D003-M-veo-draft-v1.mp4",
+    "pillar": "comedy",
+    "time": "सुबह 8 से 10 बजे (8–10 AM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D003-M/s2a-keyframe.jpg",
+      "hook": [
+        "रॉकेट गणेश",
+        "मंडी में!"
+      ]
+    },
+    "pinned": "आज शाम का एपिसोड: गणेश की अपनी सब्ज़ी की बारी और 3 आसान आदतें। 🥬 तब तक बताइए, आपकी मंडी सुबह कितने बजे खुलती है? 👇",
+    "poll": {
+      "question": "मंडी में सबसे ज़रूरी क्या है?",
+      "options": [
+        "जल्दी पहुंचना",
+        "माल की छंटाई",
+        "दोनों"
+      ]
+    },
+    "alt": "सुबह की मंडी में गणेश सब्ज़ियों का टोकरा लिए हड़बड़ाकर रुकता है और उछला हुआ बैंगन लक्ष्मण आराम से एक हाथ से पकड़ लेता है। लक्ष्मण उसे समझाता है कि भागने से ज़्यादा माल की छंटाई और सजावट काम आती है।",
+    "warning": "The project owner approved this video on 2026-12-27. Post it the morning after the Day 2 evening video (KV-D002-E), and only when the Day 3 evening video (KV-D003-E) is ready for the same day. The voice and the end card both promise Ganesh's own story this evening (\"शाम को\").",
+    "whatsapp": "रॉकेट की रफ़्तार से मंडी पहुंचा गणेश… और बैंगन हवा में! 😂🍆\nजो दोस्त हमेशा हड़बड़ी में रहता है, उसे यह वीडियो भेजिए।"
+  },
+  "KV-D003-E": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D003-E-veo-draft-v1.mp4",
+    "pillar": "education",
+    "time": "शाम 6 से 8 बजे (6–8 PM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D003-E/s2a-keyframe.jpg",
+      "hook": [
+        "गणेश के",
+        "3 नियम"
+      ]
+    },
+    "pinned": "मंडी में गणेश की भागदौड़ देखनी है? सुबह वाला एपिसोड हमारी प्रोफ़ाइल पर है। 😂 और बताइए, तीनों में से कौन-सी आदत आप पहले से अपनाते हैं: 1, 2 या 3? 👇",
+    "poll": {
+      "question": "सब्ज़ी की खेती में सबसे पहले क्या देखते हैं?",
+      "options": [
+        "पत्तों के नीचे",
+        "क्यारियों की सफ़ाई",
+        "तुड़ाई और छांव"
+      ]
+    },
+    "alt": "गणेश मंडी में सब्ज़ियों का टोकरा लिए अपना परिचय देता है, फिर अपनी सब्ज़ी की बारी में बैंगन का पत्ता पलटकर जांचता है। वीडियो में तीन सीधी आदतें हैं: पत्तों के नीचे जांच, क्यारियों की साफ़-सफ़ाई, और प्यार से तुड़ाई करके छांव में रखना।",
+    "warning": "The project owner approved this video on 2026-12-26. Post it on the same day as the morning video (KV-D003-M), and only when the next morning's video (KV-D004-M) is ready. The voice and the end card both promise Laxman's story \"कल सुबह\" (tomorrow morning).",
+    "whatsapp": "सब्ज़ी की खेती की 3 आसान आदतें, गणेश की बारी से: पत्तों के नीचे जांच, साफ़ क्यारी, और संभालकर तुड़ाई। 🥬\nसब्ज़ी उगाने वाले किसान भाई को यह वीडियो भेजिए 🙏"
+  },
+  "KV-D004-M": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D004-M-veo-draft-v1.mp4",
+    "pillar": "story",
+    "time": "सुबह 8 से 10 बजे (8–10 AM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D004-M/s2a-keyframe.jpg",
+      "hook": [
+        "मुफ़्त टेस्टर",
+        "राजू!"
+      ]
+    },
+    "pinned": "आज शाम का एपिसोड: मंडी जाने से पहले लक्ष्मण की 3 आदतें। 🍉 तब तक बताइए, एक टुकड़े तरबूज के बदले हफ्ते भर की चाय, सौदा मंज़ूर है? 👇",
+    "poll": {
+      "question": "लक्ष्मण का सौदा कैसा है?",
+      "options": [
+        "बिज़नेस",
+        "डकैती 😂"
+      ]
+    },
+    "alt": "लक्ष्मण अपने तरबूज के खेत में बड़े बिज़नेस का सपना सुनाता है। राजू मुफ़्त में 'चीफ़ टेस्टर' बनना चाहता है, तो लक्ष्मण एक टुकड़े के बदले एक हफ्ते की चाय मांग लेता है। राजू हैरान रह जाता है, फिर दोनों हंसते हैं।",
+    "warning": "The project owner approved this video on 2026-12-26. Post it the morning after the Day 3 evening video (KV-D003-E), and only when the Day 4 evening video (KV-D004-E) is ready for the same day. The voice and the end card both promise Laxman's own story this evening (\"शाम को\").",
+    "whatsapp": "राजू बनना चाहता था मुफ़्त का \"चीफ़ टेस्टर\"… लक्ष्मण ने बदले में हफ्ते भर की चाय मांग ली! 😂🍉\nअपने ग्रुप के मुफ़्त टेस्टर को यह वीडियो भेजिए।"
+  },
+  "KV-D004-E": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D004-E-veo-draft-v1.mp4",
+    "pillar": "education",
+    "time": "शाम 6 से 8 बजे (6–8 PM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D004-E/s2a-keyframe.jpg",
+      "hook": [
+        "भाव से पहले",
+        "क्वालिटी!"
+      ]
+    },
+    "pinned": "राजू \"चीफ़ टेस्टर\" कैसे बना? सुबह वाला एपिसोड हमारी प्रोफ़ाइल पर देखिए। 😂 और बताइए, खर्च और बिक्री का हिसाब आप कॉपी में लिखते हैं या फ़ोन में? 👇",
+    "poll": {
+      "question": "मंडी जाने से पहले आप सबसे पहले क्या करते हैं?",
+      "options": [
+        "संभालकर रखना",
+        "छांटना",
+        "हिसाब लिखना"
+      ]
+    },
+    "alt": "लक्ष्मण शाम की सुनहरी रोशनी में अपने तरबूज के खेत में है। वह तीन सीधी आदतें बताता है: फल को संभालकर पुआल पर रखना, आकार और हालत के हिसाब से छांटना, और खर्च-बिक्री का हिसाब लिखना।",
+    "warning": "The project owner approved this video on 2026-12-26. Post it on the same day as the morning video (KV-D004-M), and only when the next morning's video (KV-D005-M) is ready. The voice and the end card both promise Chacha Ji's stories \"कल सुबह\" (tomorrow morning).",
+    "whatsapp": "\"भाव से पहले क्वालिटी बोलती है!\" 🍉 मंडी जाने से पहले लक्ष्मण की 3 आदतें: संभालकर रखना, छांटना, और हिसाब लिखना।\nफल या सब्ज़ी बेचने वाले किसान भाई को यह वीडियो भेजिए 🙏"
+  },
+  "KV-D005-M": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D005-M-veo-draft-v1.mp4",
+    "pillar": "comedy",
+    "time": "सुबह 8 से 10 बजे (8–10 AM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D005-M/s3a-keyframe.jpg",
+      "hook": [
+        "असली",
+        "अनुभव!"
+      ]
+    },
+    "pinned": "आज शाम का एपिसोड: पुराना अनुभव या नई तकनीक, कौन जीतेगा? ☕ तब तक चाचा जी के छाते के लिए एक ☂️ भेज दीजिए! 👇",
+    "poll": {
+      "question": "बारिश का पता आप कैसे लगाते हैं?",
+      "options": [
+        "बादल देखकर",
+        "फ़ोन पर",
+        "चाचा जी से पूछकर 😂"
+      ]
+    },
+    "alt": "सुबह चाय की टपरी पर चाचा जी राजू और गणेश को सुनाते हैं कि पहले बिना फ़ोन के बारिश का पता चल जाता था। वह कहते हैं कि आज धूप चमकेगी, पर अपने पास काला छाता रखे हुए हैं। सब हंस पड़ते हैं।",
+    "warning": "The project owner approved this video on 2026-12-27. Post it the morning after the Day 4 evening video (KV-D004-E), and only when the Day 5 evening video (KV-D005-E) is ready, because the voice and the end card both say to come back in the evening.",
+    "whatsapp": "चाचा जी बोले, आज धूप चमकेगी… फिर छाता क्यों छुपा रखा है? 😂☂️\nअपने घर के सबसे मज़ेदार बड़े-बुज़ुर्ग को यह वीडियो दिखाइए।"
+  },
+  "KV-D005-E": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D005-E-veo-draft-v1.mp4",
+    "pillar": "story",
+    "time": "शाम 6 से 8 बजे (6–8 PM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D005-E/s1b-keyframe.jpg",
+      "hook": [
+        "पुराना",
+        "बनाम नया?"
+      ]
+    },
+    "pinned": "चाचा जी का छुपा हुआ छाता देखा? सुबह वाला एपिसोड हमारी प्रोफ़ाइल पर है। 😂 और बताइए, अपने बड़ों से सीखी खेती की कौन-सी बात आज भी काम आती है? 👇",
+    "poll": {
+      "question": "खेती में क्या ज़्यादा काम आता है?",
+      "options": [
+        "पुराना अनुभव",
+        "नई तकनीक",
+        "दोनों का मेल 🌱"
+      ]
+    },
+    "alt": "शाम को चाय की टपरी पर राजू अपना मोबाइल दिखाकर कहता है कि पुरानी बातें अब पुरानी हो गईं। चाचा जी मज़ाक में टोकते हैं। सागर समझाता है कि अनुभव और नई तकनीक, दोनों साथ चलें तो सबसे अच्छा। आखिर में सागर और चाचा जी चाय के गिलास टकराते हैं।",
+    "warning": "The project owner approved this video on 2026-12-27. Post it the same evening as the Day 5 morning video (KV-D005-M), and only when the Day 6 morning video (KV-D006-M) is ready, because the voice and the end card both promise the panchayat meeting tomorrow morning.",
+    "whatsapp": "पुराना अनुभव या नई तकनीक? 🌱 चाय की टपरी पर चाचा जी और सागर का प्यारा जवाब सुनिए।\nअपने घर के बड़ों और बच्चों, दोनों को यह वीडियो भेजिए ☕"
+  },
+  "KV-D006-M": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D006-M-veo-draft-v1.mp4",
+    "pillar": "comedy",
+    "time": "सुबह 8 से 10 बजे (8–10 AM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D006-M/s1a-keyframe.jpg",
+      "hook": [
+        "बड़ा ऐलान",
+        "क्या था?"
+      ]
+    },
+    "pinned": "आज शाम का एपिसोड: सागर बताएगा कि मिट्टी की जांच क्यों ज़रूरी है। 🌱 तब तक बताइए, किसका अंदाज़ा सबसे मज़ेदार था: राजू, लक्ष्मण या गणेश? 👇",
+    "poll": {
+      "question": "खेत की मिट्टी जांच कब करवाई थी?",
+      "options": [
+        "इसी साल",
+        "कई साल पहले",
+        "अभी तक नहीं 😅"
+      ]
+    },
+    "alt": "सुबह पंचायत के बरामदे पर सरपंच जी घंटी बजाकर ऐलान की बात करते हैं। राजू मुफ़्त ड्रोन, लक्ष्मण मंडी के नए दाम और गणेश सब्ज़ी की बड़ी गाड़ी का अंदाज़ा लगाते हैं। सरपंच जी बताते हैं कि पूरे गांव में मिट्टी की जांच होगी। राजू कहता है कि मिट्टी तो भूरी ही होती है, और सागर हंस पड़ता है।",
+    "warning": "The project owner approved this video on 2026-12-27. Post it the morning after the Day 5 evening video (KV-D005-E), and only when the Day 6 evening video (KV-D006-E) is ready, because the voice and the end card both say to come back in the evening.",
+    "whatsapp": "सरपंच जी का बड़ा ऐलान, और राजू को लगा मुफ़्त ड्रोन मिलेगा! 😂📢\nअसली ऐलान क्या था? वीडियो देखिए और अपने गांव के ग्रुप में भेजिए।"
+  },
+  "KV-D006-E": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D006-E-veo-draft-v1.mp4",
+    "pillar": "education",
+    "time": "शाम 6 से 8 बजे (6–8 PM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D006-E/s1a-keyframe.jpg",
+      "hook": [
+        "पहले जांच,",
+        "फिर खाद!"
+      ]
+    },
+    "pinned": "सरपंच जी के ऐलान पर मचा हंगामा सुबह वाले एपिसोड में हमारी प्रोफ़ाइल पर देखिए। 😂 और बताइए, आपका सबसे नज़दीकी KVK या मिट्टी जांच केंद्र किस शहर में है? 👇",
+    "poll": {
+      "question": "क्या आपके पास मिट्टी की जांच रिपोर्ट है?",
+      "options": [
+        "हां",
+        "अभी नहीं",
+        "जल्द करवाऊंगा 🌱"
+      ]
+    },
+    "alt": "शाम को खेत की मेड़ पर सागर हाथ में मिट्टी लेकर कहता है कि बिना जांच खाद डालना बिना रिपोर्ट के दवाई खाने जैसा है। सरपंच जी कहते हैं कि हर खेत की मिट्टी अलग होती है। पंचायत के आंगन में मिट्टी के तीन जार दिखाकर सागर जांच के फ़ायदे बताता है। सरपंच जी KVK या सरकारी मिट्टी जांच केंद्र की मदद लेने को कहते हैं।",
+    "warning": "The project owner approved this video on 2026-12-27. Post it the same evening as the Day 6 morning video (KV-D006-M), and only when the Day 7 morning video (KV-D007-M) is ready, because the voice and the end card both promise the tea-stall gathering tomorrow.",
+    "whatsapp": "बिना जांच खाद डालना, जैसे बिना रिपोर्ट दवाई खाना! 🌱 मिट्टी की जांच से क्या पता चलता है, सागर और सरपंच जी से जानिए।\nनमूना लेने और रिपोर्ट समझने के लिए नज़दीकी KVK या सरकारी जांच केंद्र से मिलें। गांव के किसान ग्रुप में भेजिए 🙏"
+  },
+  "KV-D007-M": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D007-M-veo-draft-v1.mp4",
+    "pillar": "comedy",
+    "time": "सुबह 8 से 10 बजे (8–10 AM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D007-M/cover-photo.jpg",
+      "hook": [
+        "चाय का बिल:",
+        "राजू!"
+      ]
+    },
+    "pinned": "आज शाम का एपिसोड: सफल किसान आखिर कौन होता है? 🌾 तब तक बताइए, आपकी टपरी पर एक चाय कितने की है? ☕👇",
+    "poll": {
+      "question": "आपके ग्रुप में चाय का बिल कौन भरता है?",
+      "options": [
+        "मैं ही भरता हूं 😅",
+        "हर बार कोई और",
+        "सब मिलकर ☕"
+      ]
+    },
+    "alt": "रविवार की सुबह बरगद के नीचे चाय की टपरी पर चाचा जी और गणेश चाय के गिलास टकराते हैं। गणेश पूछता है कि आज बिल कौन देगा। लक्ष्मण अपनी कॉपी खोलकर कहता है कि राजू पर पूरे हफ्ते की चाय उधार है। राजू चाय पिलाने को मान जाता है और सागर को खेत की दोस्ताना चुनौती देता है। सागर कहता है कि शर्त बस इतनी, बिना शॉर्टकट के।",
+    "warning": "The project owner approved this video on 2026-12-27. Post it the morning after the Day 6 evening video (KV-D006-E), and only when the Day 7 evening video (KV-D007-E) is ready, because the voice and the end card both promise the big question this evening.",
+    "whatsapp": "चाय सबने पी, बिल आया राजू के नाम! 😂☕\nजो दोस्त हर बार चाय का बिल टालता है, उसे यह वीडियो भेजिए।"
+  },
+  "KV-D007-E": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D007-E-veo-draft-v1.mp4",
+    "pillar": "story",
+    "time": "शाम 6 से 8 बजे (6–8 PM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D007-E/s1a-keyframe.jpg",
+      "hook": [
+        "सफल किसान",
+        "कौन?"
+      ]
+    },
+    "pinned": "पहले हफ्ते का कोई एपिसोड छूट गया? सब हमारी प्रोफ़ाइल पर हैं। 🌾 और बताइए, इस हफ्ते आपका सबसे पसंदीदा किरदार कौन रहा? 👇",
+    "poll": {
+      "question": "सफल किसान का सबसे ज़रूरी गुण?",
+      "options": [
+        "जांच और समझदारी",
+        "रोज़ की देखभाल",
+        "सीखने का जज़्बा 🌱"
+      ]
+    },
+    "alt": "शाम की सुनहरी धूप में बरगद के नीचे चाचा जी पूछते हैं कि सफल किसान आखिर कौन होता है। सागर मिट्टी जांच और रोज़ खेत देखने की बात करता है, गणेश रोज़ की देखभाल की, लक्ष्मण क्वालिटी और हिसाब की और राजू हर दिन नया सीखने की। चाचा जी सब्र, साथ और धरती की इज़्ज़त जोड़ते हैं। आखिर में सागर हाथ हिलाकर हफ्ता 2 की शुरुआत बताता है।",
+    "warning": "The project owner approved this video on 2026-12-27. Post it the same evening as the Day 7 morning video (KV-D007-M), and only when the Day 8 morning video (KV-D008-M) is ready, because the voice and the end card both promise Raju's big challenge tomorrow.",
+    "whatsapp": "सफल किसान आखिर कौन होता है? 🌾 गांव के हर किसान का जवाब अलग है, और चाचा जी का सबसे प्यारा।\nजिस किसान पर आपको गर्व है, उसे यह वीडियो भेजिए 🙏"
+  },
+  "KV-D008-M": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D008-M-veo-draft-v2.mp4",
+    "pillar": "comedy",
+    "time": "सुबह 8 से 10 बजे (8–10 AM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D008-M/s1a-keyframe.jpg",
+      "hook": [
+        "मैं जीत",
+        "गया?"
+      ]
+    },
+    "pinned": "यह चुनौती कैसे शुरू हुई? रविवार की चाय चौपाल वाला एपिसोड हमारी प्रोफ़ाइल पर देखिए। ☕ और सच बताइए, राजू सुबह उठ पाएगा: हां या ना? 😂👇",
+    "poll": {
+      "question": "सात दिन की शर्त कौन जीतेगा?",
+      "options": [
+        "टीम सागर 🌾",
+        "टीम राजू 🌽"
+      ]
+    },
+    "alt": "सागर के धान के खेत की मेड़ पर राजू लाल कपड़े वाला ऊंचा बांस गाड़कर कहता है कि उसका मक्का धान से ऊंचा है, इसलिए वो जीत गया। सागर हंसी रोककर इसे ऊंट और बकरी का मुकाबला कहता है। चाचा जी के छूते ही बांस कीचड़ में गिर जाता है। सागर सात दिन, रोज़ सुबह दस मिनट खेत के चक्कर की शर्त रखता है। राजू रस्सी में पहली गांठ दिखाता है और चाचा जी पूछते हैं कि ये लड़का कभी सात बजे से पहले उठा है क्या।",
+    "warning": "The project owner approved this video (version 2, with the new opening clip) on 2026-12-27. Post it the morning after the Day 7 evening video (KV-D007-E), which promises this challenge for \"tomorrow\".",
+    "whatsapp": "राजू बोला, मेरा मक्का ऊंचा, तो मैं जीत गया! 😂🌽 फिर चाचा जी ने मुकाबले का नियम ही बदल दिया।\nआप टीम सागर हैं या टीम राजू? अपने दोस्तों को भेजिए और टीम चुनिए।"
+  },
+  "KV-D008-E": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D008-E-veo-draft-v1.mp4",
+    "pillar": "education",
+    "time": "शाम 6 से 8 बजे (6–8 PM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D008-E/s1a-keyframe.jpg",
+      "hook": [
+        "दाना कहां",
+        "गया?"
+      ]
+    },
+    "pinned": "राजू और सागर की सात दिन की शर्त कैसे शुरू हुई? सुबह वाला एपिसोड हमारी प्रोफ़ाइल पर देखिए। 😂 और बताइए, आपने इस बार धान की कौन-सी किस्म लगाई है? 👇",
+    "poll": {
+      "question": "आपका धान अभी किस पड़ाव में है?",
+      "options": [
+        "बढ़वार 🌱",
+        "बाली और फूल",
+        "पकना 🌾"
+      ]
+    },
+    "alt": "शाम को सागर के धान के खेत की मेड़ पर राजू घबराकर पूछता है कि धान में दाना क्यों नहीं है। सागर मुस्कुराकर धान के तीन पड़ाव समझाता है: बढ़वार, बाली और फूल, फिर दाना भरना और पकना। वो कहता है कि फूल आते समय पानी की कमी से दाने खाली रह सकते हैं। आखिर में राजू छोटे पौधे से कहता है, सो जा बेटा, अभी तू छोटा है।",
+    "warning": "The project owner approved this video on 2026-12-27, and its fact-check is closed. Post it the same evening as the Day 8 morning video (KV-D008-M).",
+    "whatsapp": "राजू घबराया: धान में दाना कहां गया? 😅🌾 सागर ने समझाए धान के तीन पड़ाव: बढ़वार, बाली और फूल, फिर पकना।\nधान उगाने वाले किसान भाई को यह वीडियो भेजिए 🙏"
+  },
+  "KV-D009-M": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D009-M-veo-draft-v2.mp4",
+    "pillar": "problem",
+    "time": "सुबह 8 से 10 बजे (8–10 AM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D009-M/s1a-keyframe.jpg",
+      "hook": [
+        "बैंगन का",
+        "चोर कौन?"
+      ]
+    },
+    "pinned": "कल राजू ने पूछा था कि धान में दाना कहां गया! वो एपिसोड हमारी प्रोफ़ाइल पर देखिए। 🌾 और बताइए, आपने इस बार कौन-सी सब्ज़ी लगाई है? 🍆👇",
+    "poll": {
+      "question": "खाद का हिसाब लिखते हैं?",
+      "options": [
+        "हां, हर बार 📒",
+        "ना, याद रहता है"
+      ]
+    },
+    "alt": "सुबह गणेश अपनी सब्ज़ी की क्यारी में खाली टोकरी लिए घबराकर कहता है कि बैंगन चोरी हो गए, सिर्फ़ पत्ते बचे हैं। राजू फ़ोन लेकर जासूस बन जाता है। सागर बताता है कि पौधों पर फूल ही बहुत कम हैं और पूछता है कि खाद कब-कब डाली। गणेश मानता है कि उसने थोड़ी और, फिर थोड़ी और खाद डाली थी। सागर कहता है कि वजह खाद भी हो सकती है और मौसम भी। राजू चोर का नाम थोड़ी और बताता है।",
+    "warning": "The project owner approved this video (version 2, with the brinjal removed from the opening clip) on 2026-12-28. Post it the morning after the Day 8 evening video (KV-D008-E).",
+    "whatsapp": "गणेश की क्यारी से बैंगन चोरी हो गए? 🍆😂 जासूस राजू ने चोर का नाम भी बता दिया!\nजिस दोस्त की सब्ज़ी में पत्ते ज़्यादा और फल कम हैं, उसे भेजिए 🙏"
+  },
+  "KV-D009-E": {
+    "video": "PRODUCTION/EDITED-VIDEOS/KV-D009-E-veo-draft-v1.mp4",
+    "pillar": "education",
+    "time": "शाम 6 से 8 बजे (6–8 PM)",
+    "cover": {
+      "photo": "PRODUCTION/STORYBOARDS/KV-D009-E/s1a-keyframe.jpg",
+      "hook": [
+        "रुको! पहले",
+        "3 सवाल"
+      ]
+    },
+    "pinned": "गणेश के बैंगन कहां गए थे? सुबह वाला एपिसोड हमारी प्रोफ़ाइल पर देखिए। 🍆😂 और बताइए, आप खाद डालने से पहले कौन-सा सवाल पूछते हैं: 1, 2 या 3? 👇",
+    "poll": {
+      "question": "खाद से पहले आप क्या देखते हैं?",
+      "options": [
+        "मिट्टी की जांच",
+        "पौधे की उम्र 🌱",
+        "पिछला हिसाब 📒"
+      ]
+    },
+    "alt": "शाम को अपनी सब्ज़ी की क्यारी के पास बैठा गणेश बाल्टी से हाथ रोककर कहता है कि ज़रूरत से ज़्यादा खाद से पत्ते बढ़ेंगे और टोकरी खाली रह सकती है। सागर हाथ में मिट्टी लेकर खाद से पहले के सवाल बताता है: मिट्टी में पहले से क्या है और पौधा किस उम्र में है। गणेश कॉपी दिखाकर तीसरा सवाल बताता है: अब तक क्या-क्या डाला है। सागर सही मात्रा KVK से पूछने को कहता है। आखिर में गणेश पैर से बाल्टी हटा देता है।",
+    "warning": "The project owner approved this video on 2026-12-28, and its fact-check is closed against published sources. Post it the same evening as the Day 9 morning video (KV-D009-M).",
+    "whatsapp": "सब्ज़ी में खाद डालने से पहले ये तीन सवाल पूछिए 🥬 गणेश ने तो 'थोड़ी और' की एंट्री ही बंद कर दी! 😂\nसब्ज़ी उगाने वाले किसान भाई को यह वीडियो भेजिए 🙏"
+  }
+}

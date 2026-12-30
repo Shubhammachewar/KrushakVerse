@@ -35,8 +35,8 @@ Every building in Krushak Village must feel like it was built by the **same loca
 | **Residential Courtyard Houses (`LOC-RESIDENTIAL-AREA`)** | 1 story (`~4.2–4.8 m` ridge) | `10m–14m` wide plots | Sloping terracotta roofs, small wooden louvered windows, carved double wooden front doors, covered stoop (*otla*), Tulsi planter, flowering pink bougainvillea over wall |
 | **Market Stalls (`LOC-MARKET`)** | Temporary shade canopy (`~2.8–3.2 m`) | `4m × 3m` bays along `48m` alley | Bamboo poles supporting sun-faded saffron, indigo, maroon & cream cloth tarps; stone-edged earth alley; wooden tables & hanging iron/brass scales |
 | **Paddy Pump Shed (`LOC-SAGAR-PADDY`)** | Tiny utilitarian shed (`~2.6 m`) | `3m × 3m` | Lime-washed brick, corrugated metal slope roof, plain dark-blue wooden door |
-| **Pandu Sorting Canopy (`LOC-PANDU-WATERMELON`)** | Open pole tarp (`~2.7 m`) | `6m × 5m` | Stretched beige canvas tarp on bamboo/wood poles, woven straw mat, crates, idle blank dark slate |
-| **Ganya Shade Shelter (`LOC-GANYA-VEG`)** | Open thatch corner (`~2.4 m`) | `4m × 3.5m` | Split bamboo frame, woven palm/grass thatch, stacked bamboo baskets |
+| **Laxman Sorting Canopy (`LOC-LAXMAN-WATERMELON`)** | Open pole tarp (`~2.7 m`) | `6m × 5m` | Stretched beige canvas tarp on bamboo/wood poles, woven straw mat, crates, idle blank dark slate |
+| **Ganesh Shade Shelter (`LOC-GANESH-VEG`)** | Open thatch corner (`~2.4 m`) | `4m × 3.5m` | Split bamboo frame, woven palm/grass thatch, stacked bamboo baskets |
 | **Stone Farm Well & Pond Ghat** | Low waist-high circular parapet (`0.8 m`) | Well `3.5 m Ø`; Ghat `14 m` wide steps | Hand-cut sandstone blocks, teak pulley beam over well, stepped descending ghat slabs into Village Pond |
 
 ---

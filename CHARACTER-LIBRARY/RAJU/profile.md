@@ -47,7 +47,7 @@
 ## 5. Relationships & Continuity Notes
 - **Sagar:** Looks up to Sagar as his grounded voice of reason; playful challenges.
 - **Chacha Ji:** Regularly caught mid-shortcut by Chacha Ji's sharp eye.
-- **Pandu:** Easy target for Pandu's business jokes.
+- **Laxman:** Easy target for Laxman's business jokes.
 - **Continuity Log Notes:** *None approved yet.*
 
 ## 6. Reference Sheet Image Prompt (Nano Banana / Gemini)

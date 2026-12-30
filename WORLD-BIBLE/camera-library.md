@@ -69,8 +69,8 @@
 | **A. Establishing Wide** | South → North down alley | `35mm` | Faded canvas tarps, stacked baskets, sun shafts, tempo in background | `master-morning.jpg` |
 | **B. Medium** | Side 3/4 across stall table | `50mm` | Produce baskets + hanging weighing scale + bargaining zone | `cam-b-medium.jpg` |
 | **C. Close-up** | Tight on baskets/scale | `85mm` | Fresh glossy tomatoes/brinjals/melons & sorting hands | `cam-c-closeup.jpg` |
-| **D. Interaction** | Across stall corner | `50mm` | Pandu negotiating / coaching Ganya on grading | `cam-d-interaction.jpg` |
-| **E. Walking-Path** | East cart track → West entry | `35mm` | Ganya rushing in / Pandu pulling hand-cart from field | `cam-e-path.jpg` |
+| **D. Interaction** | Across stall corner | `50mm` | Laxman negotiating / coaching Ganesh on grading | `cam-d-interaction.jpg` |
+| **E. Walking-Path** | East cart track → West entry | `35mm` | Ganesh rushing in / Laxman pulling hand-cart from field | `cam-e-path.jpg` |
 
 ### 7. `LOC-VILLAGE-POND` — Village Pond (`Talab`)
 | Shot | Compass Direction | Lens | Framing & Purpose | Reference Filename |
@@ -99,22 +99,22 @@
 | **D. Interaction** | Aisle two-shot | `50mm` | Sagar laughing at Raju's shortcut / checking yellow leaf | `cam-d-interaction.jpg` |
 | **E. Walking-Path** | Farm School lane → North into rows | `35mm` | Energetic jog entering Raju's field | `cam-e-path.jpg` |
 
-### 10. `LOC-GANYA-VEG` — Ganya's Vegetable Farm
+### 10. `LOC-GANESH-VEG` — Ganesh's Vegetable Farm
 | Shot | Compass Direction | Lens | Framing & Purpose | Reference Filename |
 |---|---|---|---|---|
 | **A. Establishing Wide** | West → East toward village | `35mm` | Raised veg beds, bamboo trellises, stone pulley well, village roofs behind | `master-morning.jpg` |
-| **B. Medium** | Side diagonal near beds | `50mm` | Ganya crouching to inspect vegetable rows | `cam-b-medium.jpg` |
+| **B. Medium** | Side diagonal near beds | `50mm` | Ganesh crouching to inspect vegetable rows | `cam-b-medium.jpg` |
 | **C. Close-up** | Low raised-bed macro | `85mm` | Leaf underside inspection, watering can, marigold border | `cam-c-closeup.jpg` |
-| **D. Interaction** | Thatch packing shelter | `50mm` | Ganya packing baskets / learning from Dr. Sharma or Pandu | `cam-d-interaction.jpg` |
+| **D. Interaction** | Thatch packing shelter | `50mm` | Ganesh packing baskets / learning from Dr. Sharma or Laxman | `cam-d-interaction.jpg` |
 | **E. Walking-Path** | Narrow path between raised beds | `35mm` | Quick harvest walk carrying woven bamboo basket | `cam-e-path.jpg` |
 
-### 11. `LOC-PANDU-WATERMELON` — Pandu's Watermelon Farm
+### 11. `LOC-LAXMAN-WATERMELON` — Laxman's Watermelon Farm
 | Shot | Compass Direction | Lens | Framing & Purpose | Reference Filename |
 |---|---|---|---|---|
 | **A. Establishing Wide** | North-West → South-East | `35mm` | Sandy-loam trailing vines, striped melons, sorting tarp canopy | `master-evening.jpg` |
 | **B. Medium** | Under beige canvas tarp | `50mm` | Graded watermelon piles on golden straw + wooden crates | `cam-b-medium.jpg` |
 | **C. Close-up** | Ground straw level | `85mm` | Glossy striped watermelon rind, sorting hands, blank slate | `cam-c-closeup.jpg` |
-| **D. Interaction** | Beside crates / sorting mat | `50mm` | Pandu teasing Raju or coaching Ganya on grading | `cam-d-interaction.jpg` |
+| **D. Interaction** | Beside crates / sorting mat | `50mm` | Laxman teasing Raju or coaching Ganesh on grading | `cam-d-interaction.jpg` |
 | **E. Walking-Path** | Field cart track → West to Market | `35mm` | Dispatch walk toward Market tarps | `cam-e-path.jpg` |
 
 ### 12. `LOC-MAIN-ROAD` — Main Village Road

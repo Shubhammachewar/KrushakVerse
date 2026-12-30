@@ -1,0 +1,7 @@
+# Krushak Village — Claude
+
+@AGENTS.md
+
+@PROJECT-MEMORY/MEMORY.md
+
+@PROJECT-MEMORY/CURRENT-STATE.md

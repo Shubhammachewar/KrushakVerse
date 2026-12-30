@@ -41,7 +41,7 @@
   - *"सब्र मीठा होता है भाई—गन्ने की तरह!"*
 
 ## 5. Relationships & Continuity Notes
-- **Ganya:** Fun contrast—Shankar's slow year-long rhythm vs. Ganya's daily harvest dash!
+- **Ganesh:** Fun contrast—Shankar's slow year-long rhythm vs. Ganesh's daily harvest dash!
 - **All Core Farmers:** Trusted mediator when tea-stall debates boil over.
 - **Continuity Log Notes:** *None approved yet.*
 

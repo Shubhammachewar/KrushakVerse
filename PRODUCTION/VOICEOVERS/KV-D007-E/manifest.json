@@ -1,0 +1,93 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-CHACHA-JI",
+    "speaker_hi": "चाचा जी",
+    "direction": "",
+    "text": "एक सवाल पूछूं बच्चों? आज के जमाने में… सफल किसान आखिर कौन होता है?",
+    "file": "s01-l01-chacha-ji.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ashutosh_hi_conversational",
+    "status": "OK",
+    "bytes": 537516
+  },
+  {
+    "scene": 2,
+    "index": 2,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "जो अंदाज़े नहीं, मिट्टी जांच और रोज़ खेत देखकर फ़ैसला ले।",
+    "file": "s02-l02-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 467316
+  },
+  {
+    "scene": 2,
+    "index": 3,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "",
+    "text": "जो रोज़ की छोटी-छोटी देखभाल और मेहनत में ढील न दे।",
+    "file": "s02-l03-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 322616
+  },
+  {
+    "scene": 2,
+    "index": 4,
+    "character_id": "CHR-LAXMAN",
+    "speaker_hi": "लक्ष्मण",
+    "direction": "",
+    "text": "जो क्वालिटी संभाले और हर खर्च-बिक्री का हिसाब रखे।",
+    "file": "s02-l04-laxman.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 346140
+  },
+  {
+    "scene": 2,
+    "index": 5,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "जो गलती से शर्माए नहीं—बल्कि हर दिन नया सीखने को तैयार रहे!",
+    "file": "s02-l05-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 377240
+  },
+  {
+    "scene": 3,
+    "index": 6,
+    "character_id": "CHR-CHACHA-JI",
+    "speaker_hi": "चाचा जी",
+    "direction": "",
+    "text": "वाह! और जिसमें सब्र हो, गांव के लिए साथ हो… और धरती के लिए इज़्ज़त हो—वही असली सफल किसान है।",
+    "file": "s03-l06-chacha-ji.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ashutosh_hi_conversational",
+    "status": "OK",
+    "bytes": 821760
+  },
+  {
+    "scene": 4,
+    "index": 7,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "ये थी कृषक विलेज की पहली कड़ी—खेती की बातें, गांव वालों के साथ! कल से हफ्ता 2 शुरू… राजू की बड़ी चुनौती के साथ!",
+    "file": "s04-l07-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 807396
+  }
+]

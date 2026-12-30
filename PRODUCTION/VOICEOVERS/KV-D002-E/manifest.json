@@ -1,0 +1,67 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "सागर भाई, मैंने सोचा ज़्यादा पौधे डाल दूंगा तो ज़्यादा भुट्टे मिलेंगे… पर ये कोने वाले पौधे कमज़ोर क्यों लग रहे हैं?",
+    "file": "s01-l01-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 618530
+  },
+  {
+    "scene": 1,
+    "index": 2,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "गलती यही है राजू—पौधों को भी सांस लेने और धूप की जगह चाहिए!",
+    "file": "s01-l02-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 484136
+  },
+  {
+    "scene": 2,
+    "index": 3,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "मक्का में तीन सीधी आदतें ध्यान रखो—किस्म और मौसम के हिसाब से सही दूरी, कतारों में खरपतवार की सफाई, और पानी निकासी की जांच। वरना पानी रुकते ही जड़ें परेशान होती हैं।",
+    "file": "s02-l03-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 1251482
+  },
+  {
+    "scene": 3,
+    "index": 4,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "मतलब असली आइडिया जुगाड़ नहीं, सही दूरी और देखभाल है! और सही दूरी किस्म देखकर पूछनी पड़ेगी?",
+    "file": "s03-l04-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 633992
+  },
+  {
+    "scene": 4,
+    "index": 5,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "बिल्कुल! अपने क्षेत्र के KVK या कृषि सलाह से पक्का कर लो। कल सुबह मिलेंगे गणेश से—मंडी की भगदड़ के साथ!",
+    "file": "s04-l05-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 904008
+  }
+]

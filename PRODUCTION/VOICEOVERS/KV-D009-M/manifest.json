@@ -1,0 +1,93 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "breathless",
+    "text": "अरे सुनो तो सही! मेरी क्यारी में चोरी हो गई—पत्ते ही पत्ते, बैंगन एक भी नहीं!",
+    "file": "s01-l01-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 411912
+  },
+  {
+    "scene": 2,
+    "index": 2,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "whispering",
+    "text": "चोर बड़ा चालाक है… पत्ते छोड़ गया, सिर्फ़ बैंगन ले गया!",
+    "file": "s02-l02-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 399694
+  },
+  {
+    "scene": 2,
+    "index": 3,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "calm",
+    "text": "चोरी नहीं हुई, यहां तो फूल ही गिनती के हैं। गणेश, खाद कब-कब डाली थी?",
+    "file": "s02-l03-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 540568
+  },
+  {
+    "scene": 3,
+    "index": 4,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "sheepish",
+    "text": "एक बार डाली… फिर लगा थोड़ी और… फिर थोड़ी और!",
+    "file": "s03-l04-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 275112
+  },
+  {
+    "scene": 3,
+    "index": 5,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "कहीं लिखा है? नहीं? तो अभी सिर्फ़ शक है—खाद भी वजह हो सकती है, मौसम भी।",
+    "file": "s03-l05-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 532454
+  },
+  {
+    "scene": 4,
+    "index": 6,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "detective voice",
+    "text": "केस सुलझ गया! चोर का नाम है—'थोड़ी और'!",
+    "file": "s04-l06-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 313136
+  },
+  {
+    "scene": 4,
+    "index": 7,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "",
+    "text": "शाम को हिसाब लगाते हैं—मेरी क्यारी को आखिर चाहिए क्या!",
+    "file": "s04-l07-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 302030
+  }
+]

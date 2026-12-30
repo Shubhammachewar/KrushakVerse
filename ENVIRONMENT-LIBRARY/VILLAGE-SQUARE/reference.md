@@ -16,7 +16,7 @@
 ## Camera Viewpoints (Reuse Consistently)
 - **Cam A (Establishing Wide):** Looking North from South edge of Square, framing banyan platform with Sarpanch Office softly behind.
 - **Cam B (Conversational Mid):** Eye-level three-quarter view near bench with warm morning East sun rim-lighting faces.
-- **Cam C (Reverse):** Looking South toward dirt lane leading toward Pandu's field and open sky.
+- **Cam C (Reverse):** Looking South toward dirt lane leading toward Laxman's field and open sky.
 
 ## Reference Checklist
 - [x] [master-morning.jpg](master-morning.jpg) — 9:16 establishing shot, Realistic Cinematic 3D, sunrise East light (QA pass: zero people, zero text, consistent Panchayat backdrop)

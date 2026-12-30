@@ -20,8 +20,8 @@ All plates #1 and #3–#12 are anchored directly to `LOC-AERIAL-OVERVIEW/master-
 | 7 | `LOC-VILLAGE-POND` | `9:16` | [ENVIRONMENT-LIBRARY/VILLAGE-POND/master-morning.jpg](../ENVIRONMENT-LIBRARY/VILLAGE-POND/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Stepped sandstone ghat, Pipal tree + bench, lotus patches, residential homes behind |
 | 8 | `LOC-SAGAR-PADDY` | `9:16` | [ENVIRONMENT-LIBRARY/CROP-FIELDS/SAGAR-PADDY-FIELD/master-morning.jpg](../ENVIRONMENT-LIBRARY/CROP-FIELDS/SAGAR-PADDY-FIELD/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Terraced emerald plots, earthen bund, pump shed, bamboo windbreak, stone canal |
 | 9 | `LOC-RAJU-MAIZE` | `9:16` | [ENVIRONMENT-LIBRARY/CROP-FIELDS/RAJU-MAIZE-FIELD/master-morning.jpg](../ENVIRONMENT-LIBRARY/CROP-FIELDS/RAJU-MAIZE-FIELD/master-morning.jpg) | `SAVED — NEEM FIX QUEUED` | Straight rows, staked corner patch, bucket/twine/crate; **Queued after ~10:02 UTC:** regenerate with strict clean-trunk neem tree (zero aerial roots) |
-| 10 | `LOC-GANYA-VEG` | `9:16` | [ENVIRONMENT-LIBRARY/CROP-FIELDS/GANYA-VEGETABLE-FARM/master-morning.jpg](../ENVIRONMENT-LIBRARY/CROP-FIELDS/GANYA-VEGETABLE-FARM/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Raised beds, marigolds, tomato trellises, thatch shelter, sandstone well, Banyan skyline |
-| 11 | `LOC-PANDU-WATERMELON` | `9:16` | [ENVIRONMENT-LIBRARY/CROP-FIELDS/PANDU-WATERMELON-FIELD/master-evening.jpg](../ENVIRONMENT-LIBRARY/CROP-FIELDS/PANDU-WATERMELON-FIELD/master-evening.jpg) | `SAVED — READY FOR APPROVAL` | **Fixed eye-level SE master** (canopy, crates, hand-cart, blank slate, open farmland); previous NW reverse plate preserved as `cam-c-reverse-nw-evening.jpg` |
+| 10 | `LOC-GANESH-VEG` | `9:16` | [ENVIRONMENT-LIBRARY/CROP-FIELDS/GANESH-VEGETABLE-FARM/master-morning.jpg](../ENVIRONMENT-LIBRARY/CROP-FIELDS/GANESH-VEGETABLE-FARM/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Raised beds, marigolds, tomato trellises, thatch shelter, sandstone well, Banyan skyline |
+| 11 | `LOC-LAXMAN-WATERMELON` | `9:16` | [ENVIRONMENT-LIBRARY/CROP-FIELDS/LAXMAN-WATERMELON-FIELD/master-evening.jpg](../ENVIRONMENT-LIBRARY/CROP-FIELDS/LAXMAN-WATERMELON-FIELD/master-evening.jpg) | `SAVED — READY FOR APPROVAL` | **Fixed eye-level SE master** (canopy, crates, hand-cart, blank slate, open farmland); previous NW reverse plate preserved as `cam-c-reverse-nw-evening.jpg` |
 | 12 | `LOC-MAIN-ROAD` | `9:16` | [ENVIRONMENT-LIBRARY/MAIN-ROAD/master-morning.jpg](../ENVIRONMENT-LIBRARY/MAIN-ROAD/master-morning.jpg) | `SAVED — READY FOR APPROVAL` | Iconic entry avenue: Market/Pond left, watermelon/Tea Stall right, Banyan dead-center |
 
 *(Optional extra location plate if needed: `LOC-RESIDENTIAL-AREA/master-morning.jpg` & `chacha-ji-courtyard.jpg`.)*
@@ -36,9 +36,9 @@ Anchor EVERY sheet strictly to each character's **approved `R3D` master portrait
 |---|---|---|---|---|
 | **Sagar (`CHR-SAGAR`)** | [master-ref.jpg](../CHARACTER-LIBRARY/SAGAR/master-ref.jpg) | `QUEUED` | `QUEUED` | `QUEUED` |
 | **Raju (`CHR-RAJU`)** | [master-ref.jpg](../CHARACTER-LIBRARY/RAJU/master-ref.jpg) | `QUEUED` | `QUEUED` | `QUEUED` |
-| **Ganya (`CHR-GANYA`)** | [master-ref.jpg](../CHARACTER-LIBRARY/GANYA/master-ref.jpg) | `QUEUED` | `QUEUED` | `QUEUED` |
-| **Pandu (`CHR-PANDU`)** | [master-ref.jpg](../CHARACTER-LIBRARY/PANDU/master-ref.jpg) | `QUEUED` | `QUEUED` | `QUEUED` |
+| **Ganesh (`CHR-GANESH`)** | [master-ref.jpg](../CHARACTER-LIBRARY/GANESH/master-ref.jpg) | `QUEUED` | `QUEUED` | `QUEUED` |
+| **Laxman (`CHR-LAXMAN`)** | [master-ref.jpg](../CHARACTER-LIBRARY/LAXMAN/master-ref.jpg) | `QUEUED` | `QUEUED` | `QUEUED` |
 | **Chacha Ji (`CHR-CHACHA-JI`)** | [chacha-ji-master-ref.jpg](../CHARACTER-LIBRARY/SUPPORTING-CAST/chacha-ji-master-ref.jpg) | `QUEUED` | `QUEUED` | `QUEUED` |
 | **Sarpanch Ji (`CHR-SARPANCH`)** | [sarpanch-ji-master-ref.jpg](../CHARACTER-LIBRARY/SUPPORTING-CAST/sarpanch-ji-master-ref.jpg) | `QUEUED` | `QUEUED` | `QUEUED` |
 
-*Next generation step (after owner reviews the 12 environment plates): generate Week 1 launch cast R3D turnaround / full-body / expression sheets in order Sagar → Raju → Ganya → Pandu → Chacha Ji → Sarpanch Ji (18 images).*
+*Next generation step (after owner reviews the 12 environment plates): generate Week 1 launch cast R3D turnaround / full-body / expression sheets in order Sagar → Raju → Ganesh → Laxman → Chacha Ji → Sarpanch Ji (18 images).*

@@ -8,8 +8,8 @@
 |---|---|---|---|---|
 | **Sagar (`CHR-SAGAR`)** | `amit_hi_conversational` | `amit` | `0.95 / -0.05 / 0.55` | Trusted older brother, steady & warm |
 | **Raju (`CHR-RAJU`)** | `rehan_hi_social` | `rehan` | `1.08 / +0.12 / 0.72` | Youthful curiosity, playful comedic timing |
-| **Ganya (`CHR-GANYA`)** | `sunny_hi_reels` | `sunny` | `1.12 / +0.08 / 0.70` | Cheerful, brisk morning storyteller |
-| **Pandu (`CHR-PANDU`)** | `shubh_hi_customer` | `shubh` | `1.02 / -0.05 / 0.60` | Confident, bold, crisp business rhythm |
+| **Ganesh (`CHR-GANESH`)** | `sunny_hi_reels` | `sunny` | `1.12 / +0.08 / 0.70` | Cheerful, brisk morning storyteller |
+| **Laxman (`CHR-LAXMAN`)** | `shubh_hi_customer` | `shubh` | `1.02 / -0.05 / 0.60` | Confident, bold, crisp business rhythm |
 | **Chacha Ji (`CHR-CHACHA-JI`)** | `ashutosh_hi_conversational` | `ashutosh` | `0.84 / -0.22 / 0.72` | Traditional warm elder narrative pace |
 | **Sarpanch Ji (`CHR-SARPANCH`)** | `ratan_hi_documentary` | `ratan` | `0.90 / -0.15 / 0.50` | Rich mature dignified warmth |
 
@@ -22,20 +22,20 @@
 ## Master Line Count Summary (Week 1 — 82 Spoken Lines Total)
 | Episode | Cast Voices Needed | Target Audio Length | Exact Lines | Draft SRT |
 |---|---|---:|---:|---|
-| `KV-D001-M` | Chacha Ji, Raju, Ganya, Pandu, Sarpanch Ji, Sagar | ~46–48s | 6 | [KV-D001-M.srt](../../PRODUCTION/VOICEOVERS/KV-D001-M/KV-D001-M.srt) |
-| `KV-D001-E` | Sagar, Raju | ~44–46s | 6 | [KV-D001-E.srt](../../PRODUCTION/VOICEOVERS/KV-D001-E/KV-D001-E.srt) |
+| `KV-D001-M` | Chacha Ji, Raju, Ganesh, Laxman, Sarpanch Ji, Sagar | ~46–48s | 6 | [KV-D001-M.srt](../../PRODUCTION/VOICEOVERS/KV-D001-M/KV-D001-M.srt) |
+| `KV-D001-E` | Sagar, Raju | ~44s | 6 | [KV-D001-E.srt](../../PRODUCTION/VOICEOVERS/KV-D001-E/KV-D001-E.srt) |
 | `KV-D002-M` | Raju, Sagar | ~40–42s | 5 | [KV-D002-M.srt](../../PRODUCTION/VOICEOVERS/KV-D002-M/KV-D002-M.srt) |
 | `KV-D002-E` | Raju, Sagar | ~46–48s | 5 | [KV-D002-E.srt](../../PRODUCTION/VOICEOVERS/KV-D002-E/KV-D002-E.srt) |
-| `KV-D003-M` | Ganya, Pandu | ~42–44s | 6 | [KV-D003-M.srt](../../PRODUCTION/VOICEOVERS/KV-D003-M/KV-D003-M.srt) |
-| `KV-D003-E` | Ganya | ~42–44s | 4 | [KV-D003-E.srt](../../PRODUCTION/VOICEOVERS/KV-D003-E/KV-D003-E.srt) |
-| `KV-D004-M` | Pandu, Raju | ~42–44s | 6 | [KV-D004-M.srt](../../PRODUCTION/VOICEOVERS/KV-D004-M/KV-D004-M.srt) |
-| `KV-D004-E` | Pandu | ~44–46s | 4 | [KV-D004-E.srt](../../PRODUCTION/VOICEOVERS/KV-D004-E/KV-D004-E.srt) |
-| `KV-D005-M` | Chacha Ji, Ganya, Raju | ~42–44s | 7 | [KV-D005-M.srt](../../PRODUCTION/VOICEOVERS/KV-D005-M/KV-D005-M.srt) |
+| `KV-D003-M` | Ganesh, Laxman | ~42–44s | 6 | [KV-D003-M.srt](../../PRODUCTION/VOICEOVERS/KV-D003-M/KV-D003-M.srt) |
+| `KV-D003-E` | Ganesh | ~42–44s | 4 | [KV-D003-E.srt](../../PRODUCTION/VOICEOVERS/KV-D003-E/KV-D003-E.srt) |
+| `KV-D004-M` | Laxman, Raju | ~42–44s | 6 | [KV-D004-M.srt](../../PRODUCTION/VOICEOVERS/KV-D004-M/KV-D004-M.srt) |
+| `KV-D004-E` | Laxman | ~44–46s | 4 | [KV-D004-E.srt](../../PRODUCTION/VOICEOVERS/KV-D004-E/KV-D004-E.srt) |
+| `KV-D005-M` | Chacha Ji, Ganesh, Raju | ~42–44s | 7 | [KV-D005-M.srt](../../PRODUCTION/VOICEOVERS/KV-D005-M/KV-D005-M.srt) |
 | `KV-D005-E` | Raju, Chacha Ji, Sagar | ~44–46s | 6 | [KV-D005-E.srt](../../PRODUCTION/VOICEOVERS/KV-D005-E/KV-D005-E.srt) |
-| `KV-D006-M` | Sarpanch Ji, Raju, Pandu, Ganya, Sagar | ~42–44s | 7 | [KV-D006-M.srt](../../PRODUCTION/VOICEOVERS/KV-D006-M/KV-D006-M.srt) |
+| `KV-D006-M` | Sarpanch Ji, Raju, Laxman, Ganesh, Sagar | ~42–44s | 7 | [KV-D006-M.srt](../../PRODUCTION/VOICEOVERS/KV-D006-M/KV-D006-M.srt) |
 | `KV-D006-E` | Sagar, Sarpanch Ji | ~46–48s | 5 | [KV-D006-E.srt](../../PRODUCTION/VOICEOVERS/KV-D006-E/KV-D006-E.srt) |
-| `KV-D007-M` | Chacha Ji, Ganya, Pandu, Raju, Sagar | ~44–46s | 8 | [KV-D007-M.srt](../../PRODUCTION/VOICEOVERS/KV-D007-M/KV-D007-M.srt) |
-| `KV-D007-E` | Chacha Ji, Sagar, Ganya, Pandu, Raju | ~48–50s | 7 | [KV-D007-E.srt](../../PRODUCTION/VOICEOVERS/KV-D007-E/KV-D007-E.srt) |
+| `KV-D007-M` | Chacha Ji, Ganesh, Laxman, Raju, Sagar | ~44–46s | 8 | [KV-D007-M.srt](../../PRODUCTION/VOICEOVERS/KV-D007-M/KV-D007-M.srt) |
+| `KV-D007-E` | Chacha Ji, Sagar, Ganesh, Laxman, Raju | ~48–50s | 7 | [KV-D007-E.srt](../../PRODUCTION/VOICEOVERS/KV-D007-E/KV-D007-E.srt) |
 
 ## Ready-to-Run Batch Pipeline
 - **Structured Dialogue & Subtitle Manifest:** [week-01-lines.json](week-01-lines.json) (all 82 spoken lines extracted verbatim from [../../SCRIPTS/DRAFT/](../../SCRIPTS/DRAFT/)).

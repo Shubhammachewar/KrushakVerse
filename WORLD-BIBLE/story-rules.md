@@ -44,6 +44,6 @@ Per 14 weekly Reels:
 ## 6. Running Jokes & Relationship Seeds (Proposed — Lock Upon Approval)
 
 - **Raju's "Shortcut Genius":** Raju always tries a clever experiment before reading the instructions—leading to funny lessons with Sagar or Chacha Ji.
-- **Pandu's Calculator Brain:** Pandu mentally computes profit margins on almost everything—even free cups of chai.
-- **Ganya's Energy:** Ganya arrives out of breath with news, vegetable baskets, or urgent questions.
+- **Laxman's Calculator Brain:** Laxman mentally computes profit margins on almost everything—even free cups of chai.
+- **Ganesh's Energy:** Ganesh arrives out of breath with news, vegetable baskets, or urgent questions.
 - **Chacha Ji's Tea Stall Verdict:** Whenever a debate heats up, Chacha Ji calmly drops one classic proverbs-style line while sipping cutting chai.

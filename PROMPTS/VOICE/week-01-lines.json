@@ -2,7 +2,7 @@
   {
     "episode_id": "KV-D001-M",
     "title": "Welcome to Krushak Village (कृषक विलेज में आपका स्वागत है!)",
-    "script_path": "SCRIPTS/DRAFT/KV-D001-M.md",
+    "script_path": "SCRIPTS/APPROVED/KV-D001-M.md",
     "line_count": 6,
     "dialogue": [
       {
@@ -24,16 +24,16 @@
       {
         "scene": 2,
         "index": 3,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "",
         "text": "पहले मेरा टोकरा बचाओ, मंडी निकल रही है!"
       },
       {
         "scene": 2,
         "index": 4,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "",
         "text": "भाव से पहले क्वालिटी बोलती है भाई—और टाइम भी!"
       },
@@ -56,39 +56,94 @@
     ],
     "subtitles": [
       {
-        "start": "00:00:00,000",
-        "end": "00:00:03,000",
-        "text": "सुनो रे… ये सिर्फ़ खेत नहीं, पूरा एक गांव है!"
+        "start": "00:00:00,190",
+        "end": "00:00:02,800",
+        "text": "सुनो रे… ये सिर्फ़ खेत नहीं,"
       },
       {
-        "start": "00:00:03,000",
-        "end": "00:00:10,000",
-        "text": "और इस गांव की सुबह शुरू होती है… गरमा-गरम चाय से!"
+        "start": "00:00:02,800",
+        "end": "00:00:04,180",
+        "text": "पूरा एक गांव है!"
       },
       {
-        "start": "00:00:10,000",
-        "end": "00:00:14,000",
-        "text": "आज मेरा नया आइडिया पूरे गांव को हिला देगा!"
+        "start": "00:00:04,180",
+        "end": "00:00:06,450",
+        "text": "और इस गांव की सुबह शुरू होती है…"
       },
       {
-        "start": "00:00:14,000",
-        "end": "00:00:18,000",
-        "text": "पहले मेरा टोकरा बचाओ, मंडी निकल रही है!"
+        "start": "00:00:06,450",
+        "end": "00:00:08,390",
+        "text": "गरमा-गरम चाय से!"
       },
       {
-        "start": "00:00:18,000",
-        "end": "00:00:22,000",
-        "text": "भाव से पहले क्वालिटी बोलती है भाई—और टाइम भी!"
+        "start": "00:00:08,460",
+        "end": "00:00:09,940",
+        "text": "आज मेरा नया आइडिया"
       },
       {
-        "start": "00:00:22,000",
-        "end": "00:00:34,000",
-        "text": "शांति… शांति! हंसी भी, झगड़ा भी, और काम की खेती भी!"
+        "start": "00:00:09,940",
+        "end": "00:00:11,730",
+        "text": "पूरे गांव को हिला देगा!"
       },
       {
-        "start": "00:00:34,000",
-        "end": "00:00:48,000",
-        "text": "ये है कृषक विलेज — खेती की बातें, गांव वालों के साथ!"
+        "start": "00:00:12,150",
+        "end": "00:00:13,310",
+        "text": "पहले मेरा टोकरा बचाओ,"
+      },
+      {
+        "start": "00:00:13,310",
+        "end": "00:00:14,460",
+        "text": "मंडी निकल रही है!"
+      },
+      {
+        "start": "00:00:14,600",
+        "end": "00:00:16,390",
+        "text": "भाव से पहले क्वालिटी बोलती है भाई—"
+      },
+      {
+        "start": "00:00:16,390",
+        "end": "00:00:17,300",
+        "text": "और टाइम भी!"
+      },
+      {
+        "start": "00:00:18,010",
+        "end": "00:00:19,200",
+        "text": "शांति… शांति!"
+      },
+      {
+        "start": "00:00:19,200",
+        "end": "00:00:21,140",
+        "text": "सबकी कहानी यहीं मिलेगी—"
+      },
+      {
+        "start": "00:00:21,140",
+        "end": "00:00:23,060",
+        "text": "हंसी भी, झगड़ा भी,"
+      },
+      {
+        "start": "00:00:23,150",
+        "end": "00:00:24,940",
+        "text": "और काम की खेती भी!"
+      },
+      {
+        "start": "00:00:25,150",
+        "end": "00:00:26,130",
+        "text": "मैं हूं सागर—"
+      },
+      {
+        "start": "00:00:26,130",
+        "end": "00:00:28,750",
+        "text": "और ये है हमारा कृषक विलेज।"
+      },
+      {
+        "start": "00:00:28,750",
+        "end": "00:00:31,170",
+        "text": "खेती की बातें, गांव वालों के साथ!"
+      },
+      {
+        "start": "00:00:31,170",
+        "end": "00:00:34,150",
+        "text": "आज शाम मिलते हैं मेरे धान के खेत में!"
       }
     ]
   },
@@ -149,41 +204,101 @@
     ],
     "subtitles": [
       {
-        "start": "00:00:00,000",
-        "end": "00:00:04,000",
-        "text": "हर रोज़ दस मिनट खेत में घूमो… आधी परेशानी पहले पकड़ में!"
+        "start": "00:00:00,250",
+        "end": "00:00:02,930",
+        "text": "हर रोज़ दस मिनट खेत में घूमो…"
       },
       {
-        "start": "00:00:04,000",
-        "end": "00:00:10,000",
-        "text": "कौन-सी जादुई दवाई डालते हो सागर भाई?"
+        "start": "00:00:02,930",
+        "end": "00:00:05,400",
+        "text": "आधी परेशानी पहले ही पकड़ में आ जाएगी!"
       },
       {
-        "start": "00:00:10,000",
-        "end": "00:00:18,000",
-        "text": "कोई जादू नहीं राजू! बस रोज़ चार चीज़ें देखता हूं:"
+        "start": "00:00:05,650",
+        "end": "00:00:06,770",
+        "text": "अरे सागर भाई!"
       },
       {
-        "start": "00:00:18,000",
-        "end": "00:00:24,000",
-        "text": "मेड़, पानी, पत्ती का रंग, और खरपतवार या कीड़ा।"
+        "start": "00:00:06,770",
+        "end": "00:00:08,650",
+        "text": "कौन-सी जादुई दवाई डालते हो?"
       },
       {
-        "start": "00:00:24,000",
-        "end": "00:00:36,000",
-        "text": "आराम से भाई! पहले खेत देखो, फिर फ़ैसला लो।"
+        "start": "00:00:08,650",
+        "end": "00:00:10,030",
+        "text": "खेत इतना हरा क्यों है?"
       },
       {
-        "start": "00:00:36,000",
-        "end": "00:00:46,000",
-        "text": "बिना देखे अंदाज़ा नहीं! कल मिलिए राजू के मक्का के खेत में।"
+        "start": "00:00:10,450",
+        "end": "00:00:12,070",
+        "text": "कोई जादू नहीं राजू!"
+      },
+      {
+        "start": "00:00:12,070",
+        "end": "00:00:14,590",
+        "text": "बस रोज़ सुबह चार चीज़ें देखता हूं—"
+      },
+      {
+        "start": "00:00:14,590",
+        "end": "00:00:16,590",
+        "text": "मेड़ मज़बूत है या नहीं,"
+      },
+      {
+        "start": "00:00:16,590",
+        "end": "00:00:18,310",
+        "text": "पानी बराबर है या नहीं,"
+      },
+      {
+        "start": "00:00:18,310",
+        "end": "00:00:19,910",
+        "text": "पत्ती का रंग कैसा है,"
+      },
+      {
+        "start": "00:00:19,910",
+        "end": "00:00:22,480",
+        "text": "और कहीं खरपतवार या कीड़ा तो नहीं बढ़ रहा।"
+      },
+      {
+        "start": "00:00:22,900",
+        "end": "00:00:26,180",
+        "text": "अच्छा! तो आंखें तेज़ करनी पड़ेंगी—"
+      },
+      {
+        "start": "00:00:26,180",
+        "end": "00:00:28,120",
+        "text": "अरे बचाओ!"
+      },
+      {
+        "start": "00:00:28,400",
+        "end": "00:00:29,820",
+        "text": "आराम से भाई!"
+      },
+      {
+        "start": "00:00:29,820",
+        "end": "00:00:33,060",
+        "text": "पहले खेत देखो, फिर फ़ैसला लो।"
+      },
+      {
+        "start": "00:00:33,450",
+        "end": "00:00:36,290",
+        "text": "बिना देखे अंदाज़ा लगाने से नुकसान होता है।"
+      },
+      {
+        "start": "00:00:36,290",
+        "end": "00:00:38,990",
+        "text": "कल सुबह मिलिए राजू के मक्का के खेत में—"
+      },
+      {
+        "start": "00:00:38,990",
+        "end": "00:00:40,710",
+        "text": "वहां कुछ मज़ेदार होने वाला है!"
       }
     ]
   },
   {
     "episode_id": "KV-D002-M",
     "title": "Raju's Funny Introduction (राजू का धांसू जुगाड़!)",
-    "script_path": "SCRIPTS/DRAFT/KV-D002-M.md",
+    "script_path": "SCRIPTS/APPROVED/KV-D002-M.md",
     "line_count": 5,
     "dialogue": [
       {
@@ -263,7 +378,7 @@
   {
     "episode_id": "KV-D002-E",
     "title": "Meet Raju and His Maize Field (मिलिए राजू और उसके मक्का के खेत से)",
-    "script_path": "SCRIPTS/DRAFT/KV-D002-E.md",
+    "script_path": "SCRIPTS/APPROVED/KV-D002-E.md",
     "line_count": 5,
     "dialogue": [
       {
@@ -304,7 +419,7 @@
         "character_id": "CHR-SAGAR",
         "speaker_hi": "सागर",
         "direction": "",
-        "text": "बिल्कुल! अपने क्षेत्र के KVK या कृषि सलाह से पक्का कर लो। कल सुबह मिलेंगे गण्या से—मंडी की भगदड़ के साथ!"
+        "text": "बिल्कुल! अपने क्षेत्र के KVK या कृषि सलाह से पक्का कर लो। कल सुबह मिलेंगे गणेश से—मंडी की भगदड़ के साथ!"
       }
     ],
     "subtitles": [
@@ -331,63 +446,63 @@
       {
         "start": "00:00:38,000",
         "end": "00:00:48,000",
-        "text": "कल सुबह मिलिए गण्या से—मंडी की भगदड़ में!"
+        "text": "कल सुबह मिलिए गणेश से—मंडी की भगदड़ में!"
       }
     ]
   },
   {
     "episode_id": "KV-D003-M",
-    "title": "Ganya's Vegetable-Market Adventure (गण्या की मंडी वाली भागदौड़!)",
+    "title": "Ganesh's Vegetable-Market Adventure (गणेश की मंडी वाली भागदौड़!)",
     "script_path": "SCRIPTS/DRAFT/KV-D003-M.md",
     "line_count": 6,
     "dialogue": [
       {
         "scene": 1,
         "index": 1,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "",
         "text": "हट जाओ भाई… आज मंडी में एक मिनट की देरी मतलब सारा खेल ख़त्म! ताज़ा माल है भाई, ताज़ा माल!"
       },
       {
         "scene": 2,
         "index": 2,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "cool smirk",
         "text": "ओ रे रॉकेट भाई! सब्ज़ी बेचने आए हो या क्रिकेट खेलने?"
       },
       {
         "scene": 2,
         "index": 3,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "panting",
-        "text": "अरे पांडू भाई… सुबह से बस भाग रहा हूं!"
+        "text": "अरे लक्ष्मण भाई… सुबह से बस भाग रहा हूं!"
       },
       {
         "scene": 3,
         "index": 4,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "",
         "text": "जल्दी अच्छी बात है, पर टोकरा उलटा मत करना। ताज़ा और छांटा हुआ माल रखोगे, तो ग्राहक खुद रुककर देखेगा!"
       },
       {
         "scene": 3,
         "index": 5,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "eyes wide",
         "text": "ओह हो… मतलब भागना कम, सजाना ज़्यादा?"
       },
       {
         "scene": 4,
         "index": 6,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "",
-        "text": "शाम को आओ मेरी बारी पर—दिखाता हूं असली सब्ज़ी वाला! क्यों पांडू भाई?"
+        "text": "शाम को आओ मेरी बारी पर—दिखाता हूं असली सब्ज़ी वाला! क्यों लक्ष्मण भाई?"
       }
     ],
     "subtitles": [
@@ -409,7 +524,7 @@
       {
         "start": "00:00:16,000",
         "end": "00:00:22,000",
-        "text": "अरे पांडू भाई… सुबह से बस भाग रहा हूं!"
+        "text": "अरे लक्ष्मण भाई… सुबह से बस भाग रहा हूं!"
       },
       {
         "start": "00:00:22,000",
@@ -425,41 +540,41 @@
   },
   {
     "episode_id": "KV-D003-E",
-    "title": "Meet Ganya (मिलिए गण्या से — सब्ज़ी किसान)",
+    "title": "Meet Ganesh (मिलिए गणेश से — सब्ज़ी किसान)",
     "script_path": "SCRIPTS/DRAFT/KV-D003-E.md",
     "line_count": 4,
     "dialogue": [
       {
         "scene": 1,
         "index": 1,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "",
-        "text": "सब्ज़ी की खेती में एक दिन की लापरवाही… सीधे मंडी की जेब पर असर डालती है! राम-राम जी, मैं हूं गण्या—और ये है मेरी सब्ज़ी की बारी!"
+        "text": "सब्ज़ी की खेती में एक दिन की लापरवाही… सीधे मंडी की जेब पर असर डालती है! राम-राम जी, मैं हूं गणेश—और ये है मेरी सब्ज़ी की बारी!"
       },
       {
         "scene": 2,
         "index": 2,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "",
         "text": "अनाज के मुकाबले सब्ज़ियां जल्दी बढ़ती और जल्दी बदलती हैं। इसलिए रोज़ दो काम पक्के—पत्तों के नीचे की जांच ताकि दिक्कत शुरुआत में दिखे, और क्यारियों की हल्की साफ़-सफ़ाई।"
       },
       {
         "scene": 3,
         "index": 3,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "",
         "text": "और हां—तुड़ाई प्यार से करो और छांव में रखो! दबी हुई या मुरझाई सब्ज़ी कोई नहीं लेता।"
       },
       {
         "scene": 4,
         "index": 4,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "",
-        "text": "कल सुबह मिलिए पांडू से—उसके तरबूज वाले करोड़पति सपने सुनने हैं तो!"
+        "text": "कल सुबह मिलिए लक्ष्मण से—उसके तरबूज वाले करोड़पति सपने सुनने हैं तो!"
       }
     ],
     "subtitles": [
@@ -471,7 +586,7 @@
       {
         "start": "00:00:05,000",
         "end": "00:00:10,000",
-        "text": "राम-राम जी, मैं हूं गण्या—ये मेरी सब्ज़ी की बारी!"
+        "text": "राम-राम जी, मैं हूं गणेश—ये मेरी सब्ज़ी की बारी!"
       },
       {
         "start": "00:00:10,000",
@@ -486,21 +601,21 @@
       {
         "start": "00:00:36,000",
         "end": "00:00:44,000",
-        "text": "कल सुबह मिलिए पांडू और उसके तरबूज के सपनों से!"
+        "text": "कल सुबह मिलिए लक्ष्मण और उसके तरबूज के सपनों से!"
       }
     ]
   },
   {
     "episode_id": "KV-D004-M",
-    "title": "Pandu's Watermelon Business Dream (पांडू का तरबूज प्लान!)",
+    "title": "Laxman's Watermelon Business Dream (लक्ष्मण का तरबूज प्लान!)",
     "script_path": "SCRIPTS/DRAFT/KV-D004-M.md",
     "line_count": 6,
     "dialogue": [
       {
         "scene": 1,
         "index": 1,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "",
         "text": "सुनो… ये सिर्फ़ तरबूज नहीं, कृषक विलेज का सबसे बड़ा ब्रांड है! हर फल एक जैसा दमदार, हर सौदा एकदम साफ़!"
       },
@@ -510,21 +625,21 @@
         "character_id": "CHR-RAJU",
         "speaker_hi": "राजू",
         "direction": "",
-        "text": "वाह पांडू भाई! कंपनी बना रहे हो तो मुझे 'चीफ़ टेस्टर' बना दो—मुफ़्त में चखकर क्वालिटी बता दूंगा!"
+        "text": "वाह लक्ष्मण भाई! कंपनी बना रहे हो तो मुझे 'चीफ़ टेस्टर' बना दो—मुफ़्त में चखकर क्वालिटी बता दूंगा!"
       },
       {
         "scene": 2,
         "index": 3,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "dry instant smirk",
         "text": "वाह! तेरा 'मुफ़्त टेस्ट' मतलब पूरा खेत ख़ाली!"
       },
       {
         "scene": 3,
         "index": 4,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "",
         "text": "नियम साफ़ है राजू—एक टुकड़ा चखने के बदले… चाय की टपरी पर एक हफ्ते की चाय तेरी तरफ़ से!"
       },
@@ -539,8 +654,8 @@
       {
         "scene": 4,
         "index": 6,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "",
         "text": "हंसी-मज़ाक अपनी जगह—शाम को बताता हूं असली क्वालिटी से मंडी में भाव कैसे मिलता है!"
       }
@@ -580,39 +695,39 @@
   },
   {
     "episode_id": "KV-D004-E",
-    "title": "Meet Pandu (मिलिए पांडू से — तरबूज किसान)",
-    "script_path": "SCRIPTS/DRAFT/KV-D004-E.md",
+    "title": "Meet Laxman (मिलिए लक्ष्मण से — तरबूज किसान)",
+    "script_path": "SCRIPTS/APPROVED/KV-D004-E.md",
     "line_count": 4,
     "dialogue": [
       {
         "scene": 1,
         "index": 1,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "",
-        "text": "सारा तरबूज एक ही ढेर में बेचोगे… तो सबसे अच्छे फल की कीमत भी घट जाएगी! नमस्कार, मैं हूं पांडू—और मेरा एक ही उसूल है: भाव से पहले क्वालिटी बोलती है!"
+        "text": "सारा तरबूज एक ही ढेर में बेचोगे… तो सबसे अच्छे फल की कीमत भी घट जाएगी! नमस्कार, मैं हूं लक्ष्मण—और मेरा एक ही उसूल है: भाव से पहले क्वालिटी बोलती है!"
       },
       {
         "scene": 2,
         "index": 2,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "",
         "text": "मंडी में अच्छा सौदा सिर्फ़ किस्मत से नहीं मिलता। तीन बातें पक्की रखो—एक: फल को संभालकर उठाओ और नर्म पुआल पर रखो ताकि खरोंच न लगे। दो: आकार और हालत के हिसाब से अलग-अलग छांटो।"
       },
       {
         "scene": 3,
         "index": 3,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "",
         "text": "और तीन: हर खर्च और बिक्री का छोटा-सा हिसाब लिखो! गारंटी कोई नहीं देता भाई, पर साफ़ माल और पक्का हिसाब आपकी ताकत बढ़ाता है।"
       },
       {
         "scene": 4,
         "index": 4,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "",
         "text": "कल सुबह चाय की टपरी पर चाचा जी पुराने ज़माने के किस्से खोलने वाले हैं—मिस मत करना!"
       }
@@ -648,7 +763,7 @@
   {
     "episode_id": "KV-D005-M",
     "title": "Chacha Ji's Farming Stories (चाचा जी का पुराना किस्सा!)",
-    "script_path": "SCRIPTS/DRAFT/KV-D005-M.md",
+    "script_path": "SCRIPTS/APPROVED/KV-D005-M.md",
     "line_count": 7,
     "dialogue": [
       {
@@ -662,8 +777,8 @@
       {
         "scene": 2,
         "index": 2,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "",
         "text": "वाह चाचा जी! सच में?"
       },
@@ -686,8 +801,8 @@
       {
         "scene": 3,
         "index": 5,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "gasp",
         "text": "चाचा जी… आपने छाता पहले से क्यों रखा है?!"
       },
@@ -744,7 +859,7 @@
   {
     "episode_id": "KV-D005-E",
     "title": "Traditional and Modern Farming (पुराना अनुभव और नई खेती)",
-    "script_path": "SCRIPTS/DRAFT/KV-D005-E.md",
+    "script_path": "SCRIPTS/APPROVED/KV-D005-E.md",
     "line_count": 6,
     "dialogue": [
       {
@@ -827,7 +942,7 @@
   {
     "episode_id": "KV-D006-M",
     "title": "Sarpanch Ji Calls a Village Meeting (सरपंच जी की पंचायत मीटिंग!)",
-    "script_path": "SCRIPTS/DRAFT/KV-D006-M.md",
+    "script_path": "SCRIPTS/APPROVED/KV-D006-M.md",
     "line_count": 7,
     "dialogue": [
       {
@@ -849,16 +964,16 @@
       {
         "scene": 2,
         "index": 3,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "",
         "text": "नहीं-नहीं, मंडी में नया दाम तय हुआ है?"
       },
       {
         "scene": 2,
         "index": 4,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "",
         "text": "या सबकी सब्ज़ी खरीदने बड़ी गाड़ी आ रही है?"
       },
@@ -928,7 +1043,7 @@
   {
     "episode_id": "KV-D006-E",
     "title": "Why Soil Testing Matters (मिट्टी की जांच क्यों ज़रूरी है?)",
-    "script_path": "SCRIPTS/DRAFT/KV-D006-E.md",
+    "script_path": "SCRIPTS/APPROVED/KV-D006-E.md",
     "line_count": 5,
     "dialogue": [
       {
@@ -1003,7 +1118,7 @@
   {
     "episode_id": "KV-D007-M",
     "title": "Farmers Meet at the Tea Stall (रविवार की चाय चौपाल!)",
-    "script_path": "SCRIPTS/DRAFT/KV-D007-M.md",
+    "script_path": "SCRIPTS/APPROVED/KV-D007-M.md",
     "line_count": 8,
     "dialogue": [
       {
@@ -1017,24 +1132,24 @@
       {
         "scene": 1,
         "index": 2,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "",
         "text": "पर चाचा जी, आज चाय का बिल कौन देगा?"
       },
       {
         "scene": 2,
         "index": 3,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "",
         "text": "हिसाब पक्का है—एक तरबूज के चक्कर में राजू पर पूरे हफ्ते की चाय उधार है!"
       },
       {
         "scene": 2,
         "index": 4,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "",
         "text": "और हां राजू, वो टिन वाला अलार्म अभी भी बजता है क्या?"
       },
@@ -1085,7 +1200,7 @@
       {
         "start": "00:00:10,000",
         "end": "00:00:18,000",
-        "text": "पांडू का हिसाब पक्का: चाय राजू के नाम!"
+        "text": "लक्ष्मण का हिसाब पक्का: चाय राजू के नाम!"
       },
       {
         "start": "00:00:18,000",
@@ -1107,7 +1222,7 @@
   {
     "episode_id": "KV-D007-E",
     "title": "What Makes a Successful Farmer? (सफल किसान कौन होता है?)",
-    "script_path": "SCRIPTS/DRAFT/KV-D007-E.md",
+    "script_path": "SCRIPTS/APPROVED/KV-D007-E.md",
     "line_count": 7,
     "dialogue": [
       {
@@ -1129,16 +1244,16 @@
       {
         "scene": 2,
         "index": 3,
-        "character_id": "CHR-GANYA",
-        "speaker_hi": "गण्या",
+        "character_id": "CHR-GANESH",
+        "speaker_hi": "गणेश",
         "direction": "",
         "text": "जो रोज़ की छोटी-छोटी देखभाल और मेहनत में ढील न दे।"
       },
       {
         "scene": 2,
         "index": 4,
-        "character_id": "CHR-PANDU",
-        "speaker_hi": "पांडू",
+        "character_id": "CHR-LAXMAN",
+        "speaker_hi": "लक्ष्मण",
         "direction": "",
         "text": "जो क्वालिटी संभाले और हर खर्च-बिक्री का हिसाब रखे।"
       },
@@ -1186,12 +1301,12 @@
       {
         "start": "00:00:15,000",
         "end": "00:00:19,000",
-        "text": "जो रोज़ की देखभाल में ढील न दे — गण्या"
+        "text": "जो रोज़ की देखभाल में ढील न दे — गणेश"
       },
       {
         "start": "00:00:19,000",
         "end": "00:00:24,000",
-        "text": "जो क्वालिटी और हिसाब पक्का रखे — पांडू"
+        "text": "जो क्वालिटी और हिसाब पक्का रखे — लक्ष्मण"
       },
       {
         "start": "00:00:24,000",

@@ -1,0 +1,67 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "इस बार पक्का… मेरा जुगाड़ पूरे कृषक विलेज को चौंका देगा! नमस्ते जी, मैं हूं राजू—गांव का सबसे बड़ा एक्सपेरिमेंटल किसान!",
+    "file": "s01-l01-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 840046
+  },
+  {
+    "scene": 2,
+    "index": 2,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "राजू भाई… ये मक्का का खेत है या जासूसों का जाल?",
+    "file": "s02-l02-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 419118
+  },
+  {
+    "scene": 2,
+    "index": 3,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "अरे तू बस देख! कोई चिड़िया तो छोड़ो, हवा भी बिना पूछे अंदर नहीं आएगी!",
+    "file": "s02-l03-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 434018
+  },
+  {
+    "scene": 3,
+    "index": 4,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "sheepish grin",
+    "text": "…तो टेस्टिंग अभी चल रही है!",
+    "file": "s03-l04-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 185340
+  },
+  {
+    "scene": 4,
+    "index": 5,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "शाम को मिलिए—आज असली मक्का की खेती भी सीखनी पड़ेगी!",
+    "file": "s04-l05-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 451484
+  }
+]

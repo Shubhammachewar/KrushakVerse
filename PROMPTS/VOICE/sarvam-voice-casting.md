@@ -21,11 +21,11 @@
 |---|---|---|---|---|---:|---:|---:|---|
 | **Sagar (`CHR-SAGAR`)** | Paddy | `amit_hi_conversational` | `amit` | Steady & Trustworthy · Tier 2 (0.40%) | `0.95` | `-0.05` | `0.55` | `anand_hi_documentary` |
 | **Raju (`CHR-RAJU`)** | Maize | `rehan_hi_social` | `rehan` | Youthful & Energetic · Tier 2 (0.33%) | `1.08` | `+0.12` | `0.72` | `advait_hi_character` |
-| **Ganya (`CHR-GANYA`)** | Vegetables | `sunny_hi_reels` | `sunny` | Cheerful & Upbeat · Tier 2 (0.33%) | `1.12` | `+0.08` | `0.70` | `sunny_hi_ads` |
-| **Pandu (`CHR-PANDU`)** | Watermelon | `shubh_hi_customer` | `shubh` | Confident & Bold · Top `hi-IN` · Tier 2 (0.30%) | `1.02` | `-0.05` | `0.60` | `shubh_hi_ecomm` |
+| **Ganesh (`CHR-GANESH`)** | Vegetables | `sunny_hi_reels` | `sunny` | Cheerful & Upbeat · Tier 2 (0.33%) | `1.12` | `+0.08` | `0.70` | `sunny_hi_ads` |
+| **Laxman (`CHR-LAXMAN`)** | Watermelon | `shubh_hi_customer` | `shubh` | Confident & Bold · Top `hi-IN` · Tier 2 (0.30%) | `1.02` | `-0.05` | `0.60` | `shubh_hi_ecomm` |
 | **Mohan (`CHR-MOHAN`)** | Soybean | `mani_hi_conversational` | `mani` | Calm & Composed · Tier 1 (0.00%) | `0.96` | `-0.04` | `0.50` | `tarun_hi_conversational` |
-| **Kishan (`CHR-KISHAN`)** | Wheat | `rahul_hi_conversational` | `rahul` | Deep & Authoritative · Tier 2 (0.40%) | `0.92` | `-0.14` | `0.48` | `anand_hi_news` |
-| **Balu (`CHR-BALU`)** | Cotton | `kabir_hi_conversational` | `kabir` | Rich & Cinematic | `1.04` | `-0.10` | `0.65` | `shubh_hi_ecomm` |
+| **Harpal (`CHR-HARPAL`)** | Wheat | `rahul_hi_conversational` | `rahul` | Deep & Authoritative · Tier 2 (0.40%) | `0.92` | `-0.14` | `0.48` | `anand_hi_news` |
+| **Balwant (`CHR-BALWANT`)** | Cotton | `kabir_hi_conversational` | `kabir` | Rich & Cinematic | `1.04` | `-0.10` | `0.65` | `shubh_hi_ecomm` |
 | **Shankar (`CHR-SHANKAR`)** | Sugarcane | `sumit_hi_conversational` | `sumit` | Deep & Authoritative (gentle giant tuning) | `0.88` | `-0.20` | `0.55` | `ratan_hi_customer_expressive` |
 
 ## Supporting Cast Allocation (4 Recurring Pillars)

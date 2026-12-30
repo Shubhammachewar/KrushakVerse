@@ -18,8 +18,8 @@
     "note": ""
   },
   {
-    "character_id": "CHR-GANYA",
-    "file": "ganya.wav",
+    "character_id": "CHR-GANESH",
+    "file": "ganesh.wav",
     "model": "bulbul:v4-flash",
     "speaker": "sunny_hi_reels",
     "status": "OK",
@@ -27,13 +27,13 @@
     "note": ""
   },
   {
-    "character_id": "CHR-PANDU",
-    "file": "pandu.wav",
+    "character_id": "CHR-LAXMAN",
+    "file": "laxman.wav",
     "model": "bulbul:v4-flash",
     "speaker": "shubh_hi_customer",
     "status": "OK",
     "bytes": 671100,
-    "note": ""
+    "note": "Recorded before the 2026-12-25 name change: the audio still says Pandu."
   },
   {
     "character_id": "CHR-MOHAN",
@@ -45,22 +45,22 @@
     "note": ""
   },
   {
-    "character_id": "CHR-KISHAN",
-    "file": "kishan.wav",
+    "character_id": "CHR-HARPAL",
+    "file": "harpal.wav",
     "model": "bulbul:v4-flash",
     "speaker": "rahul_hi_conversational",
     "status": "OK",
     "bytes": 634574,
-    "note": ""
+    "note": "Recorded before the 2026-12-25 name change: the audio still says Kishan."
   },
   {
-    "character_id": "CHR-BALU",
-    "file": "balu.wav",
+    "character_id": "CHR-BALWANT",
+    "file": "balwant.wav",
     "model": "bulbul:v4-flash",
     "speaker": "kabir_hi_conversational",
     "status": "OK",
     "bytes": 538670,
-    "note": ""
+    "note": "Recorded before the 2026-12-25 name change: the audio still says Balu."
   },
   {
     "character_id": "CHR-SHANKAR",

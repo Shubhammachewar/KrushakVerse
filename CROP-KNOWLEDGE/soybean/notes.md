@@ -12,3 +12,8 @@
 ## Official Sources to Consult
 - ICAR — Indian Institute of Soybean Research (IISR)
 - State Agricultural University PoP & local KVK
+
+## Week 2–3 Fact-Check Log (Days 8–15)
+| Episode ID | Claim / Topic | Status | Source |
+|---|---|---|---|
+| `KV-D015-E` | Protein and oil, root nodules, drainage | `NEEDS FACT-CHECK` (sources found 2026-12-26) | ICAR *Indian Farming*; FAO; full list in [script](../../SCRIPTS/DRAFT/KV-D015-E.md) |

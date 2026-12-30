@@ -40,8 +40,8 @@
       "temperature": 0.72,
       "ab_alternate_v4": "advait_hi_character"
     },
-    "CHR-GANYA": {
-      "name": "Ganya (गण्या)",
+    "CHR-GANESH": {
+      "name": "Ganesh (गणेश)",
       "role": "Vegetable Farmer",
       "v4_speaker": "sunny_hi_reels",
       "v3_speaker": "sunny",
@@ -53,8 +53,8 @@
       "temperature": 0.7,
       "ab_alternate_v4": "sunny_hi_ads"
     },
-    "CHR-PANDU": {
-      "name": "Pandu (पांडू)",
+    "CHR-LAXMAN": {
+      "name": "Laxman (लक्ष्मण)",
       "role": "Watermelon Farmer",
       "v4_speaker": "shubh_hi_customer",
       "v3_speaker": "shubh",
@@ -79,8 +79,8 @@
       "temperature": 0.5,
       "ab_alternate_v4": "tarun_hi_conversational"
     },
-    "CHR-KISHAN": {
-      "name": "Kishan (किशन)",
+    "CHR-HARPAL": {
+      "name": "Harpal (हरपाल)",
       "role": "Wheat Farmer",
       "v4_speaker": "rahul_hi_conversational",
       "v3_speaker": "rahul",
@@ -92,8 +92,8 @@
       "temperature": 0.48,
       "ab_alternate_v4": "anand_hi_news"
     },
-    "CHR-BALU": {
-      "name": "Balu (बालू)",
+    "CHR-BALWANT": {
+      "name": "Balwant (बलवंत)",
       "role": "Cotton Farmer",
       "v4_speaker": "kabir_hi_conversational",
       "v3_speaker": "kabir",

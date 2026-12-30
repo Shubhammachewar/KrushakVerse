@@ -1,23 +1,26 @@
-# LinkedIn Posts — Week 1 Drafts (3 Professional Posts)
+# LinkedIn Posts — Week 1 (3 Professional Posts)
 
 > **Rule:** Do NOT blindly repost comedy Reels to LinkedIn. Frame insights for agri-business, agri-tech, supply chain, digital agriculture, AI storytelling, and farmer economics.  
-> **Status:** `DRAFT` — Pending project owner approval.
+> **Status:** `APPROVED` — by the project owner on 2026-12-25. Not published yet.  
+> **Ready to paste:** [PUBLISHING-KITS/KV-LI-W01](../PUBLISHING-KITS/KV-LI-W01/README.md), made from this file. After a change here, run `node SOCIAL-MEDIA/PUBLISHING-KITS/make-linkedin-kit.mjs W01`.
 
 ---
 
 ## `KV-LI-W01-01` — Why Storytelling Beats Static Advisories in Indian Agri-Extension
 **Theme:** Digital Agriculture & Communication  
-**Suggested Day:** Monday (Week 1)
+**Planned Time:** Sunday, 27 December 2026, 12:00 PM IST
 
 Farmers scroll past bullet-point advisories just like everyone else.
 
 What makes someone actually remember a farming insight—and share it with their village WhatsApp group? A familiar character making the exact mistake they almost made last season.
 
-That's why we're building **Krushak Village** — a recurring 3D animated Indian village universe (*"खेती की बातें, गांव वालों के साथ!"*). Instead of random disconnected tips, audiences follow recurring farmers like Sagar (paddy), Raju (maize), Ganya (vegetables), and Pandu (watermelon)—learning practical agriculture naturally through humour, rivalry, and village conversations.
+That's why we're building **Krushak Village** — a recurring 3D animated Indian village universe (*"खेती की बातें, गांव वालों के साथ!"*). Instead of random disconnected tips, audiences follow recurring farmers like Sagar (paddy), Raju (maize), Ganesh (vegetables), and Laxman (watermelon)—learning practical agriculture naturally through humour, rivalry, and village conversations.
 
 The biggest takeaway for agri-extension and agri-tech teams: accuracy builds trust, but **storytelling builds attention**. Without both, advice never reaches the field.
 
 How are you seeing digital agri-education evolve in India?
+
+(Characters and pictures are AI-made.)
 
 #AgriTech #IndianAgriculture #DigitalAgriculture #AgriExtension #Storytelling #KrushakVillage
 
@@ -25,15 +28,17 @@ How are you seeing digital agri-education evolve in India?
 
 ## `KV-LI-W01-02` — Quality vs. Distress Selling: The Margin Gap Begins Before the Mandi
 **Theme:** Crop Economics & Supply Chains  
-**Suggested Day:** Wednesday (Week 1)
+**Planned Time:** Wednesday, 30 December 2026, 8:00 AM IST
 
-Every farmer knows the sting of spending months growing a good crop, only to lose value in the final 48 hours between harvest and sale.
+Every farmer knows the sting of spending months growing a good crop, only to lose value in the last stretch between harvest and sale.
 
-Handling, basic sorting, grading, and moisture/freshness awareness aren't "extra chores"—they directly shape bargaining power in the mandi. In Krushak Village, our watermelon farmer **Pandu** embodies that mindset: *"भाव से पहले क्वालिटी बोलती है!"*
+Handling, basic sorting, grading, and moisture/freshness awareness aren't "extra chores"—they directly shape bargaining power in the mandi. In Krushak Village, our watermelon farmer **Laxman** embodies that mindset: *"भाव से पहले क्वालिटी बोलती है!"*
 
 When agri-content only talks about yield and skips post-harvest discipline, grading, and cost tracking, we miss half of the farm-income equation.
 
 For agri-supply-chain professionals: what's the single simplest post-harvest improvement that makes the biggest difference for smallholders?
+
+(Characters and pictures are AI-made.)
 
 #AgriBusiness #SupplyChain #SmallholderFarmers #PostHarvest #CropEconomics #IndianAgriculture
 
@@ -41,7 +46,7 @@ For agri-supply-chain professionals: what's the single simplest post-harvest imp
 
 ## `KV-LI-W01-03` — Building Responsible AI-Assisted Agri Content (Zero Hallucinated Doses)
 **Theme:** AI & Agricultural Safety  
-**Suggested Day:** Friday (Week 1)
+**Planned Time:** Monday, 4 January 2027, 9:00 AM IST
 
 AI makes it dangerously easy to generate 100 polished farming videos a week.
 

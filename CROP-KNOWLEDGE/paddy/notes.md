@@ -20,3 +20,8 @@
 |---|---|---|---|
 | `KV-D001-E` | Regular field walk & observing crop before reacting | `VERIFIED (2026-12-25)` | Consistent with ICAR/NCIPM weekly field scouting/surveillance practice (https://icar.org.in/en/node/2950); zero doses claimed. |
 | `KV-D006-E` | Soil testing helps guide balanced nutrition instead of blind guessing | `VERIFIED (2026-12-25)` | Consistent with Govt. of India Soil Health Card (12 parameters) & ICAR STCR balanced fertilization guidance (https://icar.org.in/en/node/3156). Direct viewers to local KVK / soil-testing lab for sample procedure and report reading. |
+
+## Week 2–3 Fact-Check Log (Days 8–15)
+| Episode ID | Claim / Topic | Status | Source |
+|---|---|---|---|
+| `KV-D008-E` | Three growth stages; water shortage around flowering is risky | `VERIFIED (2026-12-27)` | IRRI Rice Knowledge Bank and TNAU; say "very delicate", not "most delicate"; full list in [script](../../SCRIPTS/APPROVED/KV-D008-E.md) |

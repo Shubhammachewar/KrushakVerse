@@ -1,0 +1,93 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-SARPANCH",
+    "speaker_hi": "सरपंच जी",
+    "direction": "",
+    "text": "शांति… शांति! अरे एक साथ चार लोग बोलोगे तो फ़ैसला कैसे होगा?! आज गांव के लिए एक बहुत ज़रूरी ऐलान है!",
+    "file": "s01-l01-sarpanch.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ratan_hi_documentary",
+    "status": "OK",
+    "bytes": 758322
+  },
+  {
+    "scene": 2,
+    "index": 2,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "सरपंच जी! गांव में मुफ़्त ड्रोन बंट रहा है क्या?",
+    "file": "s02-l02-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 320520
+  },
+  {
+    "scene": 2,
+    "index": 3,
+    "character_id": "CHR-LAXMAN",
+    "speaker_hi": "लक्ष्मण",
+    "direction": "",
+    "text": "नहीं-नहीं, मंडी में नया दाम तय हुआ है?",
+    "file": "s02-l03-laxman.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 217582
+  },
+  {
+    "scene": 2,
+    "index": 4,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "",
+    "text": "या सबकी सब्ज़ी खरीदने बड़ी गाड़ी आ रही है?",
+    "file": "s02-l04-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 314498
+  },
+  {
+    "scene": 3,
+    "index": 5,
+    "character_id": "CHR-SARPANCH",
+    "speaker_hi": "सरपंच जी",
+    "direction": "",
+    "text": "न ड्रोन, न लॉटरी—अब पूरे गांव में होगी मिट्टी की जांच! और हां, जल्द ही डॉ. शर्मा भी आने वाले हैं।",
+    "file": "s03-l05-sarpanch.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ratan_hi_documentary",
+    "status": "OK",
+    "bytes": 800732
+  },
+  {
+    "scene": 3,
+    "index": 6,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "blink",
+    "text": "अरे… मिट्टी में क्या देखना है? वह तो भूरी ही होती है!",
+    "file": "s03-l06-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 320352
+  },
+  {
+    "scene": 4,
+    "index": 7,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "शाम को मिलिए—बताता हूं भूरी मिट्टी के अंदर क्या-क्या राज़ छुपे होते हैं!",
+    "file": "s04-l07-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 459366
+  }
+]

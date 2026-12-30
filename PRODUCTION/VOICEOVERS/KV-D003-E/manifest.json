@@ -1,0 +1,54 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "",
+    "text": "सब्ज़ी की खेती में एक दिन की लापरवाही… सीधे मंडी की जेब पर असर डालती है! राम-राम जी, मैं हूं गणेश—और ये है मेरी सब्ज़ी की बारी!",
+    "file": "s01-l01-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 728182
+  },
+  {
+    "scene": 2,
+    "index": 2,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "",
+    "text": "अनाज के मुकाबले सब्ज़ियां जल्दी बढ़ती और जल्दी बदलती हैं। इसलिए रोज़ दो काम पक्के—पत्तों के नीचे की जांच ताकि दिक्कत शुरुआत में दिखे, और क्यारियों की हल्की साफ़-सफ़ाई।",
+    "file": "s02-l02-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 933208
+  },
+  {
+    "scene": 3,
+    "index": 3,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "",
+    "text": "और हां—तुड़ाई प्यार से करो और छांव में रखो! दबी हुई या मुरझाई सब्ज़ी कोई नहीं लेता।",
+    "file": "s03-l03-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 563184
+  },
+  {
+    "scene": 4,
+    "index": 4,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "",
+    "text": "कल सुबह मिलिए लक्ष्मण से—उसके तरबूज वाले करोड़पति सपने सुनने हैं तो!",
+    "file": "s04-l04-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 378032
+  }
+]

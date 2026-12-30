@@ -1,0 +1,80 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "",
+    "text": "सब्ज़ी को ज़रूरत से ज़्यादा खाद खिलाओगे, तो पत्ते बढ़ेंगे… और टोकरी खाली रह सकती है!",
+    "file": "s01-l01-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 391578
+  },
+  {
+    "scene": 2,
+    "index": 2,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "खाद से पहले तीन सवाल पूछो। पहला—मिट्टी में पहले से क्या है? ये मिट्टी की जांच बताएगी।",
+    "file": "s02-l02-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 621246
+  },
+  {
+    "scene": 3,
+    "index": 3,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "दूसरा—पौधा किस उम्र में है? बढ़ते समय की ज़रूरत अलग, फूल-फल के समय की अलग।",
+    "file": "s03-l03-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 597362
+  },
+  {
+    "scene": 3,
+    "index": 4,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "excited",
+    "text": "तीसरा मैं बताता हूं—अब तक क्या-क्या डाला है? तारीख़ के साथ लिखो!",
+    "file": "s03-l04-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 336706
+  },
+  {
+    "scene": 4,
+    "index": 5,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "अच्छी सड़ी गोबर खाद या कंपोस्ट मिट्टी को सहारा देती है। सही मात्रा अपने KVK से पूछो।",
+    "file": "s04-l05-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 685672
+  },
+  {
+    "scene": 4,
+    "index": 6,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "",
+    "text": "आज से मेरी क्यारी में 'थोड़ी और' की एंट्री बंद!",
+    "file": "s04-l06-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 308760
+  }
+]

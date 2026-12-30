@@ -42,7 +42,7 @@
 
 ## 5. Relationships & Continuity Notes
 - **Raju:** Friendly contrast—Mohan's steady planning vs. Raju's spontaneous ideas.
-- **Kishan:** Natural mutual respect between disciplined planners.
+- **Harpal:** Natural mutual respect between disciplined planners.
 - **Continuity Log Notes:** *None approved yet.*
 
 ## 6. Reference Sheet Image Prompt (Nano Banana / Gemini)

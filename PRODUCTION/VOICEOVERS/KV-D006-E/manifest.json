@@ -1,0 +1,67 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "बिना जांच खाद डालना… वैसा ही है जैसे बिना रिपोर्ट के दवाई खाना!",
+    "file": "s01-l01-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 395092
+  },
+  {
+    "scene": 1,
+    "index": 2,
+    "character_id": "CHR-SARPANCH",
+    "speaker_hi": "सरपंच जी",
+    "direction": "",
+    "text": "सही बात है सागर! बाहर से सब मिट्टी एक जैसी दिखती है, पर अंदर की ताकत हर खेत में अलग होती है।",
+    "file": "s01-l02-sarpanch.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ratan_hi_documentary",
+    "status": "OK",
+    "bytes": 724480
+  },
+  {
+    "scene": 2,
+    "index": 3,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "मिट्टी जांच से पता चलता है कि मिट्टी में किन पोषक तत्वों की कमी है, क्या ज़्यादा है, और मिट्टी कितनी उपजाऊ या अम्लीय-क्षारीय है। इससे अंदाज़े से ज़्यादा खर्च नहीं होता और मिट्टी की सेहत भी बचती है।",
+    "file": "s02-l03-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 1340868
+  },
+  {
+    "scene": 3,
+    "index": 4,
+    "character_id": "CHR-SARPANCH",
+    "speaker_hi": "सरपंच जी",
+    "direction": "",
+    "text": "कोई भी फ़ॉर्मूला हर खेत पर नहीं चलता। सही नमूना लेने और रिपोर्ट समझने के लिए अपने नजदीकी KVK या सरकारी मिट्टी जांच केंद्र की मदद लें।",
+    "file": "s03-l04-sarpanch.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ratan_hi_documentary",
+    "status": "OK",
+    "bytes": 1142226
+  },
+  {
+    "scene": 4,
+    "index": 5,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "पहले जांच, फिर खाद! कल रविवार को मिलते हैं चाय की टपरी पर—पूरा गांव एक साथ!",
+    "file": "s04-l05-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 588786
+  }
+]

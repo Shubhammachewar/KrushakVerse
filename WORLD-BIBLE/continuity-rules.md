@@ -20,7 +20,7 @@
 
 ## 2. Change-Control Process
 
-If a future storyline *requires* a permanent world change (e.g., installing a new drip-irrigation line at Ganya's farm, repainting a wall for a festival, adding Mohan's soybean plot):
+If a future storyline *requires* a permanent world change (e.g., installing a new drip-irrigation line at Ganesh's farm, repainting a wall for a festival, adding Mohan's soybean plot):
 1. Propose the change as `PROPOSED` in [continuity-log.md](continuity-log.md).
 2. Wait for explicit **project owner approval**.
 3. Update the master reference image **and** record the episode where the upgrade becomes visible (keep older pre-upgrade episodes untouched!).

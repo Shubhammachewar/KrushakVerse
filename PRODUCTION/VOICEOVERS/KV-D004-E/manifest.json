@@ -1,0 +1,54 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-LAXMAN",
+    "speaker_hi": "लक्ष्मण",
+    "direction": "",
+    "text": "सारा तरबूज एक ही ढेर में बेचोगे… तो सबसे अच्छे फल की कीमत भी घट जाएगी! नमस्कार, मैं हूं लक्ष्मण—और मेरा एक ही उसूल है: भाव से पहले क्वालिटी बोलती है!",
+    "file": "s01-l01-laxman.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 881214
+  },
+  {
+    "scene": 2,
+    "index": 2,
+    "character_id": "CHR-LAXMAN",
+    "speaker_hi": "लक्ष्मण",
+    "direction": "",
+    "text": "मंडी में अच्छा सौदा सिर्फ़ किस्मत से नहीं मिलता। तीन बातें पक्की रखो—एक: फल को संभालकर उठाओ और नर्म पुआल पर रखो ताकि खरोंच न लगे। दो: आकार और हालत के हिसाब से अलग-अलग छांटो।",
+    "file": "s02-l02-laxman.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 1107146
+  },
+  {
+    "scene": 3,
+    "index": 3,
+    "character_id": "CHR-LAXMAN",
+    "speaker_hi": "लक्ष्मण",
+    "direction": "",
+    "text": "और तीन: हर खर्च और बिक्री का छोटा-सा हिसाब लिखो! गारंटी कोई नहीं देता भाई, पर साफ़ माल और पक्का हिसाब आपकी ताकत बढ़ाता है।",
+    "file": "s03-l03-laxman.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 805834
+  },
+  {
+    "scene": 4,
+    "index": 4,
+    "character_id": "CHR-LAXMAN",
+    "speaker_hi": "लक्ष्मण",
+    "direction": "",
+    "text": "कल सुबह चाय की टपरी पर चाचा जी पुराने ज़माने के किस्से खोलने वाले हैं—मिस मत करना!",
+    "file": "s04-l04-laxman.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 399394
+  }
+]

@@ -10,11 +10,11 @@
 |---|---|---|---|---|---|---|---|
 | `CHR-SAGAR` | **Sagar (सागर)** | Paddy (धान) | Calm, practical, knowledgeable | [master-ref.jpg](SAGAR/master-ref.jpg) | Week 1, Day 1 | `APPROVED` *(R3D master + Sarvam voice; turnaround pending)* | [SAGAR/profile.md](SAGAR/profile.md) |
 | `CHR-RAJU` | **Raju (राजू)** | Maize (मक्का) | Curious, experimental, funny | [master-ref.jpg](RAJU/master-ref.jpg) | Week 1, Day 1 / Day 2 | `APPROVED` *(R3D master + Sarvam voice; turnaround pending)* | [RAJU/profile.md](RAJU/profile.md) |
-| `CHR-GANYA` | **Ganya (गण्या)** | Vegetables (सब्ज़ियां) | Energetic, humorous, curious | [master-ref.jpg](GANYA/master-ref.jpg) | Week 1, Day 1 / Day 3 | `APPROVED` *(R3D master + Sarvam voice; turnaround pending)* | [GANYA/profile.md](GANYA/profile.md) |
-| `CHR-PANDU` | **Pandu (पांडू)** | Watermelon (तरबूज) | Business-minded, ambitious | [master-ref.jpg](PANDU/master-ref.jpg) | Week 1, Day 1 / Day 4 | `APPROVED` *(R3D master + Sarvam voice; turnaround pending)* | [PANDU/profile.md](PANDU/profile.md) |
+| `CHR-GANESH` | **Ganesh (गणेश)** | Vegetables (सब्ज़ियां) | Energetic, humorous, curious | [master-ref.jpg](GANESH/master-ref.jpg) | Week 1, Day 1 / Day 3 | `APPROVED` *(R3D master + Sarvam voice; turnaround pending)* | [GANESH/profile.md](GANESH/profile.md) |
+| `CHR-LAXMAN` | **Laxman (लक्ष्मण)** | Watermelon (तरबूज) | Business-minded, ambitious | [master-ref.jpg](LAXMAN/master-ref.jpg) | Week 1, Day 1 / Day 4 | `APPROVED` *(R3D master + Sarvam voice; turnaround pending)* | [LAXMAN/profile.md](LAXMAN/profile.md) |
 | `CHR-MOHAN` | **Mohan (मोहन)** | Soybean (सोयाबीन) | Practical, hardworking | [master-ref.jpg](MOHAN/master-ref.jpg) | Week 3, Day 15 | `APPROVED` *(R3D master + Sarvam voice; turnaround pending)* | [MOHAN/profile.md](MOHAN/profile.md) |
-| `CHR-KISHAN` | **Kishan (किशन)** | Wheat (गेहूं) | Disciplined, experienced | [master-ref.jpg](KISHAN/master-ref.jpg) | Week 3, Day 17 | `APPROVED` *(R3D master + Sarvam voice; turnaround pending)* | [KISHAN/profile.md](KISHAN/profile.md) |
-| `CHR-BALU` | **Balu (बालू)** | Cotton (कपास) | Confident, competitive | [master-ref.jpg](BALU/master-ref.jpg) | Week 3, Day 19 | `APPROVED` *(R3D master + Sarvam voice; turnaround pending)* | [BALU/profile.md](BALU/profile.md) |
+| `CHR-HARPAL` | **Harpal (हरपाल)** | Wheat (गेहूं) | Disciplined, experienced | [master-ref.jpg](HARPAL/master-ref.jpg) | Week 3, Day 17 | `APPROVED` *(R3D master + Sarvam voice; turnaround pending)* | [HARPAL/profile.md](HARPAL/profile.md) |
+| `CHR-BALWANT` | **Balwant (बलवंत)** | Cotton (कपास) | Confident, competitive | [master-ref.jpg](BALWANT/master-ref.jpg) | Week 3, Day 19 | `APPROVED` *(R3D master + Sarvam voice; turnaround pending)* | [BALWANT/profile.md](BALWANT/profile.md) |
 | `CHR-SHANKAR` | **Shankar (शंकर)** | Sugarcane (गन्ना) | Friendly, strong, dependable | [master-ref.jpg](SHANKAR/master-ref.jpg) | Seasonal / Post-W3 | `APPROVED` *(R3D master + Sarvam voice; turnaround pending)* | [SHANKAR/profile.md](SHANKAR/profile.md) |
 
 ---

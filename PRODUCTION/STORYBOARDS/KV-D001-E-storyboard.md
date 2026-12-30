@@ -2,12 +2,13 @@
 
 > **Title:** Meet Sagar, the Rice Farmer (*मिलिए सागर से — धान किसान*)  
 > **Slot:** Day 1 Evening (`6–8 PM IST` test) · **Runtime:** `~46s` · **Aspect:** `9:16` (`1080×1920`, clean master)  
-> **Script:** [SCRIPTS/DRAFT/KV-D001-E.md](../../SCRIPTS/DRAFT/KV-D001-E.md) (`READY FOR APPROVAL` · ICAR/NCIPM Fact-Check `VERIFIED`)  
+> **Script:** [SCRIPTS/APPROVED/KV-D001-E.md](../../SCRIPTS/APPROVED/KV-D001-E.md) (`APPROVED` · ICAR/NCIPM Fact-Check `VERIFIED`)  
 > **Subtitles:** [PRODUCTION/VOICEOVERS/KV-D001-E/KV-D001-E.srt](../VOICEOVERS/KV-D001-E/KV-D001-E.srt)  
 > **Lighting Lock:** `LIGHT-GOLDEN` (`4:30–6:15 PM`, low **West** amber-peach sun `3400–4000K`, long warm shadows stretching East) · `WX-CLEAR`  
 > **Plate Note:** Relight `ENVIRONMENT-LIBRARY/CROP-FIELDS/SAGAR-PADDY-FIELD/master-morning.jpg` to **golden-hour West sunlight** across all 8 shots (keep exact terraced bunds, pump shed, bamboo windbreak & stone canal!).  
-> **Audio Status:** Pending `SARVAM_API_KEY` (`6` dialogue lines via [generate_episode.py](../VOICEOVERS/generate_episode.py))  
-> **Keyframe Status:** Queued until `gemini-nano-banana-3` quota resets (`~10:02 UTC` / `03:32 PM IST`, Dec 25, 2026)
+> **Audio Status:** `GENERATED (6/6 .wav)` via Sarvam AI `bulbul:v4-flash` ([manifest.json](../VOICEOVERS/KV-D001-E/manifest.json))  
+> **Keyframe Status:** `GENERATED (8/8 .jpg)` in `PRODUCTION/STORYBOARDS/KV-D001-E/` (2026-12-25) — golden-hour sky glow consistent on right side across all 8 frames; `s3a` regenerated with Raju's tan canvas lace-up sneakers and Sagar's brown two-strap sandals verified.  
+> **Video Status:** `APPROVED` by the project owner on 2026-12-27 — second draft `PRODUCTION/EDITED-VIDEOS/KV-D001-E-veo-draft-v2.mp4` (2026-12-25). Known flaws are listed in [day-01-flow-veo-setup.md](../day-01-flow-veo-setup.md).
 
 ---
 
@@ -136,7 +137,7 @@ Style: realistic cinematic 3D animated Indian village drama film aesthetic (matu
 - **Editor Overlays (DO NOT bake into AI images!):**
   - Clean Devanagari subtitles from [KV-D001-E.srt](../VOICEOVERS/KV-D001-E/KV-D001-E.srt) in bottom `18%` safe zone.
   - Rhythmic 4-point checklist graphic over `S2b` (`0:17–0:24`).
-  - Subtle disclaimer caption inside IG/YT descriptions (already drafted inside [SCRIPTS/DRAFT/KV-D001-E.md](../../SCRIPTS/DRAFT/KV-D001-E.md)).
+  - Subtle disclaimer caption inside IG/YT descriptions (already drafted inside [SCRIPTS/APPROVED/KV-D001-E.md](../../SCRIPTS/APPROVED/KV-D001-E.md)).
 - **Master Export:** `PRODUCTION/EDITED-VIDEOS/KV-D001-E-master-9x16.mp4` (`1080×1920`, H.264, watermark-free).
 
 ## Mandatory Human Visual QA Gate

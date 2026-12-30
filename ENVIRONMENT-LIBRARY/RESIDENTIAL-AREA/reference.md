@@ -10,7 +10,7 @@
 ## Fixed Homes Mapped
 - **Chacha Ji:** Traditional carved-door courtyard home closest to Square lane (short 1-min walk to Tea Stall).
 - **Sarpanch Ji:** Tidy lime-washed cottage just West of Panchayat.
-- **Sagar, Raju, Ganya, Pandu:** Clustered on NE / E / SW / SE edges facing their respective farm lanes (see [../../WORLD-BIBLE/village-master-plan.md](../../WORLD-BIBLE/village-master-plan.md)).
+- **Sagar, Raju, Ganesh, Laxman:** Clustered on NE / E / SW / SE edges facing their respective farm lanes (see [../../WORLD-BIBLE/village-master-plan.md](../../WORLD-BIBLE/village-master-plan.md)).
 
 ## Reference Checklist
 - [ ] `master-morning.jpg` (courtyard lane looking East toward Banyan crown)

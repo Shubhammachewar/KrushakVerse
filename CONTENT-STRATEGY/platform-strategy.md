@@ -25,3 +25,5 @@
 - **Opening Hook:** First `1–3 seconds` (visual + audio punch)
 - **Audio & Subtitles:** Clear Hindi dialogue, balanced warm BGM/SFX, readable Hindi subtitles inside safe zone (bottom ~18% clear of platform UI overlap)
 - **Clean Master Rule:** Export **zero** platform watermarks before distributing to IG, FB, and YT.
+  - **One exception (approved by the project owner, 2026-12-25):** Google's visible "Veo" mark stays on Google Flow clips. Google adds it automatically in India to show a video is AI-made ([Flow help](https://support.google.com/flow/answer/16353333?hl=en)). Never remove, blur, cover, or crop it out.
+  - When uploading, answer yes if the platform asks whether the video is AI-made.

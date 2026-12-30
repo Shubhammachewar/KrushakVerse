@@ -17,3 +17,8 @@
 | Episode ID | Claim / Topic | Status | Verified Source / Notes |
 |---|---|---|---|
 | `KV-D002-E` | Avoiding overcrowding, checking drainage, observing rows regularly | `VERIFIED (2026-12-25)` | Consistent with ICAR-IIMR Kharif/Rabi maize advisories emphasizing well-drained soil, uniform spacing, and timely weeding; script intentionally omits hardcoded spacing/dose figures for Pan-India safety. |
+
+## Week 2–3 Fact-Check Log (Days 8–15)
+| Episode ID | Claim / Topic | Status | Source |
+|---|---|---|---|
+| `KV-D011-E` | Seed label, home germination test, saved hybrid seed | `NEEDS FACT-CHECK` (sources found 2026-12-26) | Seeds Rules 1968; ICAR-NISST study; CIMMYT/ICAR paper; full list in [script](../../SCRIPTS/DRAFT/KV-D011-E.md) |

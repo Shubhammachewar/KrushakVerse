@@ -1,0 +1,80 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "",
+    "text": "हट जाओ भाई… आज मंडी में एक मिनट की देरी मतलब सारा खेल ख़त्म! ताज़ा माल है भाई, ताज़ा माल!",
+    "file": "s01-l01-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 665722
+  },
+  {
+    "scene": 2,
+    "index": 2,
+    "character_id": "CHR-LAXMAN",
+    "speaker_hi": "लक्ष्मण",
+    "direction": "cool smirk",
+    "text": "ओ रे रॉकेट भाई! सब्ज़ी बेचने आए हो या क्रिकेट खेलने?",
+    "file": "s02-l02-laxman.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 324918
+  },
+  {
+    "scene": 2,
+    "index": 3,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "panting",
+    "text": "अरे लक्ष्मण भाई… सुबह से बस भाग रहा हूं!",
+    "file": "s02-l03-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 245922
+  },
+  {
+    "scene": 3,
+    "index": 4,
+    "character_id": "CHR-LAXMAN",
+    "speaker_hi": "लक्ष्मण",
+    "direction": "",
+    "text": "जल्दी अच्छी बात है, पर टोकरा उलटा मत करना। ताज़ा और छांटा हुआ माल रखोगे, तो ग्राहक खुद रुककर देखेगा!",
+    "file": "s03-l04-laxman.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 558872
+  },
+  {
+    "scene": 3,
+    "index": 5,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "eyes wide",
+    "text": "ओह हो… मतलब भागना कम, सजाना ज़्यादा?",
+    "file": "s03-l05-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 262180
+  },
+  {
+    "scene": 4,
+    "index": 6,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "",
+    "text": "शाम को आओ मेरी बारी पर—दिखाता हूं असली सब्ज़ी वाला! क्यों लक्ष्मण भाई?",
+    "file": "s04-l06-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 370434
+  }
+]

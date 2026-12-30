@@ -1,0 +1,80 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "हर रोज़ दस मिनट खेत में घूमो… आधी परेशानी पहले ही पकड़ में आ जाएगी!",
+    "file": "s01-l01-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 500380
+  },
+  {
+    "scene": 1,
+    "index": 2,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "अरे सागर भाई! कौन-सी जादुई दवाई डालते हो? खेत इतना हरा क्यों है?",
+    "file": "s01-l02-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 426326
+  },
+  {
+    "scene": 2,
+    "index": 3,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "कोई जादू नहीं राजू! बस रोज़ सुबह चार चीज़ें देखता हूं—मेड़ मज़बूत है या नहीं, पानी बराबर है या नहीं, पत्ती का रंग कैसा है, और कहीं खरपतवार या कीड़ा तो नहीं बढ़ रहा।",
+    "file": "s02-l03-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 1170674
+  },
+  {
+    "scene": 3,
+    "index": 4,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "अच्छा! तो आंखें तेज़ करनी पड़ेंगी—अरे बचाओ!",
+    "file": "s03-l04-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 498034
+  },
+  {
+    "scene": 3,
+    "index": 5,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "आराम से भाई! पहले खेत देखो, फिर फ़ैसला लो।",
+    "file": "s03-l05-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 451540
+  },
+  {
+    "scene": 4,
+    "index": 6,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "बिना देखे अंदाज़ा लगाने से नुकसान होता है। कल सुबह मिलिए राजू के मक्का के खेत में—वहां कुछ मज़ेदार होने वाला है!",
+    "file": "s04-l06-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 702180
+  }
+]

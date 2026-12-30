@@ -1,0 +1,51 @@
+{
+  "status": "DRAFT",
+  "activeName": "krushak-village",
+  "names": {
+    "krushak-village": {
+      "hi": "कृषक विलेज", "en": "Krushak Village", "handle": "@krushakvillage",
+      "main": "कृषक", "sign": "विलेज", "village": { "from": 0, "to": 1733 }
+    },
+    "khetipur": {
+      "hi": "खेतीपुर", "en": "Khetipur", "handle": "@khetipurshow",
+      "main": "खेतीपुर", "sign": null, "village": { "from": 1500, "to": 2363 }
+    }
+  },
+  "tagline": "खेती की बातें, गांव वालों के साथ!",
+  "colors": {
+    "khaprail":  { "hex": "#A94B2A", "role": "Lead colour. Roof-tile terracotta" },
+    "bargad":    { "hex": "#143F2B", "role": "Dark ground and text on light. Banyan green" },
+    "chuna":     { "hex": "#F7F0E1", "role": "Light ground and text on dark. Lime-wash" },
+    "dhoop":     { "hex": "#FFC30D", "role": "The line, the sun, highlights. Shared with Krushak Media" },
+    "tapri":     { "hex": "#2F6069", "role": "Tea-stall teal. Comedy" },
+    "gamcha":    { "hex": "#B3262E", "role": "Gamcha check only" },
+    "sagwan":    { "hex": "#3B271B", "role": "Teak. Secondary text on light" }
+  },
+  "pillars": {
+    "comedy":     { "hi": "गांव की मस्ती",   "color": "#2F6069" },
+    "education":  { "hi": "खेती की सीख",    "color": "#1F6B3A" },
+    "problem":    { "hi": "समस्या और समाधान", "color": "#A94B2A" },
+    "story":      { "hi": "गांव की कहानी",   "color": "#7A2B3A" },
+    "innovation": { "hi": "नई तकनीक",      "color": "#34508A" }
+  },
+  "characters": {
+    "CHR-SAGAR":     { "hi": "सागर",      "role": "धान किसान",       "color": "#4F6B40" },
+    "CHR-RAJU":      { "hi": "राजू",      "role": "मक्का किसान",      "color": "#E0A21F" },
+    "CHR-GANESH":     { "hi": "गणेश",     "role": "सब्ज़ी किसान",      "color": "#B34A22" },
+    "CHR-LAXMAN":     { "hi": "लक्ष्मण",      "role": "तरबूज किसान",     "color": "#8E2233" },
+    "CHR-MOHAN":     { "hi": "मोहन",      "role": "सोयाबीन किसान",    "color": "#46678A" },
+    "CHR-HARPAL":    { "hi": "हरपाल",      "role": "गेहूं किसान",       "color": "#E3C486" },
+    "CHR-BALWANT":      { "hi": "बलवंत",      "role": "कपास किसान",      "color": "#1E4A5C" },
+    "CHR-SHANKAR":   { "hi": "शंकर",      "role": "गन्ना किसान",      "color": "#1E5E3F" },
+    "CHR-SARPANCH":  { "hi": "सरपंच जी",   "role": "गांव के मुखिया",    "color": "#22305C" },
+    "CHR-DR-SHARMA": { "hi": "डॉ. शर्मा",   "role": "कृषि वैज्ञानिक",    "color": "#3C6F96" },
+    "CHR-MASTER-JI": { "hi": "मास्टर जी",  "role": "खेती की नई तकनीक", "color": "#2A7164" },
+    "CHR-CHACHA-JI": { "hi": "चाचा जी",   "role": "पुराना तजुर्बा",     "color": "#743640" }
+  },
+  "slots": {
+    "M": { "cta": "फ़ॉलो करें, अगली कहानी न छूटे!", "next": "शाम को फिर मिलते हैं" },
+    "E": { "cta": "फ़ॉलो करें, अगली सीख न छूटे!",  "next": "कल सुबह फिर मिलते हैं" }
+  },
+  "safetyNote": ["अपनी जगह, मौसम और मिट्टी के हिसाब से।", "सलाह के लिए नज़दीकी KVK से पूछें।"],
+  "video": { "width": 1080, "height": 1920, "fps": 24, "safe": { "top": 230, "bottom": 1540, "left": 72, "right": 950 }, "subtitleBottom": 1530 }
+}

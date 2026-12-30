@@ -1,0 +1,80 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "चाचा जी, अब जमाना बदल गया! मोबाइल, मौसम ऐप, नई मशीनें—पुरानी बातें अब पुरानी हो गईं!",
+    "file": "s01-l01-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 647506
+  },
+  {
+    "scene": 1,
+    "index": 2,
+    "character_id": "CHR-CHACHA-JI",
+    "speaker_hi": "चाचा जी",
+    "direction": "",
+    "text": "ओहो! तो क्या मिट्टी का रंग और फसल की हालत देखना भी फ़ोन सिखाएगा?",
+    "file": "s01-l02-chacha-ji.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ashutosh_hi_conversational",
+    "status": "OK",
+    "bytes": 555842
+  },
+  {
+    "scene": 2,
+    "index": 3,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "दोनों सही हो! चाचा जी का अनुभव सिखाता है खेत को करीब से समझना… और नई तकनीक—जैसे मिट्टी जांच, सही मौसम सूचना और रिकॉर्ड—हमें अंदाज़े से बचाती है।",
+    "file": "s02-l03-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 1098724
+  },
+  {
+    "scene": 3,
+    "index": 4,
+    "character_id": "CHR-CHACHA-JI",
+    "speaker_hi": "चाचा जी",
+    "direction": "",
+    "text": "बात तो तू सही बोला सागर… जड़ पुरानी हो और हवा नई, तभी पेड़ मजबूत खड़ा रहता है!",
+    "file": "s03-l04-chacha-ji.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ashutosh_hi_conversational",
+    "status": "OK",
+    "bytes": 711558
+  },
+  {
+    "scene": 3,
+    "index": 5,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "अरे वाह चाचा जी—ये तो कमाल की बात कह दी!",
+    "file": "s03-l05-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 269770
+  },
+  {
+    "scene": 4,
+    "index": 6,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "कल सुबह सरपंच जी ने पंचायत बुलाई है—लगता है गांव में कोई बड़ा ऐलान होने वाला है!",
+    "file": "s04-l06-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 491808
+  }
+]

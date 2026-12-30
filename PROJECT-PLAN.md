@@ -17,13 +17,13 @@ Build **Krushak Village** into a recognizable, recurring 3D animated Indian vill
 ## 2. Phased 90-Day Rollout Plan
 
 ### Phase 1: Days 1–15 — Establish the Village
-- Approve visual style, character reference sheets (starting with Sagar, Raju, Ganya, Pandu, Chacha Ji, Sarpanch Ji), and core environment references (Village Square, Tea Stall, Paddy/Maize/Vegetable/Watermelon fields, Sarpanch Office).
+- Approve visual style, character reference sheets (starting with Sagar, Raju, Ganesh, Laxman, Chacha Ji, Sarpanch Ji), and core environment references (Village Square, Tea Stall, Paddy/Maize/Vegetable/Watermelon fields, Sarpanch Office).
 - Establish natural Hindi voice profiles for recurring cast.
 - Test comedy, character introductions, and practical education formats.
 - Begin consistent daily publishing (Morning 8–10 AM, Evening 6–8 PM testing windows).
 
 ### Phase 2: Days 16–30 — Build Recurring Stories
-- Introduce Mohan (Soybean), Kishan (Wheat), Balu (Cotton), and Dr. Sharma / Master Ji into recurring story arcs.
+- Introduce Mohan (Soybean), Harpal (Wheat), Balwant (Cotton), and Dr. Sharma / Master Ji into recurring story arcs.
 - Develop friendships, playful rivalries, and running jokes anchored at the Tea Stall and Village Square.
 - A/B test opening hooks (1–3s) and story endings (payoff vs. cliffhanger).
 - Launch reply-to-comment story videos.
@@ -85,8 +85,8 @@ Build **Krushak Village** into a recognizable, recurring 3D animated Indian vill
 
 Before generating bulk video assets beyond the pilot week:
 1. **Owner signs off on [WORLD-BIBLE/visual-style.md](WORLD-BIBLE/visual-style.md)** (lighting, color palette, 3D realism level).
-2. **Owner approves master turnaround sheets** (front, side, 3/4, full-body, expression sheet) for Week 1 cast: Sagar, Raju, Ganya, Pandu, Chacha Ji, Sarpanch Ji.
-3. **Owner approves master environment shots** for Week 1 locations: Village Square, Tea Stall, Sarpanch Office, Sagar's Paddy Field, Raju's Maize Field, Ganya's Vegetable Farm, Pandu's Watermelon Field.
+2. **Owner approves master turnaround sheets** (front, side, 3/4, full-body, expression sheet) for Week 1 cast: Sagar, Raju, Ganesh, Laxman, Chacha Ji, Sarpanch Ji.
+3. **Owner approves master environment shots** for Week 1 locations: Village Square, Tea Stall, Sarpanch Office, Sagar's Paddy Field, Raju's Maize Field, Ganesh's Vegetable Farm, Laxman's Watermelon Field.
 4. **Owner confirms Hindi voice profiles** (TTS/voice actor pitch, pace, accent, catchphrases).
 5. **Owner approves Week 1 scripts & fact-checks** inside [SCRIPTS/DRAFT/](SCRIPTS/DRAFT/).
 

@@ -2,8 +2,8 @@
 
 - **Location ID:** `LOC-MARKET`
 - **Status:** `MASTER PLATE SAVED — READY FOR APPROVAL` (`master-morning.jpg`)
-- **Map Position:** Southwest edge near Ganya's veg farm & main rural highway
-- **Primary Story Uses:** Pandu's negotiations, Ganya's vegetable sales, grading/packing stories, revenue vs. profit episodes
+- **Map Position:** Southwest edge near Ganesh's veg farm & main rural highway
+- **Primary Story Uses:** Laxman's negotiations, Ganesh's vegetable sales, grading/packing stories, revenue vs. profit episodes
 
 ## Geography, Architecture & Props
 - **Layout:** Lively open-air rural mandi alley lined with colorful faded canvas/cloth tarps strung on bamboo poles.

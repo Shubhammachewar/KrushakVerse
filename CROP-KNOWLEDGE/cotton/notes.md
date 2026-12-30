@@ -1,6 +1,6 @@
 # Cotton (कपास) — Verified Knowledge & Source Tracker
 
-- **Lead Character:** `CHR-BALU` (`CHARACTER-LIBRARY/BALU/profile.md`)
+- **Lead Character:** `CHR-BALWANT` (`CHARACTER-LIBRARY/BALWANT/profile.md`)
 - **Status:** `TEMPLATE — POPULATE BEFORE WEEK 3 (DAY 19)`
 
 ## Key Verification Topics Ahead

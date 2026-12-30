@@ -1,0 +1,80 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-CHACHA-JI",
+    "speaker_hi": "चाचा जी",
+    "direction": "",
+    "text": "सुनो रे… ये सिर्फ़ खेत नहीं, पूरा एक गांव है! और इस गांव की सुबह शुरू होती है… गरमा-गरम चाय से!",
+    "file": "s01-l01-chacha-ji.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ashutosh_hi_conversational",
+    "status": "OK",
+    "bytes": 757036
+  },
+  {
+    "scene": 2,
+    "index": 2,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "आज मेरा नया आइडिया पूरे गांव को हिला देगा!",
+    "file": "s02-l02-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 291692
+  },
+  {
+    "scene": 2,
+    "index": 3,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "",
+    "text": "पहले मेरा टोकरा बचाओ, मंडी निकल रही है!",
+    "file": "s02-l03-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 199510
+  },
+  {
+    "scene": 2,
+    "index": 4,
+    "character_id": "CHR-LAXMAN",
+    "speaker_hi": "लक्ष्मण",
+    "direction": "",
+    "text": "भाव से पहले क्वालिटी बोलती है भाई—और टाइम भी!",
+    "file": "s02-l04-laxman.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "shubh_hi_customer",
+    "status": "OK",
+    "bytes": 242144
+  },
+  {
+    "scene": 3,
+    "index": 5,
+    "character_id": "CHR-SARPANCH",
+    "speaker_hi": "सरपंच जी",
+    "direction": "",
+    "text": "शांति… शांति! सबकी कहानी यहीं मिलेगी—हंसी भी, झगड़ा भी, और काम की खेती भी!",
+    "file": "s03-l05-sarpanch.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ratan_hi_documentary",
+    "status": "OK",
+    "bytes": 646920
+  },
+  {
+    "scene": 4,
+    "index": 6,
+    "character_id": "CHR-SAGAR",
+    "speaker_hi": "सागर",
+    "direction": "",
+    "text": "मैं हूं सागर—और ये है हमारा कृषक विलेज। खेती की बातें, गांव वालों के साथ! आज शाम मिलते हैं मेरे धान के खेत में!",
+    "file": "s04-l06-sagar.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "amit_hi_conversational",
+    "status": "OK",
+    "bytes": 847696
+  }
+]

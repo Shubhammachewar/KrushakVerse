@@ -21,11 +21,11 @@ ENV_PATH = ROOT / ".env"
 SPEAKER_MAP = {
     "सागर": "CHR-SAGAR",
     "राजू": "CHR-RAJU",
-    "गण्या": "CHR-GANYA",
-    "पांडू": "CHR-PANDU",
+    "गणेश": "CHR-GANESH",
+    "लक्ष्मण": "CHR-LAXMAN",
     "मोहन": "CHR-MOHAN",
-    "किशन": "CHR-KISHAN",
-    "बालू": "CHR-BALU",
+    "हरपाल": "CHR-HARPAL",
+    "बलवंत": "CHR-BALWANT",
     "शंकर": "CHR-SHANKAR",
     "सरपंच जी": "CHR-SARPANCH",
     "डॉ. शर्मा": "CHR-DR-SHARMA",
@@ -36,7 +36,13 @@ SPEAKER_MAP = {
 DIALOGUE_RE = re.compile(
     r"^([^(:\n]+?)(?:\s*\(([^)]*)\))?\s*:\s*[\"“](.+?)[\"”]\s*$"
 )
-SUBTITLE_RE = re.compile(r"^\[(\d{2}:\d{2})-(\d{2}:\d{2})\]\s+(.+)$")
+SUBTITLE_RE = re.compile(r"^\[(\d{2}:\d{2}(?:\.\d{1,3})?)-(\d{2}:\d{2}(?:\.\d{1,3})?)\]\s+(.+)$")
+
+
+def srt_time(mark: str) -> str:
+    """Convert MM:SS or MM:SS.mmm to an SRT timestamp."""
+    base, _, frac = mark.partition(".")
+    return f"00:{base},{frac.ljust(3, '0')}"
 
 
 def find_script(episode_id: str) -> Path:
@@ -78,8 +84,8 @@ def parse_episode(script_path: Path) -> dict:
             if m_sub:
                 subtitles.append(
                     {
-                        "start": f"00:{m_sub.group(1)},000",
-                        "end": f"00:{m_sub.group(2)},000",
+                        "start": srt_time(m_sub.group(1)),
+                        "end": srt_time(m_sub.group(2)),
                         "text": m_sub.group(3).strip(),
                     }
                 )

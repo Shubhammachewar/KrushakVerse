@@ -2,11 +2,12 @@
 
 > **Title:** Welcome to Krushak Village (*कृषक विलेज में आपका स्वागत है!*)  
 > **Slot:** Day 1 Morning (`8–10 AM IST` test) · **Runtime:** `~48s` · **Aspect:** `9:16` (`1080×1920`, clean master)  
-> **Script:** [SCRIPTS/DRAFT/KV-D001-M.md](../../SCRIPTS/DRAFT/KV-D001-M.md) (`READY FOR APPROVAL`)  
+> **Script:** [SCRIPTS/APPROVED/KV-D001-M.md](../../SCRIPTS/APPROVED/KV-D001-M.md) (`APPROVED`)  
 > **Subtitles:** [PRODUCTION/VOICEOVERS/KV-D001-M/KV-D001-M.srt](../VOICEOVERS/KV-D001-M/KV-D001-M.srt)  
 > **Lighting Lock:** `LIGHT-MORNING` (`6:30–9:30 AM`, low **East** honey-gold sun `4200–4800K`, long shadows stretching West) · `WX-CLEAR`  
 > **Audio Status:** Pending `SARVAM_API_KEY` (`6` dialogue lines via [generate_episode.py](../VOICEOVERS/generate_episode.py))  
-> **Keyframe Status:** **`9/9 KEYFRAMES GENERATED — READY FOR APPROVAL`** (saved in `PRODUCTION/STORYBOARDS/KV-D001-M/s1a-keyframe.jpg` → `s4b-keyframe.jpg`)
+> **Video Status:** `APPROVED` by the project owner on 2026-12-27 — `PRODUCTION/EDITED-VIDEOS/KV-D001-M-veo-draft-v3.mp4` (37.2 s). Not published.  
+> **Keyframe Status:** **`9/9 KEYFRAMES GENERATED`** (saved in `PRODUCTION/STORYBOARDS/KV-D001-M/s1a-keyframe.jpg` → `s4b-keyframe.jpg`)
 
 ---
 
@@ -60,28 +61,28 @@ Style: realistic cinematic 3D animated Indian village drama film aesthetic (matu
   - **Line 2 (`s02-l02-raju.wav`, `rehan_hi_social`):** `"आज मेरा नया आइडिया पूरे गांव को हिला देगा!"`
   - **SFX:** Boiling kettle hiss, soft glass *clink*, upbeat playful tabla groove enters.
 
-### Shot `S2b` (`00:14–00:18`, `4s`) — Tea Stall: Ganya Rushes In
+### Shot `S2b` (`00:14–00:18`, `4s`) — Tea Stall: Ganesh Rushes In
 - **Location / Cam:** `LOC-TEA-STALL` · `Cam E` (`35mm` East lane approach) · `LIGHT-MORNING`
-- **Attach Refs:** Image 1: `ENVIRONMENT-LIBRARY/TEA-STALL/master-morning.jpg` · Image 2: `CHARACTER-LIBRARY/GANYA/master-ref.jpg`
+- **Attach Refs:** Image 1: `ENVIRONMENT-LIBRARY/TEA-STALL/master-morning.jpg` · Image 2: `CHARACTER-LIBRARY/GANESH/master-ref.jpg`
 - **Target Keyframe:** `PRODUCTION/STORYBOARDS/KV-D001-M/s2b-keyframe.jpg`
 - **Nano Banana Prompt:**
-  > Dynamic 50mm vertical 9:16 shot at the edge of the tea stall from Image 1 looking down the morning lane. Ganya from Image 2 (late 20s, short cropped black hair, neat light beard, terracotta-orange short cotton kurta with rolled sleeves, olive-brown cuffed trousers, white cotton towel over right shoulder, dark-brown sandals) jogs hurriedly to a stop clutching a woven bamboo basket piled high with fresh red tomatoes, purple brinjals, and leafy greens, panting playfully with wide urgent eyes and a cheerful grin. Zero text anywhere. *[Append Global R3D Style Suffix]*
+  > Dynamic 50mm vertical 9:16 shot at the edge of the tea stall from Image 1 looking down the morning lane. Ganesh from Image 2 (late 20s, short cropped black hair, neat light beard, terracotta-orange short cotton kurta with rolled sleeves, olive-brown cuffed trousers, white cotton towel over right shoulder, dark-brown sandals) jogs hurriedly to a stop clutching a woven bamboo basket piled high with fresh red tomatoes, purple brinjals, and leafy greens, panting playfully with wide urgent eyes and a cheerful grin. Zero text anywhere. *[Append Global R3D Style Suffix]*
 - **Flow / Veo I2V Motion Prompt (`4s`):**
   > Quick smooth 3-step arrival jog to a playful stop holding bamboo basket securely (verify 5-finger grip!), slight panting chest heave, towel shifting lightly.
 - **Audio / SFX:**
-  - **Line 3 (`s02-l03-ganya.wav`, `sunny_hi_reels`):** `"पहले मेरा टोकरा बचाओ, मंडी निकल रही है!"`
+  - **Line 3 (`s02-l03-ganesh.wav`, `sunny_hi_reels`):** `"पहले मेरा टोकरा बचाओ, मंडी निकल रही है!"`
   - **SFX:** Brisk footsteps on packed ochre earth, light woven basket rustle.
 
-### Shot `S2c` (`00:18–00:22`, `4s`) — Tea Stall: Pandu's Dry Smirk
+### Shot `S2c` (`00:18–00:22`, `4s`) — Tea Stall: Laxman's Dry Smirk
 - **Location / Cam:** `LOC-TEA-STALL` · `Cam B` (`50mm` bench angle) · `LIGHT-MORNING`
-- **Attach Refs:** Image 1: `ENVIRONMENT-LIBRARY/TEA-STALL/master-morning.jpg` · Image 2: `CHARACTER-LIBRARY/PANDU/master-ref.jpg`
+- **Attach Refs:** Image 1: `ENVIRONMENT-LIBRARY/TEA-STALL/master-morning.jpg` · Image 2: `CHARACTER-LIBRARY/LAXMAN/master-ref.jpg`
 - **Target Keyframe:** `PRODUCTION/STORYBOARDS/KV-D001-M/s2c-keyframe.jpg`
 - **Nano Banana Prompt:**
-  > Crisp 50mm vertical 9:16 mid-shot beside the teal tea stall counter from Image 1. Pandu from Image 2 (mid-to-late 30s, neat side-parted dark hair, groomed curved mustache, crisp crimson-maroon half-sleeve collared cotton shirt, khaki trousers with brown belt, silver analog wristwatch, tan sandals) stands calmly leaning slightly, smiling dryly with a knowing twinkle while lightly tapping his silver wristwatch; plain dark unmarked pocket ledger tucked in his free hand. Morning East light illuminating rising steam behind him. *[Append Global R3D Style Suffix]*
+  > Crisp 50mm vertical 9:16 mid-shot beside the teal tea stall counter from Image 1. Laxman from Image 2 (mid-to-late 30s, neat side-parted dark hair, groomed curved mustache, crisp crimson-maroon half-sleeve collared cotton shirt, khaki trousers with brown belt, silver analog wristwatch, tan sandals) stands calmly leaning slightly, smiling dryly with a knowing twinkle while lightly tapping his silver wristwatch; plain dark unmarked pocket ledger tucked in his free hand. Morning East light illuminating rising steam behind him. *[Append Global R3D Style Suffix]*
 - **Flow / Veo I2V Motion Prompt (`4s`):**
   > Calm subtle head-shake with dry amused smirk, crisp single tap on wristwatch face, natural blink, drifting steam softly behind.
 - **Audio / SFX:**
-  - **Line 4 (`s02-l04-pandu.wav`, `shubh_hi_customer`):** `"भाव से पहले क्वालिटी बोलती है भाई—और टाइम भी!"`
+  - **Line 4 (`s02-l04-laxman.wav`, `shubh_hi_customer`):** `"भाव से पहले क्वालिटी बोलती है भाई—और टाइम भी!"`
   - **SFX:** Subtle rhythmic woodblock tick + soft brass bell J-cut at `0:21.5`.
 
 ### Shot `S3a` (`00:22–00:28`, `6s`) — Panchayat Veranda Establish
@@ -130,13 +131,13 @@ Style: realistic cinematic 3D animated Indian village drama film aesthetic (matu
   - Outro card (`0:44–0:48`): `कृषक विलेज — Follow करें ताकि कल की कहानी न छूटे!` + teaser `आज शाम: मिलिए सागर से`
 - **Music Mix:** Warm acoustic flute + subtle dholak ducked `-16 to -20 dB` under dialogue; clean dry WAV voice tracks (`48kHz`).
 - **Master Export:** `PRODUCTION/EDITED-VIDEOS/KV-D001-M-master-9x16.mp4` (`1080×1920`, H.264, clean watermark-free master).
-- **IG/FB/YT Metadata & Thumbnail Idea:** Ready inside [SCRIPTS/DRAFT/KV-D001-M.md](../../SCRIPTS/DRAFT/KV-D001-M.md).
+- **IG/FB/YT Metadata & Thumbnail Idea:** Ready inside [SCRIPTS/APPROVED/KV-D001-M.md](../../SCRIPTS/APPROVED/KV-D001-M.md).
 
 ## Mandatory Human Visual QA Gate
 - [ ] Every face, mustache/clean-shaven state, and outfit matches `CHARACTER-LIBRARY/*/master-ref.jpg`.
-- [ ] Sagar's green-border cream gamcha stays strictly on his **left shoulder**; Ganya's white towel on his **right shoulder**; Raju is **clean-shaven** with red-white checkered gamcha.
+- [ ] Sagar's green-border cream gamcha stays strictly on his **left shoulder**; Ganesh's white towel on his **right shoulder**; Raju is **clean-shaven** with red-white checkered gamcha.
 - [ ] Panchayat veranda shows **dark-teak flat-lintel pillars** (zero arches!) and **completely blank** green notice board.
 - [ ] Sunlight originates consistently from the **East** across all 8 clips.
-- [ ] Natural 5-finger hands (especially Raju's chai cup, Ganya's bamboo basket, Pandu's watch tap, Sagar's namaste).
+- [ ] Natural 5-finger hands (especially Raju's chai cup, Ganesh's bamboo basket, Laxman's watch tap, Sagar's namaste).
 - [ ] Zero rendered Hindi/English text, logos, watermarks, or speech bubbles in AI frames.
 - [ ] Safe zone check: faces & hero props inside central `60–70%` vertical band.

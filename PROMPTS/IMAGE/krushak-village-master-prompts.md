@@ -78,23 +78,23 @@ Empty vertical 9:16 establishing shot (35mm lens, looking North down a sunlit ce
 [APPEND GLOBAL CONTINUITY SUFFIX]
 ```
 
-### 10. `LOC-GANYA-VEG` — Ganya's Vegetable Farm (`9:16`)
-**Target Path:** `ENVIRONMENT-LIBRARY/CROP-FIELDS/GANYA-VEGETABLE-FARM/master-morning.jpg`
+### 10. `LOC-GANESH-VEG` — Ganesh's Vegetable Farm (`9:16`)
+**Target Path:** `ENVIRONMENT-LIBRARY/CROP-FIELDS/GANESH-VEGETABLE-FARM/master-morning.jpg`
 ```text
-Empty vertical 9:16 establishing shot (35mm lens, looking East toward the village skyline) of Ganya's thriving small mixed vegetable farm on the west edge of Krushak Village in fresh morning East sunlight. Neat diverse raised dark-loam soil beds grow lush green leafy spinach/greens, flowering brinjal shrubs, okra rows, and staked split-bamboo trellises holding vibrant tomato vines, bordered with cheerful orange marigolds and clean narrow damp footpaths. At the near corner under a cozy open bamboo-and-thatch shade shelter rest stacked woven bamboo harvest baskets and a classic galvanized steel watering can. At the far green hedge stands a circular hand-cut sandstone pulley farm well with teak crossbeam; beyond it, warm ivory-and-terracotta residential rooftops and the distant Banyan crown glow softly.
+Empty vertical 9:16 establishing shot (35mm lens, looking East toward the village skyline) of Ganesh's thriving small mixed vegetable farm on the west edge of Krushak Village in fresh morning East sunlight. Neat diverse raised dark-loam soil beds grow lush green leafy spinach/greens, flowering brinjal shrubs, okra rows, and staked split-bamboo trellises holding vibrant tomato vines, bordered with cheerful orange marigolds and clean narrow damp footpaths. At the near corner under a cozy open bamboo-and-thatch shade shelter rest stacked woven bamboo harvest baskets and a classic galvanized steel watering can. At the far green hedge stands a circular hand-cut sandstone pulley farm well with teak crossbeam; beyond it, warm ivory-and-terracotta residential rooftops and the distant Banyan crown glow softly.
 [APPEND GLOBAL CONTINUITY SUFFIX]
 ```
 
-### 11. `LOC-PANDU-WATERMELON` — Pandu's Watermelon Farm (`9:16`)
-**Target Path:** `ENVIRONMENT-LIBRARY/CROP-FIELDS/PANDU-WATERMELON-FIELD/master-evening.jpg`
+### 11. `LOC-LAXMAN-WATERMELON` — Laxman's Watermelon Farm (`9:16`)
+**Target Path:** `ENVIRONMENT-LIBRARY/CROP-FIELDS/LAXMAN-WATERMELON-FIELD/master-evening.jpg`
 ```text
-Empty vertical 9:16 establishing shot (35mm lens, looking South-East across sandy-loam beds) of Pandu's sunlit watermelon farm on the south-east belt of Krushak Village in rich late-afternoon golden-hour West sunlight. Wide warm sandy-loam rows hold sprawling green trailing vines dotted with plump glossy dark-green striped watermelons resting cleanly on soft golden straw padding. At the near corner stands Pandu's open sorting canopy—a stretched beige canvas tarp tied over sturdy wooden poles—sheltering neat size-graded piles of striped watermelons resting on a woven straw mat beside empty wooden harvest crates, a rustic wooden hand-cart edge, and a completely BLANK dark wooden slate resting on a stand (zero text). Flat cart track runs West toward distant market trees beneath a glowing amber-peach sky.
+Empty vertical 9:16 establishing shot (35mm lens, looking South-East across sandy-loam beds) of Laxman's sunlit watermelon farm on the south-east belt of Krushak Village in rich late-afternoon golden-hour West sunlight. Wide warm sandy-loam rows hold sprawling green trailing vines dotted with plump glossy dark-green striped watermelons resting cleanly on soft golden straw padding. At the near corner stands Laxman's open sorting canopy—a stretched beige canvas tarp tied over sturdy wooden poles—sheltering neat size-graded piles of striped watermelons resting on a woven straw mat beside empty wooden harvest crates, a rustic wooden hand-cart edge, and a completely BLANK dark wooden slate resting on a stand (zero text). Flat cart track runs West toward distant market trees beneath a glowing amber-peach sky.
 [APPEND GLOBAL CONTINUITY SUFFIX]
 ```
 
 ### 12. `LOC-MAIN-ROAD` — Main Village Road (`9:16`)
 **Target Path:** `ENVIRONMENT-LIBRARY/MAIN-ROAD/master-morning.jpg`
 ```text
-Empty vertical 9:16 establishing shot (35mm lens, looking North straight down the village entry road) of Krushak Village's main road in warm early morning East sunlight. A 5.5m wide compacted warm ochre earth road bordered cleanly with low grey-tan sandstone edge curbs and subtle grassy drainage swales curves gently northward under overarching leafy mango and tamarind shade branches. On the left (West) side glimpse the sun-faded colorful cloth tarps of the Village Market edge; on the right (East) green sandy-loam hedges border the lane toward Pandu's watermelon belt. Straight ahead down the welcoming sunlit avenue rises the iconic wide green crown of the central Banyan Tree framed by cream lime-washed terracotta-roofed village homes spilling with pink bougainvillea. One rustic wooden utility pole stands unobtrusively off-side keeping the azure sky clean and painterly.
+Empty vertical 9:16 establishing shot (35mm lens, looking North straight down the village entry road) of Krushak Village's main road in warm early morning East sunlight. A 5.5m wide compacted warm ochre earth road bordered cleanly with low grey-tan sandstone edge curbs and subtle grassy drainage swales curves gently northward under overarching leafy mango and tamarind shade branches. On the left (West) side glimpse the sun-faded colorful cloth tarps of the Village Market edge; on the right (East) green sandy-loam hedges border the lane toward Laxman's watermelon belt. Straight ahead down the welcoming sunlit avenue rises the iconic wide green crown of the central Banyan Tree framed by cream lime-washed terracotta-roofed village homes spilling with pink bougainvillea. One rustic wooden utility pole stands unobtrusively off-side keeping the azure sky clean and painterly.
 [APPEND GLOBAL CONTINUITY SUFFIX]
 ```

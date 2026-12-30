@@ -1,6 +1,6 @@
 # Wheat (गेहूं) — Verified Knowledge & Source Tracker
 
-- **Lead Character:** `CHR-KISHAN` (`CHARACTER-LIBRARY/KISHAN/profile.md`)
+- **Lead Character:** `CHR-HARPAL` (`CHARACTER-LIBRARY/HARPAL/profile.md`)
 - **Status:** `TEMPLATE — POPULATE BEFORE WEEK 3 (DAY 17)`
 
 ## Key Verification Topics Ahead

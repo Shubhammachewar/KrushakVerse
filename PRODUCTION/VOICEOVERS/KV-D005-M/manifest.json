@@ -1,0 +1,93 @@
+[
+  {
+    "scene": 1,
+    "index": 1,
+    "character_id": "CHR-CHACHA-JI",
+    "speaker_hi": "चाचा जी",
+    "direction": "",
+    "text": "अरे हमारे ज़माने में तो हम बिना फ़ोन के बारिश का टाइम बता देते थे! बस बादल देखा, हवा सूंघी… और कह दिया—आज छाता लेकर चलो!",
+    "file": "s01-l01-chacha-ji.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ashutosh_hi_conversational",
+    "status": "OK",
+    "bytes": 1013450
+  },
+  {
+    "scene": 2,
+    "index": 2,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "",
+    "text": "वाह चाचा जी! सच में?",
+    "file": "s02-l02-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 165914
+  },
+  {
+    "scene": 2,
+    "index": 3,
+    "character_id": "CHR-RAJU",
+    "speaker_hi": "राजू",
+    "direction": "",
+    "text": "चाचा जी, आज क्या कहती है हवा? बारिश होगी?",
+    "file": "s02-l03-raju.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "rehan_hi_social",
+    "status": "OK",
+    "bytes": 298678
+  },
+  {
+    "scene": 2,
+    "index": 4,
+    "character_id": "CHR-CHACHA-JI",
+    "speaker_hi": "चाचा जी",
+    "direction": "squints confidently at bright clear sky",
+    "text": "बिलकुल नहीं! धूप चमकेगी!",
+    "file": "s02-l04-chacha-ji.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ashutosh_hi_conversational",
+    "status": "OK",
+    "bytes": 245070
+  },
+  {
+    "scene": 3,
+    "index": 5,
+    "character_id": "CHR-GANESH",
+    "speaker_hi": "गणेश",
+    "direction": "gasp",
+    "text": "चाचा जी… आपने छाता पहले से क्यों रखा है?!",
+    "file": "s03-l05-ganesh.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "sunny_hi_reels",
+    "status": "OK",
+    "bytes": 185220
+  },
+  {
+    "scene": 3,
+    "index": 6,
+    "character_id": "CHR-CHACHA-JI",
+    "speaker_hi": "चाचा जी",
+    "direction": "winking shamelessly",
+    "text": "अरे अनुभव इसी को कहते हैं रे!",
+    "file": "s03-l06-chacha-ji.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ashutosh_hi_conversational",
+    "status": "OK",
+    "bytes": 217824
+  },
+  {
+    "scene": 4,
+    "index": 7,
+    "character_id": "CHR-CHACHA-JI",
+    "speaker_hi": "चाचा जी",
+    "direction": "",
+    "text": "शाम को आओ—पुराना अनुभव और नई खेती, दोनों का जोड़ बताते हैं!",
+    "file": "s04-l07-chacha-ji.wav",
+    "model": "bulbul:v4-flash",
+    "speaker": "ashutosh_hi_conversational",
+    "status": "OK",
+    "bytes": 528834
+  }
+]
